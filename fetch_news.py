@@ -37,7 +37,6 @@ SOURCES = [
     ("MercoPress", "South America", ["https://en.mercopress.com/rss/"]),
     ("CGTN", "China", ["https://www.cgtn.com/subscribe/rss/section/china.xml",
                        "https://www.cgtn.com/subscribe/rss/section/world.xml"]),
-    ("China Daily", "China", ["http://europe.chinadaily.com.cn/world_rss.xml"])
 ]
 
 STATE_MEDIA = {"CGTN", "China Daily"}
