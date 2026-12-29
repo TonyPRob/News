@@ -1,1 +1,2905 @@
-{"updated": null, "stateMedia": ["CGTN", "China Daily"], "status": [], "items": []}
+{
+ "updated": "2026-12-29T13:01:44.614372+00:00",
+ "stateMedia": [
+  "CGTN",
+  "China Daily"
+ ],
+ "status": [
+  {
+   "source": "BBC",
+   "read": 51,
+   "newest": "2026-12-29T12:51:37+00:00",
+   "errors": []
+  },
+  {
+   "source": "Guardian",
+   "read": 90,
+   "newest": "2026-12-29T12:46:33+00:00",
+   "errors": []
+  },
+  {
+   "source": "Sky News",
+   "read": 20,
+   "newest": "2026-12-29T09:15:00+00:00",
+   "errors": []
+  },
+  {
+   "source": "France 24",
+   "read": 23,
+   "newest": "2026-12-29T12:49:24+00:00",
+   "errors": []
+  },
+  {
+   "source": "Deutsche Welle",
+   "read": 21,
+   "newest": "2026-12-29T12:24:00+00:00",
+   "errors": []
+  },
+  {
+   "source": "Euronews",
+   "read": 50,
+   "newest": "2026-12-29T12:53:06+00:00",
+   "errors": []
+  },
+  {
+   "source": "NPR",
+   "read": 10,
+   "newest": "2026-12-29T12:28:58+00:00",
+   "errors": []
+  },
+  {
+   "source": "CBS News",
+   "read": 30,
+   "newest": "2026-12-29T12:10:48+00:00",
+   "errors": []
+  },
+  {
+   "source": "Al Jazeera",
+   "read": 24,
+   "newest": "2026-12-29T12:46:45+00:00",
+   "errors": []
+  },
+  {
+   "source": "ABC Australia",
+   "read": 4,
+   "newest": "2026-12-28T23:59:39+00:00",
+   "errors": []
+  },
+  {
+   "source": "The Hindu",
+   "read": 117,
+   "newest": "2026-12-29T12:51:10+00:00",
+   "errors": []
+  },
+  {
+   "source": "MercoPress",
+   "read": 10,
+   "newest": "2026-12-29T03:42:00+00:00",
+   "errors": []
+  },
+  {
+   "source": "CGTN",
+   "read": 100,
+   "newest": "2026-12-29T02:23:25+00:00",
+   "errors": []
+  },
+  {
+   "source": "China Daily",
+   "read": 0,
+   "newest": null,
+   "errors": [
+    "https://www.chinadaily.com.cn/rss/world_rss.xml: HTTPError: HTTP Error 404: Not Found"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "time": "2026-12-29T12:53:06+00:00",
+   "source": "Euronews",
+   "region": "Europe",
+   "title": "5 Santander X businesses developing solutions across industries",
+   "summary": "Santander X 100 highlights five startups using AI to diagnose rare diseases faster, slash factory waste, streamline payments and secure digital interactions.",
+   "link": "https://www.euronews.com/2026/12/29/5-santander-x-businesses-developing-solutions-across-industries"
+  },
+  {
+   "time": "2026-12-29T12:51:37+00:00",
+   "source": "BBC",
+   "region": "UK",
+   "title": "UK 'can't support' US strikes on Cuba, says Burnham",
+   "summary": "The prime minister says the UK government has not seen evidence that would justify the US's military action.",
+   "link": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "time": "2026-12-29T12:51:10+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Winter Session of Parliament Day 6 LIVE updates: National Anti-Doping (Amendment) Bill passed in LS to criminalise supply and trafficking of banned Performance-enhancing drugs",
+   "summary": "Wheat, mustard and lentil crops may be hit this Rabi season with very strong El Niño conditions likely to persist till March-May 2027, the government informed Parliament",
+   "link": "https://www.thehindu.com/news/national/parliament-winter-session-2026-lok-sabha-rajya-sabha-bjp-congress-debate-live-updates-december-29-2026/article71867365.ece"
+  },
+  {
+   "time": "2026-12-29T12:50:52+00:00",
+   "source": "Euronews",
+   "region": "Europe",
+   "title": "How backpack-sized batteries are helping businesses save on electricity bills",
+   "summary": "Experts say the costs of making batteries have come down, making it easier to produce them at smaller sizes and in more places.",
+   "link": "https://www.euronews.com/2026/12/29/how-backpack-sized-batteries-are-helping-businesses-save-on-electricity-bills"
+  },
+  {
+   "time": "2026-12-29T12:49:30+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Police, SRM University AP close proceedings against Assistant Professor",
+   "summary": "",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/police-srm-university-ap-close-proceedings-against-assistant-professor/article71868658.ece"
+  },
+  {
+   "time": "2026-12-29T12:49:24+00:00",
+   "source": "France 24",
+   "region": "Europe",
+   "title": "Two astronauts complete third spacewalk to fix broken ISS pump",
+   "summary": "NASA's Anil Menon and the Canadian Space Agency's Joshua Kutryk conducted a spacewalk on Tuesday in a third attempt to fix a broken pump on the International Space Station, NASA said.",
+   "link": "https://www.france24.com/en/science/20261229-two-astronauts-complete-third-spacewalk-to-fix-broken-iss-pump"
+  },
+  {
+   "time": "2026-12-29T12:46:45+00:00",
+   "source": "Al Jazeera",
+   "region": "Middle East",
+   "title": "What ties does Cuba have to Russia and China, and could they act?",
+   "summary": "Moscow and Beijing have requested emergency UN Security Council session to discuss US attacks on their longtime ally.",
+   "link": "https://www.aljazeera.com/news/2026/12/29/what-ties-does-cuba-have-to-russia-and-china-and-could-they-act?traffic_source=rss"
+  },
+  {
+   "time": "2026-12-29T12:46:33+00:00",
+   "source": "Guardian",
+   "region": "UK",
+   "title": "UK ‘can’t support’ US attack on Cuba as Trump threatens further strikes – live",
+   "summary": "British foreign secretary says he has seen no evidence to ‘justify this military action in terms of international law’ Explainer: what next for Cuba’s government? Podcast: how far will Trump go? Are you Cuban? Tell us about the impact of the attacks Within hours of Monday’s…",
+   "link": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting"
+  },
+  {
+   "time": "2026-12-29T12:44:33+00:00",
+   "source": "Euronews",
+   "region": "Europe",
+   "title": "Wishing on a star: Greece lights lanterns in nationwide appeal to help humanity",
+   "summary": "For another year, the tradition was carried out, with thousands of citizens sending their wishes for humanity up into the sky.",
+   "link": "https://www.euronews.com/2026/12/29/wishing-on-a-star-greece-lights-lanterns-in-nationwide-appeal-to-help-humanity"
+  },
+  {
+   "time": "2026-12-29T12:43:53+00:00",
+   "source": "France 24",
+   "region": "Europe",
+   "title": "A decade at the helm of the UN: Assessing Guterres's legacy",
+   "summary": "After a decade at the helm of the United Nations, Secretary-General António Guterres steps down on Thursday, leaving behind a tainted legacy of unresolved conflicts, institutional decline and a rules-based international order under mounting pressure. Since taking office in…",
+   "link": "https://www.france24.com/en/video/20261229-a-decade-at-the-helm-of-the-un-assessing-guterres-s-legacy"
+  },
+  {
+   "time": "2026-12-29T12:42:27+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Congress supporters protest against M.R. Ajith Kumar’s reinstatement at party event in Alappuzha",
+   "summary": "The protest took place at the Jansabha, a Congress event held in the evening at Kaichoondimukku in Alappuzha, a stronghold of AICC general secretary K.C. Venugopal",
+   "link": "https://www.thehindu.com/news/national/kerala/congress-supporters-protest-against-mr-ajith-kumars-reinstatement-at-party-event-in-alappuzha/article71866001.ece"
+  },
+  {
+   "time": "2026-12-29T12:40:38+00:00",
+   "source": "Euronews",
+   "region": "Europe",
+   "title": "From AI-generated actors to the future of filmmaking: How AI could reshape Hollywood in 2027",
+   "summary": "From AI-generated actors to new approaches to filmmaking, Hollywood is gradually embracing artificial intelligence. Here's what that could mean for the industry in 2027.",
+   "link": "https://www.euronews.com/2026/12/29/from-ai-generated-actors-to-the-future-of-filmmaking-how-ai-could-reshape-hollywood-in-202"
+  },
+  {
+   "time": "2026-12-29T12:38:35+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Rare violet coral fungus recorded in Assam",
+   "summary": "The violet coral fungus, Clavulinopsis zollingeri, was found in Karbi Anglong during a survey conducted under a community-based natural resource management programme",
+   "link": "https://www.thehindu.com/sci-tech/energy-and-environment/rare-violet-coral-fungus-recorded-in-assam/article71868501.ece"
+  },
+  {
+   "time": "2026-12-29T12:36:13+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Telangana’s new road safety bureau likely to be operational in two months",
+   "summary": "Telangana-TMARS to address traffic management, highway patrolling, road accident prevention, investigation and rail safety through a common framework. It will cover more than 32,000 km of roads across Telangana, which has over 1.8 crore registered vehicles.",
+   "link": "https://www.thehindu.com/news/national/telangana/telanganas-new-road-safety-bureau-likely-to-be-operational-in-two-months/article71868235.ece"
+  },
+  {
+   "time": "2026-12-29T12:36:01+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Telangana EVs | Govt extends 100% tax exemption for electric vehicles till end of 2027",
+   "summary": "As many as 2,33,675 electric vehicles had benefited from the exemption as of November 30, 2026",
+   "link": "https://www.thehindu.com/news/national/telangana/telangana-evs-govt-extends-100-tax-exemption-for-electric-vehicles-till-end-of-2027/article71868701.ece"
+  },
+  {
+   "time": "2026-12-29T12:35:09+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Telangana Police plan AI integration into investigations to cut probe time",
+   "summary": "Telangana DGP C.V. Anand says technology adoption will be central to policing over the next decade, with focus on faster investigations and charge sheets",
+   "link": "https://www.thehindu.com/news/national/telangana/telangana-police-plans-ai-integration-into-investigations-to-cut-probe-time/article71868247.ece"
+  },
+  {
+   "time": "2026-12-29T12:33:28+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Former Karnataka minister R.L. Jalappa’s daughter-in-law arrested in ₹45 lakh medical seat fraud case",
+   "summary": "In July 2026, Nagaveni, the second accused, was convicted and sentenced to five years in prison in the case by the Special Court for Elected Representatives. However, she went absconding after the verdict.",
+   "link": "https://www.thehindu.com/news/national/karnataka/former-karnataka-minister-rl-jalappas-daughter-in-law-arrested-in-45-lakh-medical-seat-fraud-case/article71868125.ece"
+  },
+  {
+   "time": "2026-12-29T12:28:58+00:00",
+   "source": "NPR",
+   "region": "United States",
+   "title": "U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down",
+   "summary": "Trump defended the strikes on Cuba as Havana vowed defiance and Cuban Americans expressed mixed reactions. And, U.S. crime is down for a fourth consecutive year. Researchers examine what's working.",
+   "link": "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code"
+  },
+  {
+   "time": "2026-12-29T12:28:51+00:00",
+   "source": "France 24",
+   "region": "Europe",
+   "title": "‘Not really a surprise’: What a Havana resident saw as US strikes hit Cuba",
+   "summary": "US strikes hit a military facility in Havana, Cuba, early on December 28. The FRANCE 24 Observers team spoke to a resident of the Cuban capital and looked at the images released in the wake of the strikes.",
+   "link": "https://www.france24.com/en/americas/20261229-eyewitness-account-images-cuba-us-strikes"
+  },
+  {
+   "time": "2026-12-29T12:24:00+00:00",
+   "source": "Deutsche Welle",
+   "region": "Europe",
+   "title": "Hasina's failed return poses a dilemma for India",
+   "summary": "Former Bangladeshi PM Sheikh Hasina's attempted return to her country from India has put New Delhi's calculations under scrutiny, highlighting the challenges of balancing political interests and bilateral ties.",
+   "link": "https://www.dw.com/en/hasina-s-failed-return-poses-a-dilemma-for-india/a-80312937?maca=en-rss-en-top-1022-rdf"
+  },
+  {
+   "time": "2026-12-29T12:21:17+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Tobacco farmers split over role of FDI curbs in price fall in Andhra Pradesh",
+   "summary": "Some blame limited competition, but a farmers’ federation says oversupply brought prices down",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/tobacco-farmers-split-over-role-of-fdi-curbs-in-price-fall-in-andhra-pradesh/article71868397.ece"
+  },
+  {
+   "time": "2026-12-29T12:18:02+00:00",
+   "source": "France 24",
+   "region": "Europe",
+   "title": "US strikes Cuba: The most significant military escalation since the 1960s?",
+   "summary": "Monday’s US airstrikes on a naval shipyard in Havana marked the most dramatic rupture in US-Cuba relations in decades. The strikes, the most significant known US military action against Cuba since the 1961 Bay of Pigs invasion, followed months of threats from Washington. For…",
+   "link": "https://www.france24.com/en/video/20261229-us-strikes-cuba-the-most-significant-military-escalation-since-the-1960s"
+  },
+  {
+   "time": "2026-12-29T12:14:48+00:00",
+   "source": "Euronews",
+   "region": "Europe",
+   "title": "Death toll reaches 75,000 in Gaza, Hamas-run health authority says",
+   "summary": "The 75,000-person toll does not include deaths due to \"cold, malnutrition, disease, severe weather or the collapse of buildings,\" health authorities said.",
+   "link": "https://www.euronews.com/2026/12/29/death-toll-reaches-75000-in-gaza-hamas-run-health-authority"
+  },
+  {
+   "time": "2026-12-29T12:14:45+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Hassan CPM workers stage protest condemning US attack on Cuba",
+   "summary": "H.R. Naveen Kumar, district secretary of the CPI(M), said the US had been waging wars against many countries across the globe for no reason.",
+   "link": "https://www.thehindu.com/news/national/karnataka/hassan-cpm-workers-stage-protest-condemning-us-attack-on-cuba/article71868464.ece"
+  },
+  {
+   "time": "2026-12-29T12:13:09+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Aspirants protest in Prayagraj over TGT-PGT paper, accuses police of lathi charge",
+   "summary": "‘We are demanding re-examination; when we moved from the protest site to the Education Commission office, police used force to target students and detained several of us,’ said a candidate",
+   "link": "https://www.thehindu.com/news/national/uttar-pradesh/aspirants-protest-in-prayagraj-over-tgt-pgt-paper-accuses-police-of-lathi-charge/article71868679.ece"
+  },
+  {
+   "time": "2026-12-29T12:12:57+00:00",
+   "source": "Guardian",
+   "region": "UK",
+   "title": "Andy Burnham says UK cannot support US strikes against Cuba",
+   "summary": "Prime minister says Britain is focusing on de-escalation and diplomacy and is in touch with the US and partners US attack on Cuba – live updates Andy Burnham has said the UK “can’t support” Donald Trump’s military strikes on Cuba and has seen no evidence to justify the US…",
+   "link": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband"
+  },
+  {
+   "time": "2026-12-29T12:12:18+00:00",
+   "source": "Euronews",
+   "region": "Europe",
+   "title": "Paraguay River hits record levels, forcing evacuations",
+   "summary": "Paraguay declares a nationwide climate disaster as record Paraguay River floods hit Asunción and Alberdi, forcing evacuations and military deployment.",
+   "link": "https://www.euronews.com/video/2026/12/29/paraguay-river-hits-record-levels-forcing-evacuations"
+  },
+  {
+   "time": "2026-12-29T12:10:48+00:00",
+   "source": "CBS News",
+   "region": "United States",
+   "title": "UN Security Council to hold meeting today after Cuba strikes",
+   "summary": "President Trump announced Monday that predawn military airstrikes had been launched in Cuba, destroying a military facility and a naval shipyard.",
+   "link": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/"
+  },
+  {
+   "time": "2026-12-29T12:08:45+00:00",
+   "source": "Guardian",
+   "region": "UK",
+   "title": "A rare near-apology from Putin – but was Finland incursion really an accident?",
+   "summary": "Russian leader blamed malfunction for missile entering Finnish airspace but there are other possible explanations Vladimir Putin did something on Monday that was incredibly rare. He came about as close as he ever does to saying sorry to a leader of a Nato country. The Russian…",
+   "link": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia"
+  },
+  {
+   "time": "2026-12-29T12:08:45+00:00",
+   "source": "France 24",
+   "region": "Europe",
+   "title": "'A war in search of justification': Trump offers shifting explanations for Cuba strikes",
+   "summary": "US President Donald Trump sought to justify Monday’s airstrikes on a naval shipyard in the Cuban capital, Havana, claiming at a news conference that Cuba possessed drones capable of reaching the United States “in a matter of minutes”. He offered no evidence to support the claim…",
+   "link": "https://www.france24.com/en/video/20261229-a-war-in-search-of-justification-trump-offers-shifting-explanations-for-cuba-strikes"
+  },
+  {
+   "time": "2026-12-29T12:08:43+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Nandyal MP Byreddy Shabari raises plight of Banganapalli mango farmers in Lok Sabha",
+   "summary": "Union Minister Shivraj Singh Chouhan says he will take up the proposal with APEDA and other departments",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/nandyal-mp-byreddy-shabari-raises-plight-of-banganapalli-mango-farmers-in-lok-sabha/article71868584.ece"
+  },
+  {
+   "time": "2026-12-29T12:07:57+00:00",
+   "source": "Al Jazeera",
+   "region": "Middle East",
+   "title": "What did Sheikh Hasina achieve by a failed attempt to return to Bangladesh?",
+   "summary": "Questions being raised on whether her aborted homecoming was calculated gamble, and if it has deepened Delhi-Dhaka rift.",
+   "link": "https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh?traffic_source=rss"
+  },
+  {
+   "time": "2026-12-29T12:05:28+00:00",
+   "source": "Euronews",
+   "region": "Europe",
+   "title": "Pawntiff Maximus: Pope Leo XIV welcomes a Chow Chow dog into the Vatican",
+   "summary": "The Vatican has a new resident and he's fluffy puppy. Pope Leo XIV has been given a Chow Chow dog called Max as gift. According to Italian media reports, the animal will travel with the pope on his weekly retreats at his summer house of Castel Gandolfo.",
+   "link": "https://www.euronews.com/2026/12/29/pawntiff-maximus-pope-leo-xiv-welcomes-a-chow-chow-dog-into-the-vatican"
+  },
+  {
+   "time": "2026-12-29T12:04:52+00:00",
+   "source": "Guardian",
+   "region": "UK",
+   "title": "Whodunnit? Who cares: study finds crime fiction fans read for the people, not the puzzle",
+   "summary": "In-depth interviews suggest genre’s popularity stems from its ability to shine light on life’s complexities Do people read Poirot for the puzzle of whodunnit? Are they drawn to action thrillers by bone-crunching violence or deranged killers? For some the answer is yes, but the…",
+   "link": "https://www.theguardian.com/books/2026/dec/29/crime-fiction-fans-read-for-the-people-not-the-puzzle"
+  },
+  {
+   "time": "2026-12-29T11:59:19+00:00",
+   "source": "BBC",
+   "region": "UK",
+   "title": "Discounter retailer Poundstretcher on brink of administration",
+   "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
+   "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "time": "2026-12-29T11:57:21+00:00",
+   "source": "Euronews",
+   "region": "Europe",
+   "title": "Which countries in Europe have the most Airbnb listings?",
+   "summary": "Eight of the top 15 countries worldwide with the most Airbnb listings are European, but it's not just the largest nations that are dominating.",
+   "link": "https://www.euronews.com/2026/12/29/which-countries-in-europe-have-the-most-airbnb-listings"
+  },
+  {
+   "time": "2026-12-29T11:55:12+00:00",
+   "source": "Al Jazeera",
+   "region": "Middle East",
+   "title": "Why has Sudan’s army accused Ethiopia of supporting rebel RSF?",
+   "summary": "Sudan says it has evidence RSF paramilitary has amassed fighters and weapons on its border with Ethiopia.",
+   "link": "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf?traffic_source=rss"
+  },
+  {
+   "time": "2026-12-29T11:55:02+00:00",
+   "source": "France 24",
+   "region": "Europe",
+   "title": "Turkey : Building collapses onto highway",
+   "summary": "🇹🇷 A controlled demolition went wrong in #Istanbul on December 28, 2026, when an 11-storey #building collapsed onto a #highway instead of falling to the side as planned. 🚧 No injuries were reported, but several nearby vehicles were damaged. Authorities have launched an…",
+   "link": "https://www.france24.com/en/turkey-building-collapses-onto-highway"
+  },
+  {
+   "time": "2026-12-29T11:53:09+00:00",
+   "source": "BBC",
+   "region": "UK",
+   "title": "Man in court charged with Christmas Day murder",
+   "summary": "Police are investigating after a man in his 40s died in Newton Aycliffe on Friday.",
+   "link": "https://www.bbc.co.uk/news/articles/cmzxxkwnzdxro?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "time": "2026-12-29T11:51:00+00:00",
+   "source": "Deutsche Welle",
+   "region": "Europe",
+   "title": "Fact check: Old videos falsely linked to US attack on Cuba",
+   "summary": "Viral social media posts claim to show US strike on Cuba, featuring footage of explosions and burning streets. But the videos were filmed elsewhere.",
+   "link": "https://www.dw.com/en/fact-check-old-videos-falsely-linked-to-us-attack-on-cuba/a-80311775?maca=en-rss-en-top-1022-rdf"
+  },
+  {
+   "time": "2026-12-29T11:45:47+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Kuki-Zo Council urges CEC to defer Assembly polls in restive Manipur",
+   "summary": "The tribal organisation says it is deeply concerning that the Election Commission of India assessed the State’s situation by consulting only with political parties; stakeholders from affected communities were ignored",
+   "link": "https://www.thehindu.com/news/national/manipur/the-tribal-organisation-says-it-is-deeply-concerning-that-the-election-commission-of-india-assessed-the-states-situation-by-consulting-only-with-the-political-parties-leaving-out-the-stakeholders-from/article71868426.ece"
+  },
+  {
+   "time": "2026-12-29T11:44:25+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Former CM Biren Singh appointed BJP’s Manipur poll panel chief",
+   "summary": "The party replaces Rajya Sabha member Adhikarimayum Sharda Devi with MLA Sapam Ranjan Singh as the State BJP president",
+   "link": "https://www.thehindu.com/news/national/manipur/former-cm-biren-singh-appointed-bjps-manipur-poll-panel-chief/article71868379.ece"
+  },
+  {
+   "time": "2026-12-29T11:42:00+00:00",
+   "source": "Deutsche Welle",
+   "region": "Europe",
+   "title": "5 global economic risks in 2027",
+   "summary": "Major cracks in energy, trade, inflation, AI and government debt were exposed in 2026. Will the new year bring the turnaround the world needs, or will something finally give?",
+   "link": "https://www.dw.com/en/5-global-economic-risks-in-2027/a-80260692?maca=en-rss-en-top-1022-rdf"
+  },
+  {
+   "time": "2026-12-29T11:39:02+00:00",
+   "source": "France 24",
+   "region": "Europe",
+   "title": "The legality of attacking Cuba: Legal experts say US strikes may be unconstitutional",
+   "summary": "President Donald Trump said on Monday the US military ⁠attacked Cuba to ​destroy drones, missiles and torpedoes that he said threatened Americans and US shipping. Trump justified the attack by pointing to Cuba's ​history as a base of espionage activities by US adversaries and…",
+   "link": "https://www.france24.com/en/video/20261229-the-legality-of-attacking-cuba-legal-experts-say-us-strikes-may-be-unconstitutional"
+  },
+  {
+   "time": "2026-12-29T11:37:49+00:00",
+   "source": "France 24",
+   "region": "Europe",
+   "title": "Is the US attack on Cuba legal? Trump faces mounting questions",
+   "summary": "The White House faces renewed pressure on Tuesday to provide evidence that Cuba posed a threat to the United ​States serious enough to justify Monday's airstrikes, as Democrats challenge President Donald Trump's rationale and American allies call for restraint. The scrutiny…",
+   "link": "https://www.france24.com/en/video/20261229-is-the-us-attack-on-cuba-legal-trump-faces-mounting-questions"
+  },
+  {
+   "time": "2026-12-29T11:37:02+00:00",
+   "source": "France 24",
+   "region": "Europe",
+   "title": "Cuban diaspora in Miami celebrates US strikes on Havana",
+   "summary": "Hundreds of people flooded Miami's Little Havana neighborhood, the center of the Cuban expatriate community, before dawn Monday to celebrate the news of US military airstrikes on Cuba, cramming into the streets in a raucous gathering not seen since the death of former Cuban…",
+   "link": "https://www.france24.com/en/video/20261229-cuban-diaspora-in-miami-celebrates-us-strikes-on-havana"
+  },
+  {
+   "time": "2026-12-29T11:36:38+00:00",
+   "source": "Al Jazeera",
+   "region": "Middle East",
+   "title": "In Miami, US strikes on Cuba draw mixed emotions",
+   "summary": "Air attacks on Havana port site stir different reactions among Florida’s Cuban American community.",
+   "link": "https://www.aljazeera.com/news/2026/12/29/in-miami-us-strikes-on-cuba-draw-mixed-emotions?traffic_source=rss"
+  },
+  {
+   "time": "2026-12-29T11:34:46+00:00",
+   "source": "Al Jazeera",
+   "region": "Middle East",
+   "title": "Cristiano Ronaldo urges world leaders to ‘stop the wars’",
+   "summary": "Cristiano Ronaldo made an appeal for world peace at the Global Soccer Awards in Dubai.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/cristiano-ronaldo-urges-world-leaders-to-stop-the-wars?traffic_source=rss"
+  },
+  {
+   "time": "2026-12-29T11:34:32+00:00",
+   "source": "CBS News",
+   "region": "United States",
+   "title": "British couple jailed in Iran plead for release in letter",
+   "summary": "Lindsay and Craig Foreman, who have been in jail in Iran for two years, have urged for help in being released from the notorious Evin prison.",
+   "link": "https://www.cbsnews.com/news/iran-british-couple-jailed-plead-release-craig-lindsay-foreman/"
+  },
+  {
+   "time": "2026-12-29T11:33:37+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "The Petrapole moment and what it means for India-Bangladesh relation",
+   "summary": "The activities surrounding Sheikh Hasina’s return to Bangladesh have raised questions about India-Bangladesh ties, as a year prior, India began reaching out to Tarique Rahman and the BNP. Questions are also being raised on the future of bilateral ties between India and…",
+   "link": "https://www.thehindu.com/news/national/the-petrapole-moment-and-what-it-means-for-india-bangladesh-relation/article71868462.ece"
+  },
+  {
+   "time": "2026-12-29T11:31:00+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Meera Velayudhan, historian and women’s rights activist, passes away at 78",
+   "summary": "She was the daughter of Dakshayani Velayudhan, the only Dalit woman in the Constituent Assembly and one of its 15 women members",
+   "link": "https://www.thehindu.com/news/national/kerala/meera-velayudhan-historian-and-womens-rights-activist-passes-away-at-78/article71867340.ece"
+  },
+  {
+   "time": "2026-12-29T11:30:28+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Tamil Nadu CM Vijay inaugurates projects worth ₹418.64 crore in Tirunelveli district",
+   "summary": "He also laid the foundation stones for 44 new projects in the district",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-cm-vijay-inaugurates-projects-worth-41864-crore-in-tirunelveli-district/article71867887.ece"
+  },
+  {
+   "time": "2026-12-29T11:30:01+00:00",
+   "source": "Euronews",
+   "region": "Europe",
+   "title": "Europe’s easiest cities for parents travelling with babies and toddlers",
+   "summary": "Safety, playgrounds, walkability and affordable accommodation all feature in two new rankings of the best destinations for parents travelling with young children.",
+   "link": "https://www.euronews.com/2026/12/29/europes-easiest-cities-for-parents-travelling-with-babies-and-toddlers"
+  },
+  {
+   "time": "2026-12-29T11:29:02+00:00",
+   "source": "France 24",
+   "region": "Europe",
+   "title": "Thousands protest worldwide against US strikes on Cuba",
+   "summary": "Thousands of people rallied in capitals around the world on Monday to protest against US strikes on Havana, carrying banners reading “Hands off Cuba!” and “Yankee go home”. In Paris, several hundred demonstrators gathered in the evening at the Place de la République, a popular…",
+   "link": "https://www.france24.com/en/video/20261229-thousands-protest-worldwide-against-us-strikes-on-cuba"
+  },
+  {
+   "time": "2026-12-29T11:28:48+00:00",
+   "source": "France 24",
+   "region": "Europe",
+   "title": "Putin admits 'responsibility' for missile entering Finland",
+   "summary": "President Vladimir Putin took responsibility on Monday for a Russian cruise missile violating Finnish airspace last week, blaming a \"technical malfunction\" for the incident, which had alarmed Helsinki's NATO and EU partners. Putin, whose comments to a group of journalists were…",
+   "link": "https://www.france24.com/en/video/20261229-putin-admits-responsibility-for-missile-entering-finland"
+  },
+  {
+   "time": "2026-12-29T11:27:13+00:00",
+   "source": "BBC",
+   "region": "UK",
+   "title": "Harry Potter series reaches 46.8m global viewers, Skydance says",
+   "summary": "The TV show has broken HBO's previous record, held by Game of Thrones spin-off House of the Dragon, by nearly 20 million viewers.",
+   "link": "https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "time": "2026-12-29T11:27:12+00:00",
+   "source": "Guardian",
+   "region": "UK",
+   "title": "Poundstretcher puts administrators on notice, with 3,000 jobs at risk",
+   "summary": "Directors of retailer, owned by US private equity firm Fortress, file notice of intention after failing to find buyer The budget retailer Poundstretcher has said it intends to appoint administrators, putting about 3,000 high street jobs at risk across the UK. The directors of…",
+   "link": "https://www.theguardian.com/business/2026/dec/29/poundstretcher-puts-administrators-on-notice-with-3000-jobs-at-risk"
+  },
+  {
+   "time": "2026-12-29T11:27:08+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Granite block kills three workers on night shift at quarry in Andhra Pradesh",
+   "summary": "Three others are seriously injured in the accident during the night shift at a quarry in Chimakurthy",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/granite-block-kills-three-workers-on-night-shift-at-quarry-in-andhra-pradesh/article71867358.ece"
+  },
+  {
+   "time": "2026-12-29T11:23:37+00:00",
+   "source": "BBC",
+   "region": "UK",
+   "title": "Man arrested after woman found dead in Dulwich",
+   "summary": "A man, 43, is arrested on suspicion of murder after a woman in her 60s is found dead in south London.",
+   "link": "https://www.bbc.co.uk/news/articles/c6ewwkd04rq4o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "time": "2026-12-29T11:23:03+00:00",
+   "source": "Al Jazeera",
+   "region": "Middle East",
+   "title": "Britain cannot support US strike on Cuba, Foreign Secretary says",
+   "summary": "Britain cannot support US strike on Cuba, Foreign Secretary says",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/britain-cannot-support-us-strike-on-cuba-foreign-secretary-says?traffic_source=rss"
+  },
+  {
+   "time": "2026-12-29T11:22:54+00:00",
+   "source": "France 24",
+   "region": "Europe",
+   "title": "Breakdancing tries to find its place in Kinshasa",
+   "summary": "Upside down, Melissa Kahindo spins on the cobblestones in the bustling streets of the Congolese capital Kinshasa, where breakdancers pursue their passion, despite prejudice and limited opportunities. Half a dozen breakdancers from the All Premier Crew, wearing yellow t-shirts…",
+   "link": "https://www.france24.com/en/video/20261229-breakdancing-tries-to-find-its-place-in-kinshasa"
+  },
+  {
+   "time": "2026-12-29T11:22:35+00:00",
+   "source": "BBC",
+   "region": "UK",
+   "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+   "summary": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
+   "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "time": "2026-12-29T11:21:06+00:00",
+   "source": "France 24",
+   "region": "Europe",
+   "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress",
+   "summary": "Congressional Democrats furiously pushed back Monday on President Donald Trump’s overnight strikes on Cuba, making clear just days before they take power that they will try and prevent further military action. The strikes in Cuba are accelerating an already contentious fight…",
+   "link": "https://www.france24.com/en/video/20261229-democrats-vow-to-quickly-restrain-trump-on-cuba-once-they-take-power-in-congress"
+  },
+  {
+   "time": "2026-12-29T11:20:54+00:00",
+   "source": "NPR",
+   "region": "United States",
+   "title": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack",
+   "summary": "U.S. strikes against Cuba drew widespread condemnation and the action has divided opinion on Capitol Hill.",
+   "link": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack"
+  },
+  {
+   "time": "2026-12-29T11:20:48+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Minister Veeranjaneya Swamy makes surprise visit to IIT and NEET centre in Tadikonda",
+   "summary": "Social Welfare Minister Dola Sree Bala inspects the dormitory, kitchen and toilets and asks students about the problems they face",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/minister-inspects-tadikonda-iit-neet-excellence-centre/article71868269.ece"
+  },
+  {
+   "time": "2026-12-29T11:19:52+00:00",
+   "source": "BBC",
+   "region": "UK",
+   "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+   "summary": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
+   "link": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "time": "2026-12-29T11:19:27+00:00",
+   "source": "France 24",
+   "region": "Europe",
+   "title": "US strikes on Cuba divide Latin America",
+   "summary": "The US attack on Cuba's capital Havana on Monday has divided countries in the region, with Mexico and Brazil joining Havana's traditional allies Russia and China in denouncing what several leaders described as a violation of international law, while Colombia and Argentina…",
+   "link": "https://www.france24.com/en/video/20261229-us-strikes-on-cuba-divide-latin-america"
+  },
+  {
+   "time": "2026-12-29T11:16:30+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Year of lay-offs, stagnant pay for Keralam’s salaried class",
+   "summary": "Retaining job was the biggest challenge in the IT sector; 2027 is unlikely to be any different, say techies",
+   "link": "https://www.thehindu.com/news/national/kerala/year-of-layoffs-stagnant-pay-for-keralams-salaried-class/article71865905.ece"
+  },
+  {
+   "time": "2026-12-29T11:15:41+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Madurai Corporation council condemns TVK-led govt. over three-day Pongal event",
+   "summary": "Organising a three-day festival was not in good taste amid drought, they argued, and said they would wave black flags at Karnataka CM D.K. Shivakumar",
+   "link": "https://www.thehindu.com/news/cities/Madurai/madurai-corporation-council-condemns-tvk-led-govt-over-three-day-pongal-event/article71868053.ece"
+  },
+  {
+   "time": "2026-12-29T11:13:27+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Indian seafarer killed in drone strike on Antigua and Barbuda-flagged vessel",
+   "summary": "The vessel, MV OCEAN FREEDOM, was in the Strait of Hormuz when it was targeted; Ministry of External Affairs condemned the attack",
+   "link": "https://www.thehindu.com/news/national/indian-seafarer-killed-in-antiagua-and-barbuda-flagged-mv-ocean-freedom-ship-attack/article71867527.ece"
+  },
+  {
+   "time": "2026-12-29T11:10:47+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "JNTU Anantapur secures 56th rank in IIRF Artificial Intelligence Rankings 2026",
+   "summary": "AI research, faculty, jobs and industry links are among the parameters, the Vice-Chancellor H. Sudarsana Rao says",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/jntu-anantapur-secures-56th-rank-in-iirf-artificial-intelligence-rankings-2026/article71867604.ece"
+  },
+  {
+   "time": "2026-12-29T11:10:37+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "U.S. attack on Cuba LIVE updates: Kremlin says Trump did not inform Putin of plans to attack Cuba",
+   "summary": "Trump faces mounting questions over Cuba strikes as protests erupt across Europe",
+   "link": "https://www.thehindu.com/news/international/us-attacks-cuba-strikes-protest-donald-trump-news-december-29-2026-live-updates/article71867271.ece"
+  },
+  {
+   "time": "2026-12-29T11:09:31+00:00",
+   "source": "Guardian",
+   "region": "UK",
+   "title": "First Thing: Cuba says ‘nobody here surrenders’ as Trump threatens further attacks",
+   "summary": "UN security council to hold emergency talks today. Plus, Putin apologizes to Finland for ‘unintentional’ missile incident Good morning. On Monday, a few hours after the US targeted Havana with airstrikes, Miguel Díaz-Canel, Cuba’s communist leader, struck a defiant tone as he…",
+   "link": "https://www.theguardian.com/us-news/2026/dec/29/first-thing-cuba-says-nobody-here-surrenders-as-trump-threatens-further-attacks"
+  },
+  {
+   "time": "2026-12-29T11:01:43+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "‘Hands off Cuba’ slogans rise as Left parties, student groups protest U.S. military attack in Delhi, several detained",
+   "summary": "CPI, CPI(M), CPI(ML) leaders and members of student and youth organisations stage a demonstration carrying ‘Hands off Cuba’ banners, a day after SFI protesters were detained near the U.S. Embassy",
+   "link": "https://www.thehindu.com/news/cities/Delhi/left-parties-student-groups-protest-alleged-us-attack-on-cuba-at-delhis-teen-murti-several-detained/article71868297.ece"
+  },
+  {
+   "time": "2026-12-29T11:01:08+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Andhra Pradesh Pay Revision Commission extends deadline for representations to January 13",
+   "summary": "Submissions that reach the Commission after the revised deadline will not be considered",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-pay-revision-commission-extends-deadline-for-representations-to-january-13/article71868273.ece"
+  },
+  {
+   "time": "2026-12-29T11:00:51+00:00",
+   "source": "Guardian",
+   "region": "UK",
+   "title": "Experts predict about 8,350 US deaths and $129bn in damages from Trump methane plan",
+   "summary": "Former government officials used modelling tools to calculate the human toll of a methane air pollution rollback A new analysis finds that the Environmental Protection Agency (EPA) plan to kill Biden-era methane air pollution limits would cause about 8,350 US deaths and about…",
+   "link": "https://www.theguardian.com/us-news/2026/dec/29/trump-methane-epa-deaths"
+  },
+  {
+   "time": "2026-12-29T11:00:35+00:00",
+   "source": "BBC",
+   "region": "UK",
+   "title": "BBC faces probe over claims £9m cuts could breach Welsh language standards",
+   "summary": "The investigation will assess whether cuts to Radio Cymru programmes comply with Welsh-language standards.",
+   "link": "https://www.bbc.co.uk/news/articles/cxg55y535y61o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "time": "2026-12-29T11:00:28+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Congress leader P. Mohan Raj named TDB president after K. Jayakumar’s demise",
+   "summary": "A meeting of Hindu Ministers, chaired by Keralam Chief Minister V.D. Satheesan, clears Mohan Raj’s name for the post. However, his tenure will be restricted to unexpired term of his predecessor",
+   "link": "https://www.thehindu.com/news/national/kerala/congress-leader-p-mohan-raj-named-tdb-president-after-k-jayakumars-demise/article71868312.ece"
+  },
+  {
+   "time": "2026-12-29T11:00:15+00:00",
+   "source": "Euronews",
+   "region": "Europe",
+   "title": "Latest news bulletin | December 29th, 2026 – Midday",
+   "summary": "Catch up with the most important stories from around Europe and beyond this December 29th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+   "link": "https://www.euronews.com/video/2026/12/29/latest-news-bulletin-december-29th-2026-midday"
+  },
+  {
+   "time": "2026-12-29T10:59:24+00:00",
+   "source": "Al Jazeera",
+   "region": "Middle East",
+   "title": "Gaza tents flood as officials warn storm poses ‘extreme danger’",
+   "summary": "Gaza's Winter Emergency Committee warns that 230,000 families are at risk of flooding as storm brings more rain.",
+   "link": "https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger?traffic_source=rss"
+  },
+  {
+   "time": "2026-12-29T10:58:00+00:00",
+   "source": "BBC",
+   "region": "UK",
+   "title": "Firefighters tackle blaze in derelict hotel",
+   "summary": "People are urged to avoid the area while the firefighters tackle the blaze.",
+   "link": "https://www.bbc.co.uk/news/articles/creddlygvpvxo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "time": "2026-12-29T10:53:42+00:00",
+   "source": "Al Jazeera",
+   "region": "Middle East",
+   "title": "The Cuba attack: A desperate attempt to distract",
+   "summary": "Striking an embargoed island cannot make dismal approval ratings, the Iran debacle and the Epstein files go away.",
+   "link": "https://www.aljazeera.com/opinions/2026/12/29/the-cuba-attack-a-desperate-attempt-to-distract?traffic_source=rss"
+  },
+  {
+   "time": "2026-12-29T10:53:35+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Guntur Collector invites public to name Uppalapadu Bird Festival for ₹10,000 prize",
+   "summary": "Suggestions must be submitted by December 30 for the festival to be held on January 12 and 13",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/guntur-collector-invites-public-to-name-uppalapadu-bird-festival-for-10000-prize/article71868289.ece"
+  },
+  {
+   "time": "2026-12-29T10:53:10+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "India's TFR 2.0 as per NFHS-6; no panel set up on declining fertility: Nadda",
+   "summary": "Responding to questions on policy measures, Mr. Nadda said the government focuses on promoting healthy timing and spacing of pregnancies for the well-being of mothers and children",
+   "link": "https://www.thehindu.com/news/national/indias-tfr-20-as-per-nfhs-6-no-panel-set-up-on-declining-fertility-nadda/article71868311.ece"
+  },
+  {
+   "time": "2026-12-29T10:50:09+00:00",
+   "source": "Euronews",
+   "region": "Europe",
+   "title": "US bombing of Havana seen as Anaconda Plan to force Cuba into deal, analyst says",
+   "summary": "Analyst Rogelio Núñez explains Trump’s strategy to bypass Congress, pressure Cuba’s leadership without sparking a migrant crisis and the impact on Russia, China and wider Latin America.",
+   "link": "https://www.euronews.com/2026/12/29/us-bombing-of-havana-seen-as-anaconda-plan-to-force-cuba-into-deal-analyst-says"
+  },
+  {
+   "time": "2026-12-29T10:49:46+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "How is drought declared in India",
+   "summary": "The declaration of drought is done at the level of the smallest administrative unit, like a ‘taluk ’, ‘mandal’ or district. All or some parts of a State may be declared drought-hit.",
+   "link": "https://www.thehindu.com/sci-tech/energy-and-environment/drought-declaration-2026-tamil-nadu-gujarat-karnataka-explained/article71868234.ece"
+  },
+  {
+   "time": "2026-12-29T10:47:21+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "El Nino | Telangana bets on mulching sheets to retain soil moisture; drip, sprinklers to conserve water",
+   "summary": "Telangana government approves ₹1347 crore special package for crop diversification; Agriculture department Secretary K. Surendra Mohan said that farmers can begin availing the subsidies",
+   "link": "https://www.thehindu.com/news/national/telangana/el-nino-telangana-bets-on-mulching-sheets-to-retain-soil-moisture-drip-sprinklers-to-conserve-water/article71868272.ece"
+  },
+  {
+   "time": "2026-12-29T10:45:31+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Karnataka’s CM presents Kuvempu Rashtriya Puraskara to Rajasthani poet in Kuppali",
+   "summary": "The Chief Minister announced that the annual grant to the Kuvempu Trust would be raised from ₹15 lakh, barely enough to pay salaries, to ₹1 crore",
+   "link": "https://www.thehindu.com/news/national/karnataka/karnatakas-cm-presents-kuvempu-rashtriya-puraskara-to-rajasthani-poet-in-kuppali-says-he-will-give-a-new-shape-to-kuvempu-memorial/article71868345.ece"
+  },
+  {
+   "time": "2026-12-29T10:45:23+00:00",
+   "source": "Guardian",
+   "region": "UK",
+   "title": "UK must break reliance on fossil fuels, energy minister says ahead of Rosebank decision",
+   "summary": "Michael Shanks says government is ‘facing a line in the sand’ as decision on Rosebank oilfield approaches The government is determined to break Britain’s reliance on volatile fossil fuel markets “once and for all”, an energy minister has said, ahead of a policy-defining decision…",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/29/uk-must-break-rosebank-oilfield-reliance-on-fossil-fuels-says-energy-minister"
+  },
+  {
+   "time": "2026-12-29T10:41:31+00:00",
+   "source": "Al Jazeera",
+   "region": "Middle East",
+   "title": "Fight, submit or rise up? What are Cuba’s options after US attack?",
+   "summary": "Havana cuts ties with Washington, but analysts say a deal is still possible if its sovereignty is respected.",
+   "link": "https://www.aljazeera.com/news/2026/12/29/fight-submit-or-rise-up-what-are-cubas-options-after-us-attack?traffic_source=rss"
+  },
+  {
+   "time": "2026-12-29T10:36:47+00:00",
+   "source": "Guardian",
+   "region": "UK",
+   "title": "Great Britain’s grid operator to spend almost £5bn to keep lights on in 2026",
+   "summary": "Households face record annual bill to cover firing up gas plants and turning off windfarms to rebalance network The government’s crisis-hit grid operator is poised to spend almost £5bn to keep the lights on this year after paying high-cost gas plants to take the place of…",
+   "link": "https://www.theguardian.com/business/2026/dec/29/great-britain-energy-operator-neso-spend-5bn-rebalance-grid"
+  },
+  {
+   "time": "2026-12-29T10:35:02+00:00",
+   "source": "Euronews",
+   "region": "Europe",
+   "title": "Lisbon proposes 3-year tenancy to avoid eviction of 90-year-old cancer patient",
+   "summary": "Lisbon council acted to stop the eviction of Ilarina Querub ordered by the court, offering a three-year lease and paying the higher rent. Her family has not yet replied.",
+   "link": "https://www.euronews.com/2026/12/29/lisbon-proposes-3-year-tenancy-to-avoid-eviction-of-90-year-old-cancer-patient"
+  },
+  {
+   "time": "2026-12-29T10:35:02+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Government ensured adequate fertiliser supply despite COVID-19, West Asia war: Chouhan",
+   "summary": "Despite a rise in the global prices of DAP and urea, farmers continued to receive fertilisers at subsidised rates, with the government bearing the burden of the price rise, Agriculture Minister Shivraj Chouhan Singh said",
+   "link": "https://www.thehindu.com/news/national/government-ensured-adequate-fertiliser-supply-despite-covid-19-west-asia-war-chouhan/article71868224.ece"
+  },
+  {
+   "time": "2026-12-29T10:31:46+00:00",
+   "source": "France 24",
+   "region": "Europe",
+   "title": "'Nobody here surrenders': Cuban president reacts to US strikes",
+   "summary": "🇨🇺 Just hours after a #US strike on Cuba, the island’s communist president Miguel Diaz-Canel addressed an anti-American rally, vowing that no one would surrender in the face of US aggression. 🇺🇸",
+   "link": "https://www.france24.com/en/nobody-here-surrenders-cuban-president-reacts-to-us-strikes"
+  },
+  {
+   "time": "2026-12-29T10:28:48+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Adivasi versus Vanvasi: The semantic battle over tribal identity and rights | Explained",
+   "summary": "The confrontation has once again exposed competing understandings of tribal identity and the political and ideological contest surrounding it",
+   "link": "https://www.thehindu.com/news/national/a-parliamentary-confrontation-has-exposed-competing-understandings-of-tribal-identity-and-the-political-and-ideological-contest-surrounding-it/article71868166.ece"
+  },
+  {
+   "time": "2026-12-29T10:26:03+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "As U.S. bombs hit Cuba, Latin America hears Trump’s drums of war",
+   "summary": "Though divided, the Latin American nations don’t see the latest US strikes on Cuba as an isolated incident",
+   "link": "https://www.thehindu.com/news/international/as-us-bombs-hit-cuba-latin-america-hears-trumps-drums-of-war/article71868222.ece"
+  },
+  {
+   "time": "2026-12-29T10:25:13+00:00",
+   "source": "CBS News",
+   "region": "United States",
+   "title": "Photos show scenes in Havana after U.S. strikes on Cuba",
+   "summary": "The U.S. attacked a Cuban naval shipyard​, President Trump announced Monday, saying the airstrikes targeted the island's drone and missile program.",
+   "link": "https://www.cbsnews.com/news/us-strikes-cuba-havana-photos/"
+  },
+  {
+   "time": "2026-12-29T10:25:06+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Medical education expanding, MBBS seats rise from 51,000 to 1.41 lakh in 12 years: Nadda",
+   "summary": "The Union Health Minister told the Rajya Sabha that only about 200 of 1.41 lakh seats were vacant, as Minister of State Anupriya Patel said full immunisation coverage had risen to 98%",
+   "link": "https://www.thehindu.com/news/national/medical-education-expanding-mbbs-seats-rise-from-51000-to-141-lakh-in-12-years-nadda/article71868301.ece"
+  },
+  {
+   "time": "2026-12-29T10:20:24+00:00",
+   "source": "Euronews",
+   "region": "Europe",
+   "title": "Chilean protesters clash with police over river pollution",
+   "summary": "Thousands rally in Santiago against Anglo American, blaming its copper mines for polluting the Mapocho River and demanding closure and cleanup.",
+   "link": "https://www.euronews.com/video/2026/12/29/chilean-protesters-clash-with-police-over-river-pollution"
+  },
+  {
+   "time": "2026-12-29T10:18:34+00:00",
+   "source": "Al Jazeera",
+   "region": "Middle East",
+   "title": "Cubans describe shrapnel falling on homes during US attack",
+   "summary": "Cubans describe shrapnel falling on homes during US attack",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/cubans-describe-shrapnel-falling-on-homes-during-us-attack?traffic_source=rss"
+  },
+  {
+   "time": "2026-12-29T10:17:49+00:00",
+   "source": "Euronews",
+   "region": "Europe",
+   "title": "Calabar carnival transforms Nigerian streets into Africa’s biggest party",
+   "summary": "Dancers in vivid costumes filled Calabar for Nigeria’s Calabar Carnival, celebrating music, dance and culture in Africa’s ‘biggest street party’.",
+   "link": "https://www.euronews.com/video/2026/12/29/calabar-carnival-transforms-nigerian-streets-into-africas-biggest-party"
+  },
+  {
+   "time": "2026-12-29T10:16:28+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "BJP, RSS philosophy has ruined Adivasis: Kharge",
+   "summary": "Initiating a short-duration discussion in the Rajya Sabha on tribals, the Leader of the Opposition said water, forests and land face the greatest threat in BJP-ruled States with large tribal populations",
+   "link": "https://www.thehindu.com/news/national/bjp-rss-philosophy-has-ruined-adivasis-kharge/article71868196.ece"
+  },
+  {
+   "time": "2026-12-29T10:13:30+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "U.S. strikes Cuba: From India to France, how the world has reacted to American attack",
+   "summary": "Following are reactions to U.S. President Donald Trump’s announcement on December 28 that American forces had struck military facilities in Cuba’s capital Havana and destroyed what he described as offensive weapons",
+   "link": "https://www.thehindu.com/news/international/us-strikes-cuba-from-france-to-india-how-the-world-has-reacted-to-american-attack/article71867456.ece"
+  },
+  {
+   "time": "2026-12-29T10:09:46+00:00",
+   "source": "Guardian",
+   "region": "UK",
+   "title": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed",
+   "summary": "Company reports near 80% drop in number of graduate jobs advertised on its website over past four years Jobs in the UK are being “devoured” by artificial intelligence as the technology upends the labour market, the boss of Britain’s biggest recruitment company has said. James…",
+   "link": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed"
+  },
+  {
+   "time": "2026-12-29T10:09:14+00:00",
+   "source": "Guardian",
+   "region": "UK",
+   "title": "UK hasn't seen evidence to justify US strikes on Cuba, says Ed Miliband – video",
+   "summary": "The UK foreign secretary said on Tuesday that Britain could not support Donald Trump’s attack on Cuba and the government had not seen any evidence to justify it. His comment follows US strikes on a military facility and naval shipyard in Havana in the early hours of Monday…",
+   "link": "https://www.theguardian.com/world/video/2026/dec/29/uk-hasnt-seen-evidence-to-justify-us-strikes-on-cuba-says-ed-miliband-video"
+  },
+  {
+   "time": "2026-12-29T10:04:04+00:00",
+   "source": "Guardian",
+   "region": "UK",
+   "title": "Google pranksters trick tourists into visiting ‘puddle’ in Manchester",
+   "summary": "Sightseers left disappointed after travelling for hours to see Levenshulme Waterfall following rapturous online reviews It has been described as “incredible” and “breathtaking”, a waterfall to beat Victoria Falls in Zambia, attracting visitors to Manchester from as far afield as…",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/29/google-pranksters-trick-tourists-levenshulme-waterfall-puddle-manchester"
+  },
+  {
+   "time": "2026-12-29T10:03:12+00:00",
+   "source": "Al Jazeera",
+   "region": "Middle East",
+   "title": "Africa’s cocoa farmers should not foot Europe’s green bill",
+   "summary": "New EU rules demand proof of where cocoa was grown but do not require farmers to be paid for providing it.",
+   "link": "https://www.aljazeera.com/opinions/2026/12/29/africas-cocoa-farmers-should-not-foot-europes-green-bill?traffic_source=rss"
+  },
+  {
+   "time": "2026-12-29T10:01:33+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Why Tamil Nadu’s farmers are rolling their toor dal in red mud again",
+   "summary": "A practice that was discontinued across districts such as Krishnagiri and Erode when chemicals entered agriculture is back, amplifying taste, nutrition and shelf-life",
+   "link": "https://www.thehindu.com/food/features/tamil-farmers-toor-dal-red-mud-mann-kattiya-thuvaram-paruppu-traditional-food/article71863948.ece"
+  },
+  {
+   "time": "2026-12-29T10:00:48+00:00",
+   "source": "Guardian",
+   "region": "UK",
+   "title": "Cuba shows war is lame duck Trump’s hallmark – despite what US voters want",
+   "summary": "The president has unleashed three military campaigns this year despite popular rejection of ‘forever wars’ It doesn’t look like the foreign policy of a democracy renowned for checks and balances – and it surely is not what the US electorate voted for in last month’s midterms. In…",
+   "link": "https://www.theguardian.com/us-news/2026/dec/29/cuba-trump-war"
+  },
+  {
+   "time": "2026-12-29T10:00:48+00:00",
+   "source": "Guardian",
+   "region": "UK",
+   "title": "Odd man out? Vance keeps low profile over Trump’s Cuba attack",
+   "summary": "Intrigue deepens as Hegseth and Rubio appear by president’s side – while VP stays uncharacteristically silent Donald Trump understands television better than most and knows that every image tells a story. Setting out his reasons for striking Cuba during a press conference at his…",
+   "link": "https://www.theguardian.com/us-news/2026/dec/29/jd-vance-trump-cuba-attack"
+  },
+  {
+   "time": "2026-12-29T10:00:40+00:00",
+   "source": "Euronews",
+   "region": "Europe",
+   "title": "Cuba defiant as Trump threatens to 'go all the way' with more US air strikes",
+   "summary": "The United States said it succeeded in destroying a military facility on Monday and alleged stockpiles of drones that it deemed a threat to US national security.",
+   "link": "https://www.euronews.com/2026/12/29/cuba-defiant-as-trump-threatens-to-go-all-the-way-with-more-us-air-strikes"
+  },
+  {
+   "time": "2026-12-29T10:00:00+00:00",
+   "source": "NPR",
+   "region": "United States",
+   "title": "China may prioritize relationship despite rhetoric on U.S. export-control bills",
+   "summary": "A long-time former Chinese envoy to the U.S. tells NPR that Beijing may push back against U.S. tech export controls, while preserving stability in relationship.",
+   "link": "https://www.npr.org/2026/12/29/nx-s1-6093912/china-us-export-control-response"
+  },
+  {
+   "time": "2026-12-29T10:00:00+00:00",
+   "source": "NPR",
+   "region": "United States",
+   "title": "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
+   "summary": "New Polymarket accounts bet on U.S. attack on Cuba hours before the missiles hit, and then withdraw profits \"into the wind,\" analyst says",
+   "link": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading"
+  },
+  {
+   "time": "2026-12-29T09:57:43+00:00",
+   "source": "Guardian",
+   "region": "UK",
+   "title": "Special educational needs overhaul in England is postcode lottery, minister says",
+   "summary": "Georgia Gould says there is ‘a lot of work to do’ as councils warn of shortages of key professionals The government’s overhaul of special needs education in England is patchy and a “postcode lottery”, the schools minister has said, as local authorities warn of a chronically…",
+   "link": "https://www.theguardian.com/education/2026/dec/29/special-educational-needs-send-postcode-lottery-england-minister"
+  },
+  {
+   "time": "2026-12-29T09:55:37+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "2026: Year in Photographs",
+   "summary": "A visual journey across India in 2026 — its people, places, celebrations and everyday stories, captured through powerful photographs",
+   "link": "https://www.thehindu.com/infographics/2026-12-29/2026-in-pictures-defining-photographs-of-the-year/index.html"
+  },
+  {
+   "time": "2026-12-29T09:54:04+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "MSMEs lifeline of Indian economy: Karnataka Governor Sudha Yadav",
+   "summary": "Modern technology and ethical values are essential for global competitiveness, she urges entrepreneurs",
+   "link": "https://www.thehindu.com/news/national/karnataka/msmes-lifeline-of-indian-economy-karnataka-governor-sudha-yadav/article71866268.ece"
+  },
+  {
+   "time": "2026-12-29T09:53:53+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Is Rahul Gandhi following Modi’s 2014 playbook? | The Hindu Analysis",
+   "summary": "Is Rahul Gandhi being projected today the way Narendra Modi was before the 2014 Lok Sabha election? As the Congress positions Rahul Gandhi as a leading voice of resistance against the BJP, his political image has undergone a transformation following the Bharat Jodo Yatra. But…",
+   "link": "https://www.thehindu.com/videos/is-rahul-gandhi-following-modis-2014-playbook-the-hindu-analysis/article71868261.ece"
+  },
+  {
+   "time": "2026-12-29T09:53:41+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Dipke asks villagers in Maharashtra’s Dharashiv to protest over water, education, rural infrastructure",
+   "summary": "Discussions focused on drought, water scarcity, farmer suicides, crop insurance, education and basic rural infrastructure",
+   "link": "https://www.thehindu.com/news/national/maharashtra/dipke-asks-villagers-in-maharashtras-dharashiv-to-protest-over-water-education-rural-infrastructure/article71868225.ece"
+  },
+  {
+   "time": "2026-12-29T09:53:31+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Weathering the 2026 storm: Gold and silver’s contrasting journey",
+   "summary": "Gold's early-year rally gave way to a steep pullback. Silver suffered an even bigger reversal.",
+   "link": "https://www.thehindu.com/infographics/2026-12-29/gold-silver-prices-2026-volatile-market-record-highs-steep-lows/index.html"
+  },
+  {
+   "time": "2026-12-29T09:52:43+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Manipur ambush: 7 Nagas killed near Myanmar border",
+   "summary": "Seven members of the Tangkhul Naga community were killed and two others injured after unidentified gunmen ambushed two vehicles in Manipur’s Kamjong district on December 28. The attack near the India-Myanmar border has heightened tensions in the region. The identity of the…",
+   "link": "https://www.thehindu.com/videos/manipur-ambush-7-nagas-killed-near-myanmar-border/article71868256.ece"
+  },
+  {
+   "time": "2026-12-29T09:44:54+00:00",
+   "source": "NPR",
+   "region": "United States",
+   "title": "Morning news brief",
+   "summary": "President Trump's strike on Cuba raises questions about what comes next, Cuba's president condemns U.S. attack on Havana, Cuban Americans react to U.S. strikes on their home country.",
+   "link": "https://www.npr.org/2026/12/29/nx-s1-6090515/morning-news-brief"
+  },
+  {
+   "time": "2026-12-29T09:44:45+00:00",
+   "source": "NPR",
+   "region": "United States",
+   "title": "U.S. strike on Cuba draws global criticism",
+   "summary": "The U.S. attack on Cuba is drawing widespread international criticism and calls for restraint.",
+   "link": "https://www.npr.org/2026/12/29/nx-s1-6094448/u-s-strike-on-cuba-draws-global-criticism"
+  },
+  {
+   "time": "2026-12-29T09:43:25+00:00",
+   "source": "Al Jazeera",
+   "region": "Middle East",
+   "title": "Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace",
+   "summary": "Top officials accuse Washington of flouting international law and declare solidarity with Cuba after Havana strikes.",
+   "link": "https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace?traffic_source=rss"
+  },
+  {
+   "time": "2026-12-29T09:43:20+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Belagavi district receives third prize for excellence in Implementing ‘Jal Jeevan Mission’",
+   "summary": "ZP CEO Rahul Shinde Receives Award from Union Minister",
+   "link": "https://www.thehindu.com/news/national/karnataka/belagavi-district-receives-third-prize-for-excellence-in-implementing-jal-jeevan-mission/article71865299.ece"
+  },
+  {
+   "time": "2026-12-29T09:38:25+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "India has never been Islamic or Christian country, follows ‘Sanatani’ culture: Ramdev",
+   "summary": "The yoga guru said West Bengal \"gained cultural and religious freedom only in May this year\", referring to the BJP’s State election victory",
+   "link": "https://www.thehindu.com/news/national/west-bengal/india-has-never-been-islamic-or-christian-country-follows-sanatani-culture-ramdev/article71868104.ece"
+  },
+  {
+   "time": "2026-12-29T09:38:12+00:00",
+   "source": "Al Jazeera",
+   "region": "Middle East",
+   "title": "Black Sun, Crusader cross: How far-right symbols spread across borders",
+   "summary": "The far right has a shared set of symbols, drawn from Italian fascist slogans, Nazi imagery and Norse mythology.",
+   "link": "https://www.aljazeera.com/features/longform/2026/12/29/black-sun-crusader-cross-how-far-right-symbols-spread-across-borders?traffic_source=rss"
+  },
+  {
+   "time": "2026-12-29T09:38:05+00:00",
+   "source": "Euronews",
+   "region": "Europe",
+   "title": "An 11-year-old boy is Mongolia's new spiritual leader",
+   "summary": "The Bogd is the Mongolian leader of Tibetan Buddhism, the country's main religion. The selection process is often fraught with geopolitical tension, with China on one side and the Dalai Lama on the other.",
+   "link": "https://www.euronews.com/2026/12/29/an-11-year-old-boy-is-mongolias-new-spiritual-leader"
+  },
+  {
+   "time": "2026-12-29T09:37:05+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Nearly 18,000 vehicles scrapped in Karnataka in three years",
+   "summary": "The State’s three operational Registered Vehicle Scrapping Facilities handled 13,111 private and 4,821 government vehicles since 2023-24",
+   "link": "https://www.thehindu.com/news/national/karnataka/karnataka-scraps-nearly-18000-vehicles-over-13000-privately-owned-and-4821-government-vehicles/article71865810.ece"
+  },
+  {
+   "time": "2026-12-29T09:33:11+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "‘How will whistleblowers be protected?’ Hooda asks in debate on anti-doping bill",
+   "summary": "Participating in the debate on the Bill, which was passed by the Rajya Sabha last week, Deepender Hooda said while his party backs the push to protect athletes from suppliers of banned substances, some issues need more clarity",
+   "link": "https://www.thehindu.com/news/national/how-will-whistleblowers-be-protected-hooda-asks-in-debate-on-anti-doping-bill/article71868182.ece"
+  },
+  {
+   "time": "2026-12-29T09:30:58+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Remunerative prices push up turmeric acreage in Erode despite water shortage",
+   "summary": "Though labour charges, fertiliser prices, and irrigation expenses had raised cultivation costs, prevailing market prices had compensated for the higher expenditure, ensuring reasonable profit margins",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/remunerative-prices-push-up-turmeric-acreage-in-erode-despite-water-shortage/article71868097.ece"
+  },
+  {
+   "time": "2026-12-29T09:30:00+00:00",
+   "source": "Deutsche Welle",
+   "region": "Europe",
+   "title": "Berlin: Police locate illegal pyrotechnics warehouse",
+   "summary": "More than 130 kilograms of explosives were found in a Berlin flat as Germany is getting ready for New Year's Eve. The majority of Germans would support banning private use of pyrotechnics, a new poll found.",
+   "link": "https://www.dw.com/en/berlin-police-locate-illegal-pyrotechnics-warehouse/a-80311876?maca=en-rss-en-top-1022-rdf"
+  },
+  {
+   "time": "2026-12-29T09:29:37+00:00",
+   "source": "France 24",
+   "region": "Europe",
+   "title": "Pope Leo XIV gets a Chow Chow puppy named Max, breaking Vatican tradition",
+   "summary": "Pope Leo XIV now has a pet dog: a fluffy white puppy was given to him in recent weeks, Italian media have reported. The dog – a Chow Chow named Max – lives in the Apostolic Palace.",
+   "link": "https://www.france24.com/en/europe/20261229-pope-leo-xiv-gets-chow-chow-puppy-named-max-breaking-vatican-tradition"
+  },
+  {
+   "time": "2026-12-29T09:24:16+00:00",
+   "source": "Guardian",
+   "region": "UK",
+   "title": "Widespread power outages in Victorian tourism hotspots as bushfire danger makes way for wild winds",
+   "summary": "Damaging winds usher in cool change as Victorian SES registers nearly 1,000 calls for assistance in just six hours Follow our Australia politics live blog for latest updates A cool change sweeping across southern Victoria has brought damaging winds of more than 100 km/h…",
+   "link": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions"
+  },
+  {
+   "time": "2026-12-29T09:23:09+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "J&K: 500 stranded people rescued from snow-hit Sonamarg; 300 more to be evacuated",
+   "summary": "Hundreds of people, including several tourists, were stuck in Sonamarg, which has been buried under mounds of snow in one of the heaviest snowfalls in recent years",
+   "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/jk-500-stranded-people-rescued-from-snow-hit-sonamarg-300-more-to-be-evacuated/article71867655.ece"
+  },
+  {
+   "time": "2026-12-29T09:19:22+00:00",
+   "source": "Euronews",
+   "region": "Europe",
+   "title": "Finland to buy €80mn anti-drone radar after Russian missile strays across border",
+   "summary": "Finland shares a 1,340-kilometre border with Russia and ended decades of neutrality by joining the NATO military alliance in 2023.",
+   "link": "https://www.euronews.com/2026/12/29/finland-to-buy-80mn-anti-drone-radar-after-russian-missile-strays-across-border"
+  },
+  {
+   "time": "2026-12-29T09:17:09+00:00",
+   "source": "Al Jazeera",
+   "region": "Middle East",
+   "title": "Seven killed as ethnic violence flares in India’s Manipur",
+   "summary": "Former Manipur chief minister demands action after deadly ambush amid ongoing ethnic strife in the state.",
+   "link": "https://www.aljazeera.com/news/2026/12/29/seven-killed-as-ethnic-violence-flares-in-indias-manipur?traffic_source=rss"
+  },
+  {
+   "time": "2026-12-29T09:17:07+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Woman can choose abortion on own terms, says High Court; allows student to terminate 27-week pregnancy",
+   "summary": "The woman, a student of dentistry, in her plea stated she comes from a poor background and the pregnancy was a result of a consensual relationship",
+   "link": "https://www.thehindu.com/news/cities/mumbai/woman-can-choose-abortion-on-own-terms-says-high-court-allows-student-to-terminate-27-week-pregnancy/article71868153.ece"
+  },
+  {
+   "time": "2026-12-29T09:15:00+00:00",
+   "source": "Sky News",
+   "region": "UK",
+   "title": "Man arrested over murder of woman in Dulwich",
+   "summary": "A man has been arrested on suspicion of murdering a woman in Dulwich Village in south London.",
+   "link": "https://news.sky.com/story/man-arrested-over-murder-of-woman-in-south-londons-dulwich-13628269"
+  },
+  {
+   "time": "2026-12-29T09:13:04+00:00",
+   "source": "BBC",
+   "region": "UK",
+   "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+   "summary": "One survivor was recovered after the plane came down on Monday, authorities say.",
+   "link": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "time": "2026-12-29T09:12:47+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "India’s ignominious top three: Chennai ranked third in road accidents; Delhi holds the top slot; Bengaluru just shy of the pinnacle",
+   "summary": "According to a report released by the Ministry of Road Transport and Highways, in 2025, Chennai recorded 503 deaths due to accidents on its roads. Though a small reduction from last year, this number places the city in the number three slot on the list of metros recording…",
+   "link": "https://www.thehindu.com/news/cities/chennai/chennai-records-third-highest-number-of-road-accidents-in-india/article71835499.ece"
+  },
+  {
+   "time": "2026-12-29T09:10:25+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Tamil Nadu govt. declares entire State drought-affected",
+   "summary": "CM Vijay orders ₹3,000 crore relief; another ₹3,000 crore allocated for rural employment generation under VB-G RAM G",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/northeast-monsoon-deficit-tamil-nadu-govt-declares-entire-state-drought-affected/article71867440.ece"
+  },
+  {
+   "time": "2026-12-29T09:05:38+00:00",
+   "source": "Al Jazeera",
+   "region": "Middle East",
+   "title": "Salva Kiir seeks to extend 15-year rule in South Sudan election",
+   "summary": "South Sudan President Salva Kiir has launched his campaign for another term after more than 15 years in power.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/salva-kiir-seeks-to-extend-15-year-rule-in-south-sudan-election?traffic_source=rss"
+  },
+  {
+   "time": "2026-12-29T09:04:50+00:00",
+   "source": "Euronews",
+   "region": "Europe",
+   "title": "Au revoir ‘Emily in Paris’: The best European filming locations to visit from the hit show",
+   "summary": "Fancy following in Emily Cooper’s fashionable footsteps? Here are the European destinations, hotels and landmarks that brought together all six seasons.",
+   "link": "https://www.euronews.com/2026/12/29/au-revoir-emily-in-paris-the-best-european-filming-locations-to-visit-from-the-hit-show"
+  },
+  {
+   "time": "2026-12-29T09:04:18+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "V.M. Sudheeran slams Keralam UDF govt over ADGP’s reinstatement; Rajmohan Unnithan backs CM Satheesan",
+   "summary": "Sudheeran says UDF’s handling of the M.R. Ajith Kumar issue has eroded public confidence in government. Unnithan cautions against 'rushing to criticise’ Satheesan",
+   "link": "https://www.thehindu.com/news/national/kerala/vm-sudheeran-slams-keralam-udf-govt-over-adgps-reinstatement-rajmohan-unnithan-backs-cm-satheesan/article71868107.ece"
+  },
+  {
+   "time": "2026-12-29T09:02:54+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Assam Indigenous People’s Party chief escapes unhurt after gunmen fire at vehicle",
+   "summary": "Rajen Timung’s car was hit by a bullet near his residence in Diphu; police recover empty pistol cartridges and launch investigation",
+   "link": "https://www.thehindu.com/news/national/assam/assam-indigenous-peoples-party-chief-escapes-unhurt-after-gunmen-fire-at-vehicle/article71868074.ece"
+  },
+  {
+   "time": "2026-12-29T09:00:45+00:00",
+   "source": "Guardian",
+   "region": "UK",
+   "title": "Are banking hubs doing enough to fill the gap left by shuttered bank branches?",
+   "summary": "Marie Strickland worked at Lloyds in Ripley for 28 years. Now she helps customers of multiple lenders do their banking from a Cash Access UK hub On an overcast December morning in Ripley, Derbyshire, the longtime bank branch staffer Marie Strickland is helping the steady stream…",
+   "link": "https://www.theguardian.com/business/2026/dec/29/banking-hubs-bank-branch-closures-uk-high-street"
+  },
+  {
+   "time": "2026-12-29T08:56:50+00:00",
+   "source": "Guardian",
+   "region": "UK",
+   "title": "Witnesses describe ‘war zone-like’ moment jetski ploughed into swimmers at Melbourne beach, killing two",
+   "summary": "Walid Akoumi, 66, and a 16-year-old Melton West girl were struck and killed by a jetski at Altona beach on Monday Get our breaking news email , free app or daily news podcast Witnesses have described the moment an out-of-control jetski ploughed into swimmers, killing a man and…",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb"
+  },
+  {
+   "time": "2026-12-29T08:46:32+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Nearly half of India’s road deaths involve two-wheelers, but helmet use remains low",
+   "summary": "The share of those not wearing helmets continue to account for more than half the deaths even as fatalities of two-wheeler users in road accidents go up",
+   "link": "https://www.thehindu.com/data/nearly-half-of-indias-road-deaths-involve-two-wheelers-but-helmet-use-remains-low/article71866264.ece"
+  },
+  {
+   "time": "2026-12-29T08:40:19+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "T.N. Minister Vanni Arasu appears before special court in 2008 attack on police sub-inspector case",
+   "summary": "The Koyambedu police had registered a case against 17 persons, including Mr. Vanni Arasu",
+   "link": "https://www.thehindu.com/news/cities/chennai/tn-minister-vanni-arasu-appears-before-special-court-in-2008-attack-on-police-sub-inspector-case/article71867939.ece"
+  },
+  {
+   "time": "2026-12-29T08:39:56+00:00",
+   "source": "Euronews",
+   "region": "Europe",
+   "title": "Three ECB hikes later: Where in Europe do mortgages cost the most now?",
+   "summary": "A new energy crisis pushed the ECB to raise rates three times in 2026. Euronews looked at what a mortgage now costs across the eurozone.",
+   "link": "https://www.euronews.com/2026/12/29/three-ecb-hikes-later-where-in-europe-do-mortgages-cost-the-most-now"
+  },
+  {
+   "time": "2026-12-29T08:38:51+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Telangana makes it through 14 days without any Nipah cases",
+   "summary": "The seventh & last positive test result was reported on December 12. Contacts will be allowed to step out only after 21-day quarantine as the incubation period in a few cases can be up to 21 days, said Telangana Health Department",
+   "link": "https://www.thehindu.com/news/national/telangana/telangana-makes-it-through-14-days-without-any-nipah-cases-seventh-last-positive-test-result-on-december-12/article71867954.ece"
+  },
+  {
+   "time": "2026-12-29T08:31:27+00:00",
+   "source": "Euronews",
+   "region": "Europe",
+   "title": "More than words: How Ukraine's 'Carol of the Bells' became a song of protest and pride",
+   "summary": "From resistance to Hollywood: 'Carol of the Bells' is globally known as a Christmas carol, but in Ukraine, it's also a song that provides comfort and symbolises cultural resistance.",
+   "link": "https://www.euronews.com/2026/12/29/shchedryk-carol-of-the-bells-ukraine-christmas"
+  },
+  {
+   "time": "2026-12-29T08:27:11+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Truck crash kills at least 41 in Nigeria",
+   "summary": "‘Preliminary findings indicated ‌that the driver ​was speeding and lost control of ⁠the truck, which was carrying ‌more than 100 people,’ FRSC commander said",
+   "link": "https://www.thehindu.com/news/international/truck-crash-kills-at-least-41-in-nigeria/article71868066.ece"
+  },
+  {
+   "time": "2026-12-29T08:19:45+00:00",
+   "source": "Guardian",
+   "region": "UK",
+   "title": "Pro-Cuba rallies held across Australia to denounce US military strikes",
+   "summary": "Hundreds gather in Sydney on Tuesday night chanting ‘no war on Cuba’, as Anthony Albanese criticises US action Get our breaking news email , free app or daily news podcast As in cities around the globe, Australia hosted rallies across the country in support of Cuba after the US…",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/29/pro-cuba-rallies-held-across-australia-to-denounce-us-military-strikes"
+  },
+  {
+   "time": "2026-12-29T08:19:35+00:00",
+   "source": "CBS News",
+   "region": "United States",
+   "title": "Putin says Russian missile crossed into Finland unintentionally",
+   "summary": "Russian President Vladimir Putin admitted on Monday that a Russian missile had crossed into Finnish airspace, calling the incident \"unintentional.\"",
+   "link": "https://www.cbsnews.com/news/russia-finland-vladimir-putin-missile-crossed-border/"
+  },
+  {
+   "time": "2026-12-29T08:16:04+00:00",
+   "source": "France 24",
+   "region": "Europe",
+   "title": "K-pop star Rain faces backlash over New Year's Eve Myanmar show",
+   "summary": "Pop star Rain, one of the biggest names in K-pop, is under pressure to cancel a New Year's Eve show in Yangon as critics say the performance risks serving as a \"propaganda tool\" for the Myanmar authorities. The International Court of Justice this year found Myanmar guilty of…",
+   "link": "https://www.france24.com/en/asia-pacific/20261229-k-pop-star-rain-faces-backlash-over-new-year-s-eve-myanmar-show"
+  },
+  {
+   "time": "2026-12-29T08:15:06+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Nirmalam Sabarimala 2.0 cleaning drive launched ahead of Makaravilakku pilgrimage",
+   "summary": "",
+   "link": "https://www.thehindu.com/news/national/kerala/nirmalam-20-cleaning-drive-launched-ahead-of-sabarimala-makaravilakku-pilgrimage/article71867866.ece"
+  },
+  {
+   "time": "2026-12-29T08:02:53+00:00",
+   "source": "Euronews",
+   "region": "Europe",
+   "title": "Greek capital glows as thousands release lanterns into the sky",
+   "summary": "Crowds filled Kotzia Square in Athens for the Night of Wishes, sending lanterns skyward with messages of health, peace and unity ahead of New Year celebrations.",
+   "link": "https://www.euronews.com/video/2026/12/29/greek-capital-glows-as-thousands-release-lanterns-into-the-sky"
+  },
+  {
+   "time": "2026-12-29T07:52:57+00:00",
+   "source": "Al Jazeera",
+   "region": "Middle East",
+   "title": "Malaysia’s Anwar rules out Zahid return as deputy PM, offers new role",
+   "summary": "Leader of the Barisan Nasional coalition offered role as minister in the Prime Minister's Department, Anwar says.",
+   "link": "https://www.aljazeera.com/news/2026/12/29/malaysias-anwar-rules-out-zahid-return-as-deputy-pm-offers-new-role?traffic_source=rss"
+  },
+  {
+   "time": "2026-12-29T07:42:50+00:00",
+   "source": "Al Jazeera",
+   "region": "Middle East",
+   "title": "Children in Yemen’s Sanaa live in fear of going to school",
+   "summary": "Parents in Sanaa prioritise safety over education as escalating air strikes heighten fears for their children's lives.",
+   "link": "https://www.aljazeera.com/features/2026/12/29/children-in-yemens-sanaa-live-in-fear-of-going-to-school?traffic_source=rss"
+  },
+  {
+   "time": "2026-12-29T07:41:49+00:00",
+   "source": "Euronews",
+   "region": "Europe",
+   "title": "Masks mandatory in areas of some Greek hospitals due to flu and coronavirus spike",
+   "summary": "Health Minister Adonis Georgiadis said visits to Emergency Departments are up 30%-40% on the same day in 2025, and expects the epidemic wave to peak after the holidays.",
+   "link": "https://www.euronews.com/2026/12/29/masks-mandatory-in-areas-of-some-greek-hospitals-due-to-flu-and-coronavirus-spike"
+  },
+  {
+   "time": "2026-12-29T07:39:20+00:00",
+   "source": "Al Jazeera",
+   "region": "Middle East",
+   "title": "Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t",
+   "summary": "On the ground in the West Bank and Gaza, reality is already diverging from the new Israeli government’s rhetoric.",
+   "link": "https://www.aljazeera.com/news/2026/12/29/palestine-weekly-illegal-israeli-outposts-razed-rebuilt-under-new-govt?traffic_source=rss"
+  },
+  {
+   "time": "2026-12-29T07:35:56+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Trade resumes at South Bengal’s border land ports day after Hasina’s failed bid to return to Bangladesh",
+   "summary": "Goods transport had been disrupted in the two South Bengal facilities amid tension over Ms. Hasina’s attempt to return since Sunday.",
+   "link": "https://www.thehindu.com/news/national/trade-resumes-at-south-bengals-border-land-ports-day-after-hasinas-failed-bid-to-return-to-bangladesh/article71867721.ece"
+  },
+  {
+   "time": "2026-12-29T07:33:30+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Trump’s Cuba strikes: A dangerous violation of sovereignty | The Hindu Editorial",
+   "summary": "The US airstrikes on Cuba have triggered serious concerns over national sovereignty, international law and the possibility of further military escalation. The Hindu’s editorial argues that President Donald Trump’s military action reflects a broader strategy of economic pressure…",
+   "link": "https://www.thehindu.com/videos/trumps-cuba-strikes-a-dangerous-violation-of-sovereignty-the-hindu-editorial/article71867881.ece"
+  },
+  {
+   "time": "2026-12-29T07:29:14+00:00",
+   "source": "Euronews",
+   "region": "Europe",
+   "title": "Northern exposure: Finland’s Oulu has big ambitions beyond its year as European Capital of Culture",
+   "summary": "Inspired by Austin’s South by Southwest (SXSW), Oulu’s wants its time as European Capital of Culture to grow into the city becoming an annual cultural cornerstone, that attracts a wide range of artists and tech-savvy guests.",
+   "link": "https://www.euronews.com/2026/12/29/northern-exposure-finlands-oulu-has-big-ambitions-beyond-its-year-as-european-capital-of-c"
+  },
+  {
+   "time": "2026-12-29T07:25:23+00:00",
+   "source": "CBS News",
+   "region": "United States",
+   "title": "Russia targeting U.K. banks could impact Americans, experts warn",
+   "summary": "Ukraine says Russia will target London as a global financial hub. Experts tell CBS News it already is, and it could impact \"ordinary American citizens.\"",
+   "link": "https://www.cbsnews.com/news/russia-ukraine-war-target-london-finance-impact-americans/"
+  },
+  {
+   "time": "2026-12-29T07:17:22+00:00",
+   "source": "Euronews",
+   "region": "Europe",
+   "title": "Protesters in US cities rally against Trump’s military strikes on Cuba",
+   "summary": "Protesters in New York and Washington rally against US strikes on Cuba, condemning military intervention and backing Cuban sovereignty.",
+   "link": "https://www.euronews.com/video/2026/12/29/protesters-in-us-cities-rally-against-trumps-military-strikes-on-cuba"
+  },
+  {
+   "time": "2026-12-29T07:16:16+00:00",
+   "source": "France 24",
+   "region": "Europe",
+   "title": "Mexico's Sheinbaum demands 'unconditional respect for Cuba's sovereignty' after US strikes",
+   "summary": "Mexican leftist President Claudia Sheinbaum on Monday slammed US strikes against Cuba, demanding an end to further attacks. Mexico is an ally of Cuba, sending it humanitarian aid and until 2025 supplying oil to help ease the island's energy crisis. There has been a mixed…",
+   "link": "https://www.france24.com/en/latin-america-divided-over-us-strikes-on-cuba"
+  },
+  {
+   "time": "2026-12-29T07:13:33+00:00",
+   "source": "BBC",
+   "region": "UK",
+   "title": "One of the few dogs in the world to wear contact lenses qualifies for Crufts",
+   "summary": "Working bearded collie Shahla was facing retirement three years ago, now she's competing at Crufts.",
+   "link": "https://www.bbc.co.uk/news/articles/ck0jxxxdny65o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "time": "2026-12-29T07:10:25+00:00",
+   "source": "BBC",
+   "region": "UK",
+   "title": "I travelled six hours a day by bus to watch my husband die",
+   "summary": "Lack of end-of-life rural hospital care cost Eileen Jones time with her husband, she says.",
+   "link": "https://www.bbc.co.uk/news/articles/cvze72gk09n2o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "time": "2026-12-29T07:09:31+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Bangladesh continues to witness political violence after Sheikh Hasina's failed bid to return home",
+   "summary": "The Awami League party's announcement last week about Sheikh Hasina's planned return triggered unrest in the country, with clashes, arson and vandalism in several districts that claimed at least 14 lives over the past three days",
+   "link": "https://www.thehindu.com/news/international/bangladesh-continues-to-witness-political-violence-after-sheikh-hasinas-failed-bid-to-return-home/article71867480.ece"
+  },
+  {
+   "time": "2026-12-29T07:06:38+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "India ‘deeply concerned’ over Cuba strike, calls for restraint",
+   "summary": "This turn of developments is deeply concerning and has serious implications for peace and stability in the region, the MEA said in a brief statement",
+   "link": "https://www.thehindu.com/news/national/india-deeply-concerned-over-cuba-strike-calls-for-restraint/article71866085.ece"
+  },
+  {
+   "time": "2026-12-29T07:05:12+00:00",
+   "source": "Al Jazeera",
+   "region": "Middle East",
+   "title": "Photos: Protests erupt worldwide in solidarity with Cuba against US strikes",
+   "summary": "Demonstrators worldwide gather outside US embassies, waving Cuban flags and condemning Washington's military actions.",
+   "link": "https://www.aljazeera.com/gallery/2026/12/29/photos-global-protests-erupt-against-us-strikes-in-solidarity-with-cuba?traffic_source=rss"
+  },
+  {
+   "time": "2026-12-29T07:03:45+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "From siege to open attack: Trump’s actions against Cuba",
+   "summary": "The strike on Cuba rests on an unverified claim about drones, lacks Congressional sanction and goes against an assurance from 1962",
+   "link": "https://www.thehindu.com/news/international/from-siege-to-open-attack-trumps-actions-against-cuba/article71865801.ece"
+  },
+  {
+   "time": "2026-12-29T07:02:51+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Cuba breaks off diplomatic ties with U.S.: Foreign Minister",
+   "summary": "President Miguel Diaz-Canel, writing on X, sought to downplay the impact of the strike, calling it \"limited,\" and urged Cubans to go about their business as usual",
+   "link": "https://www.thehindu.com/news/international/cuba-breaks-off-diplomatic-ties-with-us-foreign-minister/article71867160.ece"
+  },
+  {
+   "time": "2026-12-29T07:02:22+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "U.S.-Cuba tensions escalate: Timeline of key events from 1950s revolution to 2026 strikes",
+   "summary": "Before the December 28 strikes, U.S-Cuba relations were already at their lowest point. Here is a look at U.S.-Cuba relations since the 1950s",
+   "link": "https://www.thehindu.com/news/international/us-cuba-relations-timeline-from-1950s-revolution-to-2026-strikes/article71864685.ece"
+  },
+  {
+   "time": "2026-12-29T07:01:33+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "U.S. launches military strike on Cuba, warns against retaliation",
+   "summary": "Trump says ‘precision strike’ targeted island nation’s drone and missile programme; Cuban President Díaz-Canel calls attack ‘totally unjustified’, but suggests there will be no move to retaliate",
+   "link": "https://www.thehindu.com/news/international/usa-military-strikes-on-cuba-donald-trump-december-28-2026/article71864336.ece"
+  },
+  {
+   "time": "2026-12-29T06:59:49+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "UN Security Council to hold emergency meeting on Cuba on December 29",
+   "summary": "The international community has largely condemned the U.S. attack in the wee hours of Monday (December 28, 2026) on a naval shipyard in Havana",
+   "link": "https://www.thehindu.com/news/international/un-security-council-to-hold-emergency-meeting-on-cuba-on-december-29/article71867176.ece"
+  },
+  {
+   "time": "2026-12-29T06:59:07+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "U.S. hits Cuban military plant that officials said in April made fuel-saving stoves, repaired fishing boats",
+   "summary": "U.S. President Donald Trump now says the plant was also secretly building and testing drones to attack the ‌United States. U.S. authorities have not provided evidence to support his assertion",
+   "link": "https://www.thehindu.com/news/international/us-hits-cuban-military-plant-that-officials-said-in-april-made-fuel-saving-stoves-repaired-fishing-boats/article71867367.ece"
+  },
+  {
+   "time": "2026-12-29T06:58:52+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Thousands of Cubans march in Havana to oppose U.S. attack",
+   "summary": "The march began after a speech by President Miguel Diaz-Canel. Wearing a military ‌uniform, ⁠the 66-year-old leader called on the public to be calm and prepared to ⁠fight in the event of an invasion",
+   "link": "https://www.thehindu.com/news/international/thousands-of-cubans-march-in-havana-to-oppose-us-attack/article71867181.ece"
+  },
+  {
+   "time": "2026-12-29T06:57:57+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups",
+   "summary": "The President did not elaborate, but in the past has frequently targeted ‌Democratic-led Minnesota with rhetoric that critics have called racially inflammatory and has accused some domestic opponents of ‌being ⁠radicals and communists",
+   "link": "https://www.thehindu.com/news/international/trumps-cuba-allegations-revive-cold-war-era-accusations-against-civil-rights-groups/article71867499.ece"
+  },
+  {
+   "time": "2026-12-29T06:57:28+00:00",
+   "source": "NPR",
+   "region": "United States",
+   "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000",
+   "summary": "The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday. Israel says that it's targeting Hamas and other militants who pose a threat and responding to ceasefire violations.",
+   "link": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza"
+  },
+  {
+   "time": "2026-12-29T06:52:56+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Daily Quiz: On the Cuban revolution",
+   "summary": "A quiz on the Cuban revolution and its rocky relationship with the U.S.",
+   "link": "https://www.thehindu.com/news/international/quiz-on-cuban-revolution-rocky-relationship-with-us/article71867742.ece"
+  },
+  {
+   "time": "2026-12-29T06:44:00+00:00",
+   "source": "Deutsche Welle",
+   "region": "Europe",
+   "title": "India news: Seven Naga men shot dead in Manipur",
+   "summary": "The Tangkhul Naga community in Manipur has alleged that the Naga men's vehicles were shot at by Kuki militants. DW has more.",
+   "link": "https://www.dw.com/en/india-news-seven-naga-men-shot-dead-in-manipur/live-80311455?maca=en-rss-en-top-1022-rdf"
+  },
+  {
+   "time": "2026-12-29T06:43:38+00:00",
+   "source": "BBC",
+   "region": "UK",
+   "title": "They left the UK for a better life abroad – how did it work out?",
+   "summary": "Three young Britons explain why they are happy to have moved overseas.",
+   "link": "https://www.bbc.co.uk/news/articles/c3vg2d0d59pwo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "time": "2026-12-29T06:40:41+00:00",
+   "source": "Guardian",
+   "region": "UK",
+   "title": "Tuesday briefing: What happened in Cuba, and what comes next?",
+   "summary": "In today’s newsletter: After US air strikes on Cuba’s capital, international leaders are calling for restraint, while President Trump side steps questions about the lawfulness of the attack Good morning. Across the world, thousands of people have been out on the streets to…",
+   "link": "https://www.theguardian.com/world/2026/dec/29/tuesday-briefing-what-happened-in-cuba-and-what-comes-next"
+  },
+  {
+   "time": "2026-12-29T06:37:58+00:00",
+   "source": "Al Jazeera",
+   "region": "Middle East",
+   "title": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
+   "summary": "Nakilat reports no crew injuries after the Bu Samra gas carrier is hit in the Strait of Hormuz.",
+   "link": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss"
+  },
+  {
+   "time": "2026-12-29T06:35:16+00:00",
+   "source": "Euronews",
+   "region": "Europe",
+   "title": "Russian strikes kill three in Ukraine's northeast as both sides reportedly prepare prisoner swap",
+   "summary": "The war, launched by Russia in 2022, will enter its sixth year in 2027, with the Kremlin showing no sign of wanting to end the fighting.",
+   "link": "https://www.euronews.com/2026/12/29/russian-strikes-kill-three-in-ukraines-northeast-as-kyiv-and-moscow-prepare-prisoner-swap"
+  },
+  {
+   "time": "2026-12-29T06:35:00+00:00",
+   "source": "Sky News",
+   "region": "UK",
+   "title": "Iran war 'adds more than £13bn to UK petrol and diesel bills'",
+   "summary": "The war in Iran has cost UK drivers and businesses more than £13bn in extra fuel bills, according to analysis.",
+   "link": "https://news.sky.com/story/iran-war-adds-more-than-13bn-to-uk-petrol-and-diesel-bills-13628239"
+  },
+  {
+   "time": "2026-12-29T06:31:25+00:00",
+   "source": "Al Jazeera",
+   "region": "Middle East",
+   "title": "China’s Wang slams US attack on Cuba but hails ‘historic’ year in US ties",
+   "summary": "Foreign minister's yearend speech on US-China relations includes criticism of 'arbitrary' US attack on Cuba.",
+   "link": "https://www.aljazeera.com/news/2026/12/29/chinas-wang-slams-us-attack-on-cuba-but-hails-historic-year-in-us-ties?traffic_source=rss"
+  },
+  {
+   "time": "2026-12-29T06:29:53+00:00",
+   "source": "Euronews",
+   "region": "Europe",
+   "title": "Fuelling up in Spain can save Portuguese drivers over €30 on 50 litres of petrol",
+   "summary": "Fuel prices rise again in Portugal this week. Comparing costs, filling up in Spain is a better option for those near the border; in some cases savings exceed 30 euros.",
+   "link": "https://www.euronews.com/2026/12/29/fuelling-up-in-spain-can-save-portuguese-drivers-over-30-on-50-litres-of-petrol"
+  },
+  {
+   "time": "2026-12-29T06:29:50+00:00",
+   "source": "NPR",
+   "region": "United States",
+   "title": "Putin admits Russian missile crossed into Finland in an 'unintentional' incident",
+   "summary": "Russia's President Vladimir Putin said the missile crossed into Finland last week due to a \"technical malfunction\" in a rare admission for the usually defiant Russian leader.",
+   "link": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile"
+  },
+  {
+   "time": "2026-12-29T06:29:22+00:00",
+   "source": "BBC",
+   "region": "UK",
+   "title": "The 86-year-old explorer rescuing cavers since the 1960s",
+   "summary": "The Scottish Cave Rescue Organisation has to prepare for the worst-case scenarios.",
+   "link": "https://www.bbc.co.uk/news/articles/cvglrwjx2wk8o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "time": "2026-12-29T06:25:22+00:00",
+   "source": "Al Jazeera",
+   "region": "Middle East",
+   "title": "Climate change linked to 19 of 24 extreme weather events in 2026: Report",
+   "summary": "Heatwaves, fires and floods hit six continents, with El Nino only part of the story, according to a new climate report.",
+   "link": "https://www.aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report?traffic_source=rss"
+  },
+  {
+   "time": "2026-12-29T06:24:00+00:00",
+   "source": "Deutsche Welle",
+   "region": "Europe",
+   "title": "Germany news: Several still missing after Leverkusen building collapse",
+   "summary": "Rescuers are searching for several missing after an an apartment building in Leverkusen collapsed, killing at least two. The armed forces commissioner says Germany's military is still too weak. DW has more.",
+   "link": "https://www.dw.com/en/germany-news-several-still-missing-after-leverkusen-building-collapse/live-80311444?maca=en-rss-en-top-1022-rdf"
+  },
+  {
+   "time": "2026-12-29T06:18:36+00:00",
+   "source": "BBC",
+   "region": "UK",
+   "title": "How my childhood inspired me to become a magistrate",
+   "summary": "Volunteers sitting in judgement are drawing on their experience growing up, from divorce to war.",
+   "link": "https://www.bbc.co.uk/news/articles/cmx27q23v55eo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "time": "2026-12-29T06:17:17+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Bangladesh slams Sheikh Hasina’s attempt to return, renews extradition demand",
+   "summary": "Bangladesh Ministry of Foreign Affairs flags ‘extent of facilitation by the authorities on the Indian side’; says incident was preceded and accompanied by “widespread acts of violence and terror” by supporters of the Awami League",
+   "link": "https://www.thehindu.com/news/international/bangladesh-slams-sheikh-hasinas-attempt-to-return-renews-extradition-demand/article71867526.ece"
+  },
+  {
+   "time": "2026-12-29T06:02:48+00:00",
+   "source": "Euronews",
+   "region": "Europe",
+   "title": "An environmental ‘triple threat’: Will Europe’s cities soon become unliveable?",
+   "summary": "Scientists have warned that exposure to extreme heat, extreme rainfall and sea-level rise could soar in fast-growing cities.",
+   "link": "https://www.euronews.com/2026/12/29/an-environmental-triple-threat-will-europes-cities-soon-become-unliveable"
+  },
+  {
+   "time": "2026-12-29T06:02:34+00:00",
+   "source": "Euronews",
+   "region": "Europe",
+   "title": "Report warns hidden indoor air pollution and cooking smoke raise lung cancer risk",
+   "summary": "The World Health Organization estimates that indoor air pollution led to around 2.9 million premature deaths in 2021.",
+   "link": "https://www.euronews.com/2026/12/29/report-warns-hidden-indoor-air-pollution-and-cooking-smoke-raise-lung-cancer-risk"
+  },
+  {
+   "time": "2026-12-29T06:01:51+00:00",
+   "source": "Euronews",
+   "region": "Europe",
+   "title": "No budget, no deal? Four scenarios for the EU budget as Europe heads into election season",
+   "summary": "With the EU's budget talks on hold until the new year and a busy electoral calendar looming, Euronews explores four scenarios for how the negotiations could unfold in 2027.",
+   "link": "https://www.euronews.com/2026/12/29/no-budget-no-deal-four-scenarios-for-the-eu-budget-as-europe-heads-into-election-season"
+  },
+  {
+   "time": "2026-12-29T06:00:42+00:00",
+   "source": "Guardian",
+   "region": "UK",
+   "title": "Britons urged to look out for heart attack and cardiac arrest symptoms amid seasonal surge",
+   "summary": "NHS data from previous years shows rises in hospital admissions for heart issues on 30 and 31 December Millions of Britons have been urged to look out for symptoms of heart attacks and cardiac arrests, as figures show a surge in cases in the last 48 hours of the year. On…",
+   "link": "https://www.theguardian.com/society/2026/dec/29/nhs-heart-attack-cardiac-arrest-symptoms-seasonal-surge"
+  },
+  {
+   "time": "2026-12-29T06:00:42+00:00",
+   "source": "Guardian",
+   "region": "UK",
+   "title": "Ukraine on track to connect most renewable energy in almost five years",
+   "summary": "Country expected to add enough new wind and solar projects to power the equivalent of nearly 2m homes Ukraine is on track to connect more renewable energy capacity in 2026 than in any year since Russia’s full-scale invasion almost five years ago, according to industry figures…",
+   "link": "https://www.theguardian.com/environment/2026/dec/29/ukraine-renewable-energy-wind-solar-power"
+  },
+  {
+   "time": "2026-12-29T06:00:33+00:00",
+   "source": "Euronews",
+   "region": "Europe",
+   "title": "Latest news bulletin | December 29th, 2026 – Morning",
+   "summary": "Catch up with the most important stories from around Europe and beyond this December 29th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+   "link": "https://www.euronews.com/video/2026/12/29/latest-news-bulletin-december-29th-2026-morning"
+  },
+  {
+   "time": "2026-12-29T06:00:23+00:00",
+   "source": "Euronews",
+   "region": "Europe",
+   "title": "What’s new in Europe in 2027: Reasons to visit basically every country on the continent",
+   "summary": "From marking the European Year of the Normans in France to taking a dip in Copenhagen’s new Water Culture House, here’s where you should be headed on the continent in 2027.",
+   "link": "https://www.euronews.com/2026/12/29/whats-new-in-europe-in-2027-reasons-to-visit-basically-every-country-on-the-continent"
+  },
+  {
+   "time": "2026-12-29T06:00:03+00:00",
+   "source": "France 24",
+   "region": "Europe",
+   "title": "Bangladesh accuses Indian authorities of role in ousted leader Hasina's return bid",
+   "summary": "Bangladesh on Tuesday said it had \"grave concerns\" over the alleged involvement of Indian authorities in a bid by ousted leader Sheikh Hasina to return via the India-Bangladesh land border. Hasina, who faces a death sentence in Bangladesh for crimes against humanity, has been…",
+   "link": "https://www.france24.com/en/asia-pacific/20261229-bangladesh-accuses-indian-authorities-of-role-in-ousted-leader-hasina-s-return-bid"
+  },
+  {
+   "time": "2026-12-29T05:53:47+00:00",
+   "source": "Guardian",
+   "region": "UK",
+   "title": "Hawthorn AFL player Jarman Impey dies in boating accident on Murray River",
+   "summary": "Tributes flow for 31-year-old All-Australian defender Warning: This article contains references to an Indigenous Australian believed to have died Sam Mitchell was close to tears as he paid tribute to Jarman Impey, saying he was in shock after the death of the popular AFL…",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/29/missing-man-boat-capsize-murray-river-torrumbarry-victoria-nsw-border-ntwnfb"
+  },
+  {
+   "time": "2026-12-29T05:48:49+00:00",
+   "source": "BBC",
+   "region": "UK",
+   "title": "Small boat arrivals fell in 2026 - what might be behind the drop?",
+   "summary": "The government says its strategy of going after people smugglers is working - opposition parties claim it is failing to \"smash the gangs\".",
+   "link": "https://www.bbc.co.uk/news/articles/c64gg5nzdd15o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "time": "2026-12-29T05:45:00+00:00",
+   "source": "Al Jazeera",
+   "region": "Middle East",
+   "title": "Iran war live: Araghchi calls US a threat to global peace; Hormuz ships hit",
+   "summary": "Iran's Foreign Minister Abbas Araghchi calls the US a 'significant and urgent threat' to global peace.",
+   "link": "https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz?traffic_source=rss"
+  },
+  {
+   "time": "2026-12-29T05:40:40+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Former Bangladesh captain Mashrafe Mortaza arrested in Dhaka: Report",
+   "summary": "The police department did not provide details of any case or the allegations that led to their arrests",
+   "link": "https://www.thehindu.com/news/international/former-bangladesh-captain-mashrafe-mortaza-arrested-in-dhaka-report/article71867579.ece"
+  },
+  {
+   "time": "2026-12-29T05:36:01+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Three global developments to watch in 2027",
+   "summary": "",
+   "link": "https://www.thehindu.com/news/international/the-view-from-india-three-global-developments-to-watch-in-2027/article71864855.ece"
+  },
+  {
+   "time": "2026-12-29T05:34:15+00:00",
+   "source": "Guardian",
+   "region": "UK",
+   "title": "Cuba’s leader says country will not surrender as Trump issues threats after US strike",
+   "summary": "China and EU among those condemning strikes as violation of international law as Trump leaves door open to further attacks US attack on Cuba – latest updates Cuba’s communist leader vowed never to surrender despite the prospect of more US attacks after president Donald Trump…",
+   "link": "https://www.theguardian.com/world/2026/dec/29/cuba-leader-no-surrender-us-trump-threatens-more-strikes"
+  },
+  {
+   "time": "2026-12-29T05:32:07+00:00",
+   "source": "Euronews",
+   "region": "Europe",
+   "title": "Real wages in 2027: Where in Europe will workers be better or worse off?",
+   "summary": "Workers across Europe can expect higher pay in 2027, but the latest European Commission forecasts show that rising prices will eat into most of these gains, with big differences from one country to another.",
+   "link": "https://www.euronews.com/2026/12/29/real-wages-in-2027-where-in-europe-will-workers-be-better-or-worse-off"
+  },
+  {
+   "time": "2026-12-29T05:27:58+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in U.S. Congress",
+   "summary": "The strikes in Cuba are accelerating an already contentious fight between Trump and the incoming Democratic majority over the President's use of military force. Democrats have pledged to end Trump's war in Iran",
+   "link": "https://www.thehindu.com/news/international/democrats-vow-to-quickly-restrain-trump-on-cuba-once-they-take-power-in-us-congress/article71867314.ece"
+  },
+  {
+   "time": "2026-12-29T05:22:18+00:00",
+   "source": "Al Jazeera",
+   "region": "Middle East",
+   "title": "Thousands march in Havana to condemn US military strikes",
+   "summary": "Thousands of Cubans have marched with President Miguel Díaz-Canel in Havana to condemn US strikes on the country.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/thousands-march-in-havana-to-condemn-us-military-strikes?traffic_source=rss"
+  },
+  {
+   "time": "2026-12-29T05:18:53+00:00",
+   "source": "BBC",
+   "region": "UK",
+   "title": "Why has the US struck Cuba and what do we know so far?",
+   "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+   "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "time": "2026-12-29T05:00:42+00:00",
+   "source": "Guardian",
+   "region": "UK",
+   "title": "Burnham should ensure 99% of people live within a mile of free community space, says thinktank",
+   "summary": "People in England hit by ‘double whammy’ of ‘shrinking social worlds’, particularly in deprived areas, say experts Andy Burnham’s pledge to reverse the “social vandalism” of austerity should ensure that 99% of people live within a mile of a library, youth club or green space, a…",
+   "link": "https://www.theguardian.com/society/2026/dec/29/andy-burnham-10-year-plan-free-community-space"
+  },
+  {
+   "time": "2026-12-29T04:57:00+00:00",
+   "source": "Guardian",
+   "region": "UK",
+   "title": "‘Extremely dangerous’ drug cocktail known as Happy Water seized for first time in Australia",
+   "summary": "Happy Water has led to hospitalisations and deaths overseas, while batch found by federal police had high dose of MDMA Get our breaking news email , free app or daily news podcast A highly dangerous synthetic drug cocktail popular in south-east Asia has been seized for the first…",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/29/extremely-dangerous-drug-cocktail-happy-water-seized-for-first-time-australia-ntwnfb"
+  },
+  {
+   "time": "2026-12-29T04:56:34+00:00",
+   "source": "BBC",
+   "region": "UK",
+   "title": "Samantha Morton says being in The Odyssey 'has changed my life'",
+   "summary": "\"I feel like the cat who's got the cream,\" says the actress, who's been nominated for a Golden Globe for her role.",
+   "link": "https://www.bbc.co.uk/news/articles/cm3ww8xqgqjlo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "time": "2026-12-29T04:52:44+00:00",
+   "source": "Euronews",
+   "region": "Europe",
+   "title": "Democrats vow to restrain Trump on Cuba once they take control of Congress in January",
+   "summary": "Trump has insisted that Cuban drones posed a “direct threat” to the US homeland, providing no evidence, and US military officials have not publicly highlighted any military threat from Cuba during his time in office.",
+   "link": "https://www.euronews.com/2026/12/29/democrats-vow-to-restrain-trump-on-cuba-once-they-take-control-of-congress-in-january"
+  },
+  {
+   "time": "2026-12-29T04:36:45+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Chinese Foreign Minister hails ‘historic’ year in U.S. ties",
+   "summary": "The world's two largest economies have, for over a year, navigated a shaky truce to a trade war started by U.S. President Donald Trump after the beginning of his second term in January 2025",
+   "link": "https://www.thehindu.com/news/international/chinese-foreign-minister-hails-historic-year-in-us-ties/article71867431.ece"
+  },
+  {
+   "time": "2026-12-29T04:30:06+00:00",
+   "source": "France 24",
+   "region": "Europe",
+   "title": "Russia and Ukraine set to swap hundreds more POWs, Moscow lawmaker says",
+   "summary": "Russia and Ukraine will swap 700 prisoners of war each this week, a Moscow lawmaker said on Monday, following on from previous US-brokered exchanges earlier in December that saw hundreds of prisoners returned home.",
+   "link": "https://www.france24.com/en/europe/20261229-russia-and-ukraine-set-to-swap-hundreds-more-pows-moscow-lawmaker-says"
+  },
+  {
+   "time": "2026-12-29T04:02:33+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "13 dead in Bolivia in El Nino-linked heat wave",
+   "summary": "El Nino, a cyclical phenomenon that raises temperatures in the Pacific Ocean and disrupts precipitation patterns across the globe, has led to severe droughts in Central America and heavy rains and flooding in Andean countries",
+   "link": "https://www.thehindu.com/news/international/13-dead-in-bolivia-in-el-nino-linked-heat-wave/article71864318.ece"
+  },
+  {
+   "time": "2026-12-29T03:59:08+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Malaysia's Anwar drops Ahmad Zahid as deputy PM, offers him new role",
+   "summary": "Barisan Nasional announced on December 21 that it ​would withdraw support for ‌PM Anwar, prompting the intervention of Malaysia’s king, who urged the bloc’s ministers to remain in their posts to ensure political ‌stability",
+   "link": "https://www.thehindu.com/news/international/malaysias-anwar-drops-ahmad-zahid-as-deputy-pm-offers-him-new-role/article71867380.ece"
+  },
+  {
+   "time": "2026-12-29T03:53:00+00:00",
+   "source": "Deutsche Welle",
+   "region": "Europe",
+   "title": "US: Powerful storm kills several people on East Coast",
+   "summary": "More than 1,750 flights were canceled and nearly 700,000 homes and businesses were left without power as a powerful storm engulfed the US East Coast.",
+   "link": "https://www.dw.com/en/us-powerful-storm-kills-several-people-on-east-coast/a-80311250?maca=en-rss-en-top-1022-rdf"
+  },
+  {
+   "time": "2026-12-29T03:42:00+00:00",
+   "source": "MercoPress",
+   "region": "South America",
+   "title": "FIDC says Punta Arenas shipping route is private and unrelated to Sea Lion",
+   "summary": "The Falkland Islands Development Corporation (FIDC) has said the planned shipping route between Punta Arenas and the Falklands is a private commercial operation with \"no connection or association\" with the Sea Lion oil project, following what it called \"much speculation and…",
+   "link": "https://en.mercopress.com/2026/12/29/fidc-says-punta-arenas-shipping-route-is-private-and-unrelated-to-sea-lion?utm_medium=rss&utm_campaign=rss"
+  },
+  {
+   "time": "2026-12-29T03:39:00+00:00",
+   "source": "MercoPress",
+   "region": "South America",
+   "title": "Cuba strike: Argentina and Colombia back it, Brazil and Mexico condemn it",
+   "summary": "The US air strike on facilities in Havana has divided Latin American governments. Argentina and Colombia backed the operation, while Brazil and Mexico condemned it as a violation of international law. Chile called for dialogue, Peru avoided condemning it and Venezuela remained…",
+   "link": "https://en.mercopress.com/2026/12/29/cuba-strike-argentina-and-colombia-back-it-brazil-and-mexico-condemn-it?utm_medium=rss&utm_campaign=rss"
+  },
+  {
+   "time": "2026-12-29T03:38:53+00:00",
+   "source": "Guardian",
+   "region": "UK",
+   "title": "At least three killed as powerful storm batters US east coast",
+   "summary": "Three people died when trees fell amid the storm, which also disrupted travel and knocked out power to hundreds of thousands of homes and businesses At least three people were killed on Monday in a powerful storm that hit the eastern seaboard, knocking down trees and power lines…",
+   "link": "https://www.theguardian.com/us-news/2026/dec/28/us-weather-storm-rain-snow"
+  },
+  {
+   "time": "2026-12-29T03:21:17+00:00",
+   "source": "BBC",
+   "region": "UK",
+   "title": "Be vigilant for end-of-year heart attack spike, NHS warns",
+   "summary": "NHS warns festive period seems to increase risk - and sets out the signs to look out for.",
+   "link": "https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "time": "2026-12-29T03:13:37+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Several dead as powerful storm hits U.S. East Coast with rain and snow",
+   "summary": "Two people were killed by a falling tree in rural Virginia early Monday, while a man was killed in a New York City suburb later in the day when a tree fell on his car",
+   "link": "https://www.thehindu.com/news/international/several-dead-as-powerful-storm-hits-east-coast-with-rain-and-snow/article71867329.ece"
+  },
+  {
+   "time": "2026-12-29T03:12:19+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Flight disruptions ripple across the Americas after U.S. attack on Cuba",
+   "summary": "Flight cancellations and delays have piled up in Cuba and at major U.S. gateways to the island, including Miami",
+   "link": "https://www.thehindu.com/news/international/flight-disruptions-ripple-across-the-americas-after-us-attack-on-cuba/article71866558.ece"
+  },
+  {
+   "time": "2026-12-29T03:11:34+00:00",
+   "source": "BBC",
+   "region": "UK",
+   "title": "Special educational needs reform rollout 'patchy', minister says",
+   "summary": "Councils say a \"chronic short supply\" of speech and language therapists could undermine the plans.",
+   "link": "https://www.bbc.co.uk/news/articles/cqn00l7z008zo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "time": "2026-12-29T03:00:37+00:00",
+   "source": "Guardian",
+   "region": "UK",
+   "title": "Black Box: The Chatbots | 14 days | Ep 2 – podcast",
+   "summary": "Virginia man Jon Ganz was rebuilding his life after spending more than two decades in prison for a horrific crime. Last year he got a prompt on his phone that his wife, Rachel, believes changed their lives for ever. It was from Google, inviting him to try the company’s AI…",
+   "link": "https://www.theguardian.com/news/audio/2026/dec/29/black-box-the-chatbots-14-days-podcast"
+  },
+  {
+   "time": "2026-12-29T02:49:28+00:00",
+   "source": "BBC",
+   "region": "UK",
+   "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+   "summary": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.",
+   "link": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "time": "2026-12-29T02:48:54+00:00",
+   "source": "France 24",
+   "region": "Europe",
+   "title": "Live: China warns US strikes on Cuba could 'undermine' peace in Latin America",
+   "summary": "China warned on Tuesday that US strikes on Cuba could \"undermine\" peace in Latin America as protests against the attacks took place in cities across the globe. An emergency UN Security Council meeting over the strikes will take place in New York on Tuesday morning, the Russian…",
+   "link": "https://www.france24.com/en/americas/20261229-live-un-security-council-to-hold-emergency-meeting-on-us-strikes-on-cuba"
+  },
+  {
+   "time": "2026-12-29T02:29:20+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "One dead in California gurdwara shooting; police say altercation hours before attack",
+   "summary": "A person initially detained has been released; sheriff’s office says “nothing indicates that the shooting was an act of bias, driven by anti-religious sentiment, or that the Sikh community was intentionally targeted\"",
+   "link": "https://www.thehindu.com/news/international/california-sikh-gurudwara-shooting-death-police-updates/article71867279.ece"
+  },
+  {
+   "time": "2026-12-29T02:25:03+00:00",
+   "source": "France 24",
+   "region": "Europe",
+   "title": "Brazil, Canada and Mexico urge US to halt further strikes on Cuba",
+   "summary": "Brazil, Canada and Mexico called on the United States on Monday to avoid further military action against Cuba, urging Washington to respect the island's sovereignty and pursue diplomacy after President Donald Trump announced a strike on a Havana naval shipyard.",
+   "link": "https://www.france24.com/en/americas/20261229-brazil-canada-and-mexico-urge-us-to-halt-further-strikes-on-cuba"
+  },
+  {
+   "time": "2026-12-29T02:23:25+00:00",
+   "source": "CGTN",
+   "region": "China",
+   "title": "China's 'unmanned flying truck' completes 500 km cargo test flight",
+   "summary": "China's independently developed HH-200 commercial unmanned aerial transport system successfully completed a 500-kilometer cargo verification flight on Monday.",
+   "link": "https://news.cgtn.com/news/2026-12-29/China-s-unmanned-flying-truck-completes-500-km-cargo-test-flight-1Tgkb46VYek/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China"
+  },
+  {
+   "time": "2026-12-29T02:04:52+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Sheikh Hasina cleared Indian immigration on her own passport",
+   "summary": "Senior official says she was allowed to clear Indian immigration at Petrapole as Indian authorities did not get any written notice of Dhaka’s decisions to revoke her diplomatic passport in 2024 and cancel her regular passport in 2025",
+   "link": "https://www.thehindu.com/news/national/sheikh-hasina-cleared-indian-immigration-on-her-own-passport/article71865656.ece"
+  },
+  {
+   "time": "2026-12-29T01:41:10+00:00",
+   "source": "BBC",
+   "region": "UK",
+   "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+   "summary": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
+   "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "time": "2026-12-29T01:01:47+00:00",
+   "source": "BBC",
+   "region": "UK",
+   "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
+   "summary": "The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning.",
+   "link": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "time": "2026-12-29T00:47:40+00:00",
+   "source": "France 24",
+   "region": "Europe",
+   "title": "Death toll in Gaza Strip reaches 75,000, health ministry says",
+   "summary": "Gaza's health ministry said Monday that the territory's death toll has reached 75,000, more than a year after a US-brokered ceasefire took effect. Thousands more people remain missing beneath the rubble, while continued Israeli strikes have killed at least 1,849 Palestinians…",
+   "link": "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says"
+  },
+  {
+   "time": "2026-12-29T00:44:56+00:00",
+   "source": "NPR",
+   "region": "United States",
+   "title": "How Berlin is trying to get ahead of New Year's Eve fireworks accidents",
+   "summary": "New Year's Eve in Berlin descends into explosive chaos every year. Emergency responders are calling for a fireworks ban, and a hospital has launched a program to educate kids about fireworks safety.",
+   "link": "https://www.npr.org/2026/12/28/nx-s1-6087803/how-berlin-is-trying-to-get-ahead-of-new-years-eve-fireworks-accidents"
+  },
+  {
+   "time": "2026-12-29T00:34:30+00:00",
+   "source": "Guardian",
+   "region": "UK",
+   "title": "One person killed and others injured in California Sikh temple shooting",
+   "summary": "Police say one suspect arrested after shooting at busy temple in French Camp on Sunday A shooting at a Sikh temple in central California has left one man dead and five others in the hospital, authorities said. The shooting was reported at the temple, also known as a gurdwara, in…",
+   "link": "https://www.theguardian.com/us-news/2026/dec/28/sikh-temple-shooting-northern-california"
+  },
+  {
+   "time": "2026-12-29T00:32:47+00:00",
+   "source": "CGTN",
+   "region": "China",
+   "title": "'Another illegal war': US lawmakers lambast US strikes on Cuba",
+   "summary": "US members of Congress on Monday blasted the military strikes on Cuba, vowing to rein in US President Donald Trump's war powers when Democrats take control of Congress next week.",
+   "link": "https://news.cgtn.com/news/2026-12-29/-Another-illegal-war-US-lawmakers-lambast-US-strikes-on-Cuba-1Tge4Pv121O/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World"
+  },
+  {
+   "time": "2026-12-29T00:31:08+00:00",
+   "source": "CGTN",
+   "region": "China",
+   "title": "Cuban president rejects dialogue under coercion",
+   "summary": "Cuban President Miguel Diaz-Canel on Monday denied that Cuba had sought dialogue with the United States following US military strikes on the island, saying his country would not engage in dialogue under coercion or intimidation.",
+   "link": "https://news.cgtn.com/news/2026-12-29/Cuban-president-rejects-dialogue-under-coercion-1TgdlaC2OXu/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World"
+  },
+  {
+   "time": "2026-12-29T00:25:11+00:00",
+   "source": "CBS News",
+   "region": "United States",
+   "title": "Cuba warns U.S. it \"will respond forcefully\" to further attacks",
+   "summary": "Cuba's prime minister said Monday the country \"will respond forcefully\" to any further strikes after U.S. attack",
+   "link": "https://www.cbsnews.com/news/cuba-us-strike-respond-forcefully-further-strikes/"
+  },
+  {
+   "time": "2026-12-29T00:24:42+00:00",
+   "source": "CBS News",
+   "region": "United States",
+   "title": "Timeline leading to U.S. strikes on Cuba",
+   "summary": "For nearly 70 years, Cuba has been at the center of a political tug-of-war between countries around the world. Mark Strassmann has more.",
+   "link": "https://www.cbsnews.com/video/timeline-leading-us-strikes-on-cuba/"
+  },
+  {
+   "time": "2026-12-29T00:24:25+00:00",
+   "source": "CBS News",
+   "region": "United States",
+   "title": "History of U.S.-Cuba relations driven by fear of foreign influence",
+   "summary": "The U.S. strikes against Cuba marked the first direct U.S. military operation against the island in decades, but they followed more than a century of strain between the two Cold War-era adversaries.",
+   "link": "https://www.cbsnews.com/news/u-s-cuba-relations/"
+  },
+  {
+   "time": "2026-12-29T00:20:37+00:00",
+   "source": "CBS News",
+   "region": "United States",
+   "title": "U.S. strikes on Cuba: Trump's justification, the military operation and Cuban reaction",
+   "summary": "The U.S. conducted its first-ever direct strike on Cuba's communist government, just 90 miles off the coast of Florida. It was the most significant confrontation there since the U.S.-backed Bay of Pigs invasion in 1961. President Trump called it \"phase one\" in an effort to force…",
+   "link": "https://www.cbsnews.com/video/us-strikes-cuba-trump-military-operation-cuban-reaction/"
+  },
+  {
+   "time": "2026-12-29T00:18:48+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "U.S. strikes Cuba updates on December 28, 2026: Cuban President says island 'will never attack the U.S.'",
+   "summary": "'We are prepared to go all the way; Cuba will be free,' says U.S. President Donald Trump",
+   "link": "https://www.thehindu.com/news/international/us-attacks-cuba-donald-trump-december-28-2026-live-updates/article71864419.ece"
+  },
+  {
+   "time": "2026-12-29T00:13:00+00:00",
+   "source": "CGTN",
+   "region": "China",
+   "title": "Chinese premier meets Lao PM on bilateral ties, development",
+   "summary": "Premier Li Qiang said on Monday that China is ready to work with Laos to strengthen high-level exchanges, enhance cooperation and advance the building of the China-Laos community with a shared future, so as to better serve the development and rejuvenation of the two countries.",
+   "link": "https://news.cgtn.com/news/2026-12-29/Chinese-premier-meets-Lao-PM-on-bilateral-ties-development-1TgarloHPxK/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China"
+  },
+  {
+   "time": "2026-12-29T00:13:00+00:00",
+   "source": "CGTN",
+   "region": "China",
+   "title": "Chinese premier meets Lao PM on bilateral ties, development",
+   "summary": "Premier Li Qiang said on Monday that China is ready to work with Laos to strengthen high-level exchanges, enhance cooperation and advance the building of the China-Laos community with a shared future, so as to better serve the development and rejuvenation of the two countries.",
+   "link": "https://news.cgtn.com/news/2026-12-29/Chinese-premier-meets-Lao-PM-on-bilateral-ties-development-1TgarloHPxK/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World"
+  },
+  {
+   "time": "2026-12-29T00:08:40+00:00",
+   "source": "BBC",
+   "region": "UK",
+   "title": "How Canada is turning its cultural hits into a soft power play",
+   "summary": "From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty.",
+   "link": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "time": "2026-12-29T00:02:30+00:00",
+   "source": "BBC",
+   "region": "UK",
+   "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+   "summary": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+   "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "time": "2026-12-28T23:59:39+00:00",
+   "source": "ABC Australia",
+   "region": "Asia-Pacific",
+   "title": "Why has the US attacked Cuba now?",
+   "summary": "The United States has attacked Cuba using military F-35 fighter jets to launch \"precision strikes\" on a shipyard in the Cuban capital of Havana.",
+   "link": "https://www.abc.net.au/news/2026-12-29/why-has-trump-attacked-cuba-with-us-military-fighter-jets/107542258"
+  },
+  {
+   "time": "2026-12-28T23:45:02+00:00",
+   "source": "CGTN",
+   "region": "China",
+   "title": "China's solar power capacity keeps expanding in 2026",
+   "summary": "China's solar power capacity keeps expanding in 2026",
+   "link": "https://news.cgtn.com/news/2026-12-29/China-s-solar-power-capacity-keeps-expanding-in-2026-1TfsjguuHok/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China"
+  },
+  {
+   "time": "2026-12-28T23:30:00+00:00",
+   "source": "CBS News",
+   "region": "United States",
+   "title": "12/28: CBS Evening News",
+   "summary": "Trump calls Cuba's suspected weapons a \"direct threat\" to the U.S.; U.S. strikes Cuba, targeting a suspected drone and missile site.",
+   "link": "https://www.cbsnews.com/video/122826-cbs-evening-news/"
+  },
+  {
+   "time": "2026-12-28T23:12:47+00:00",
+   "source": "NPR",
+   "region": "United States",
+   "title": "Cubans in Florida rejoice, see glimmer of hope in US strike",
+   "summary": "Hundreds of Cubans gathered in the streets of Little Havana in Miami to celebrate the U.S. attack on a military installation in Cuba. Many in the diaspora have long despaired that the U.S. has not taken more steps to bring down the Communist-led government.",
+   "link": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike"
+  },
+  {
+   "time": "2026-12-28T23:00:52+00:00",
+   "source": "Euronews",
+   "region": "Europe",
+   "title": "Slovakia blocks EU27 statement calling for restraint in Cuba",
+   "summary": "EU26 urge restraint over Cuba strikes after Slovakia blocks joint statement",
+   "link": "https://www.euronews.com/2026/12/29/slovakia-blocks-eu27-statement-calling-for-restraint-in-cuba"
+  },
+  {
+   "time": "2026-12-28T22:43:43+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "ICJ 2026: verdicts, opinions and pending disputes",
+   "summary": "International Court of Justice found Myanmar responsible for genocide and said right to strike is protected under ILO conventions; cases involving Israel, Ecuador, Iran, Ukraine, and others remain pending, with deadlines stretching into 2029",
+   "link": "https://www.thehindu.com/news/international/icj-2026-verdicts-opinions-and-pending-disputes/article71865563.ece"
+  },
+  {
+   "time": "2026-12-28T22:25:22+00:00",
+   "source": "CGTN",
+   "region": "China",
+   "title": "Meanwhile in Cuba, the president leads protests against US strikes",
+   "summary": "Meanwhile in Cuba, the president leads protests against US strikes",
+   "link": "https://newsus.cgtn.com/news/2026-12-29/Meanwhile-in-Cuba-the-president-leads-protests-against-US-strikes-1Tg6rJnmcF2/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World"
+  },
+  {
+   "time": "2026-12-28T21:41:55+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Attack by gunmen kills at least 18 people in northwestern Nigeria, lawmaker and residents say",
+   "summary": "The hourslong attack took place on Sunday (December 27, 2026) in the Bukkuyum area",
+   "link": "https://www.thehindu.com/news/international/nigeria-gunman-attack-death-toll-updates-december-29-2026/article71866559.ece"
+  },
+  {
+   "time": "2026-12-28T21:27:58+00:00",
+   "source": "Euronews",
+   "region": "Europe",
+   "title": "'Hands off Cuba': Demonstrators gather across Europe to protest US strikes on Havana",
+   "summary": "Video footage circulating on social media shows three protesters in Paris burning an American flag as others cheer them on.",
+   "link": "https://www.euronews.com/2026/12/28/hands-off-cuba-demonstrators-gather-across-europe-to-protest-us-strikes-on-havana"
+  },
+  {
+   "time": "2026-12-28T21:27:42+00:00",
+   "source": "CBS News",
+   "region": "United States",
+   "title": "Family of exiles detained in Cuba worried they have been \"disappeared\"",
+   "summary": "Amijail Sanchez Gonzalez and five other men have been detained in Cuban custody since February. Cuban authorities have accused them of conducting \"an infiltration for terrorist purposes.\"",
+   "link": "https://www.cbsnews.com/news/cuban-exiles-detained-disappeared-us-military-strikes-trump/"
+  },
+  {
+   "time": "2026-12-28T20:41:10+00:00",
+   "source": "Euronews",
+   "region": "Europe",
+   "title": "From unwanted gifts to extra cash: Italy's growing Christmas resale trend",
+   "summary": "A study reveals that roughly one in two Italians recycled, regifted, returned, exchanged or resold a gift received over Christmas, a trend that has been on the rise in recent years.",
+   "link": "https://www.euronews.com/2026/12/28/from-unwanted-gifts-to-extra-cash-italys-growing-christmas-resale-trend"
+  },
+  {
+   "time": "2026-12-28T20:16:26+00:00",
+   "source": "Euronews",
+   "region": "Europe",
+   "title": "Outcry as 90-year-old faces eviction from Lisbon home where she has lived for over 60 years",
+   "summary": "In a post on X, PAN party leader Inês Sousa Real said, \"a city that aspires to be fair, caring and humane cannot remain indifferent to the situation of Mrs. Ilarina do Rosário Querub.\"",
+   "link": "https://www.euronews.com/2026/12/28/outcry-as-90-year-old-faces-eviction-from-lisbon-home-where-she-has-lived-for-over-60-year"
+  },
+  {
+   "time": "2026-12-28T20:07:50+00:00",
+   "source": "Euronews",
+   "region": "Europe",
+   "title": "Kashmir hit by heaviest snowfall in a decade, disrupting travel",
+   "summary": "Heavy snowfall in Srinagar, Indian-administered Kashmir, damaged vehicles and a houseboat, disrupted power and left tourists and residents stranded.",
+   "link": "https://www.euronews.com/video/2026/12/28/kashmir-hit-by-heaviest-snowfall-in-a-decade-disrupting-travel"
+  },
+  {
+   "time": "2026-12-28T20:03:17+00:00",
+   "source": "BBC",
+   "region": "UK",
+   "title": "Putin admits Russian cruise missile entered Finnish airspace",
+   "summary": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
+   "link": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "time": "2026-12-28T20:00:02+00:00",
+   "source": "BBC",
+   "region": "UK",
+   "title": "Sir Tony Robinson to join EastEnders for special appearance",
+   "summary": "The actor and broadcaster said he \"felt completely at home\" on the set of the BBC soap.",
+   "link": "https://www.bbc.co.uk/news/articles/c65yyv74y2vqo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "time": "2026-12-28T19:57:00+00:00",
+   "source": "MercoPress",
+   "region": "South America",
+   "title": "Four F-35s, 32 bombs, nine minutes: how the US strike on Havana unfolded",
+   "summary": "Four US F-35 fighter jets struck four warehouses on Havana Bay in the early hours of Monday that, according to Washington, housed aerial and underwater drones. The operation lasted less than ten minutes, according to the Chairman of the US Joint Chiefs of Staff, General Dan…",
+   "link": "https://en.mercopress.com/2026/12/28/four-f-35s-32-bombs-nine-minutes-how-the-us-strike-on-havana-unfolded?utm_medium=rss&utm_campaign=rss"
+  },
+  {
+   "time": "2026-12-28T19:54:00+00:00",
+   "source": "MercoPress",
+   "region": "South America",
+   "title": "Cuba cuts ties with US as Trump warns of 'force like they've never seen'",
+   "summary": "Cuba broke off diplomatic relations with the United States on Monday following the US air strike on facilities in Havana Bay. Hours later, President Donald Trump warned Havana that any retaliation would be met with \"a force like they've never seen.\"",
+   "link": "https://en.mercopress.com/2026/12/28/cuba-cuts-ties-with-us-as-trump-warns-of-force-like-they-ve-never-seen?utm_medium=rss&utm_campaign=rss"
+  },
+  {
+   "time": "2026-12-28T19:53:59+00:00",
+   "source": "BBC",
+   "region": "UK",
+   "title": "Former fetish club site could reopen as church",
+   "summary": "Dare To closed down in January 2026 after safety concerns were aired to Bristol City Council.",
+   "link": "https://www.bbc.co.uk/news/articles/c6kgg0r1gg5vo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "time": "2026-12-28T19:53:50+00:00",
+   "source": "Euronews",
+   "region": "Europe",
+   "title": "Moody's upgrades Azerbaijan to Baa2, its highest rating on record",
+   "summary": "Moody's raised Azerbaijan from Baa3 to Baa2 on 18 December, the second consecutive upgrade in a row, and changed the outlook to stable.",
+   "link": "https://www.euronews.com/2026/12/28/moodys-upgrades-azerbaijan-to-baa2-its-highest-rating-on-record"
+  },
+  {
+   "time": "2026-12-28T19:44:48+00:00",
+   "source": "Euronews",
+   "region": "Europe",
+   "title": "11-storey building collapses onto busy Istanbul highway",
+   "summary": "An 11-storey building toppled towards Istanbul's busy E-5 highway during a demolition operation on Monday 28 December 2026. Several vehicles were damaged, but no injuries were reported.",
+   "link": "https://www.euronews.com/video/2026/12/28/11-storey-building-collapses-onto-busy-istanbul-highway"
+  },
+  {
+   "time": "2026-12-28T19:41:14+00:00",
+   "source": "Guardian",
+   "region": "UK",
+   "title": "UK expresses ‘concern’ over US strike on Cuba without condemning Trump’s actions",
+   "summary": "Labour MPs and Lib Dem leader Ed Davey call on PM to condemn strike as breach of international law US attacks Cuba – latest updates Why has US attacked Cuba and what might happen next? The UK government has expressed “concern” about the US strike on Cuba , saying it is “vital to…",
+   "link": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba"
+  },
+  {
+   "time": "2026-12-28T19:40:46+00:00",
+   "source": "CGTN",
+   "region": "China",
+   "title": "US said, Cuba said",
+   "summary": "US said, Cuba said",
+   "link": "https://newsus.cgtn.com/news/2026-12-29/US-said-Cuba-said-1TfUDRRssWQ/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World"
+  },
+  {
+   "time": "2026-12-28T19:39:02+00:00",
+   "source": "Guardian",
+   "region": "UK",
+   "title": "London has had biggest exodus of residents among global capitals, says OECD",
+   "summary": "Economists call for Andy Burnham to back city’s revival after net loss of 1.8 million people to other parts of UK London has experienced the largest exodus of residents among capital cities in the industrialised world since 2006, the Organisation for Economic Co-operation and…",
+   "link": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham"
+  },
+  {
+   "time": "2026-12-28T19:26:00+00:00",
+   "source": "Deutsche Welle",
+   "region": "Europe",
+   "title": "Putin 'apologizes' to Finland for Russian missile incursion",
+   "summary": "After apologizing for a Russian missile incursion into Finnish air space, Russian President Vladimir Putin hosted Slovak PM Robert Fico in Moscow. Fico criticized EU sanctions on Russia and called for talks.",
+   "link": "https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654?maca=en-rss-en-top-1022-rdf"
+  },
+  {
+   "time": "2026-12-28T19:10:34+00:00",
+   "source": "Euronews",
+   "region": "Europe",
+   "title": "Protests erupt in Rome and Berlin over US strikes on Cuba",
+   "summary": "Demonstrators gathered outside United States embassies in Rome and Berlin on Monday 28 December 2026 to protest against American airstrikes on Cuba. The protests come amid a major diplomatic rupture between Washington and Havana.",
+   "link": "https://www.euronews.com/video/2026/12/28/protests-erupt-in-rome-and-berlin-over-us-strikes-on-cuba"
+  },
+  {
+   "time": "2026-12-28T19:05:31+00:00",
+   "source": "ABC Australia",
+   "region": "Asia-Pacific",
+   "title": "The moments that defined the US's volatile relationship with Cuba",
+   "summary": "From Cuba's War for Independence to Donald Trump's actions, here are some of the defining events in more than a century of relations between Cuba and the US.",
+   "link": "https://www.abc.net.au/news/2026-12-29/cuba-us-tense-relations-go-back-a-century/107530540"
+  },
+  {
+   "time": "2026-12-28T19:00:14+00:00",
+   "source": "BBC",
+   "region": "UK",
+   "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
+   "summary": "David Worcester was determined to save the injured dog after witnessing the Malamute's devotion to its dead owner.",
+   "link": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "time": "2026-12-28T18:59:24+00:00",
+   "source": "Euronews",
+   "region": "Europe",
+   "title": "Search continues for missing after building collapse in Germany leaves two dead",
+   "summary": "Initially hampered by flames coming from the rubble, rescuers began clearing the debris by hand, then started deploying heavy equipment.",
+   "link": "https://www.euronews.com/2026/12/28/leverkusen-apartment-building-collapse-leaves-at-least-two-dead"
+  },
+  {
+   "time": "2026-12-28T18:58:48+00:00",
+   "source": "Euronews",
+   "region": "Europe",
+   "title": "Cameroon: Death toll rises to 21 after crowd crush before French rap star’s concert",
+   "summary": "Abandoned shoes and personal belongings lay scattered outside Yaoundé’s Military Stadium on Sunday 27 December 2026, the day after a deadly crowd crush ahead of a concert by a French rap star. At least 21 people were killed and 31 others injured, according to a provisional…",
+   "link": "https://www.euronews.com/video/2026/12/28/cameroon-death-toll-rises-to-21-after-crowd-crush-before-french-rap-stars-concert"
+  },
+  {
+   "time": "2026-12-28T18:39:00+00:00",
+   "source": "Sky News",
+   "region": "UK",
+   "title": "Putin admits Russian missile crossed into Finland",
+   "summary": "Russia’s President Vladimir Putin confirmed that a Russian cruise missile \"unintentionally\" crossed into Finnish airspace last week.",
+   "link": "https://news.sky.com/story/putin-admits-russian-missile-crossed-into-finland-following-technical-malfunction-13628188"
+  },
+  {
+   "time": "2026-12-28T18:26:46+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Putin confirms Russian missile crossed into Finland last week in 'unintentional' incident",
+   "summary": "Finnish fighter jets shot down the missile over a forested area in an incident that deepened European fears about Moscow’s ambitions on the continent",
+   "link": "https://www.thehindu.com/news/international/putin-confirms-russian-missile-crossed-into-finland-last-week-in-unintentional-incident/article71866471.ece"
+  },
+  {
+   "time": "2026-12-28T18:24:06+00:00",
+   "source": "BBC",
+   "region": "UK",
+   "title": "British couple in Iran sign letter appealing for help",
+   "summary": "The pair have been held in Iran since January 2025, after being sentenced to 10 years in jail.",
+   "link": "https://www.bbc.co.uk/news/articles/c63ee1yv4gy0o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "time": "2026-12-28T17:57:13+00:00",
+   "source": "ABC Australia",
+   "region": "Asia-Pacific",
+   "title": "Trump tells Cuba retaliation would be 'foolish', Albanese calls for diplomacy — as it happened",
+   "summary": "Cuba's president says Havana has \"neither acquired nor developed offensive weapons to attack US territory\".",
+   "link": "https://www.abc.net.au/news/2026-12-29/follow-live-us-strikes-on-cuba/107541794"
+  },
+  {
+   "time": "2026-12-28T17:54:35+00:00",
+   "source": "Euronews",
+   "region": "Europe",
+   "title": "Putin blames Finland missile incursion on 'technical malfunction,' Finnish president says",
+   "summary": "On Sunday, the Finnish Border Guard announced that after an examination of the impact site in Pyhäjärvi, it had been determined that the missile involved in the incident was a Russian Kh-101 cruise missile.",
+   "link": "https://www.euronews.com/2026/12/28/putin-blames-finland-missile-incursion-on-technical-malfunction-finnish-president-says"
+  },
+  {
+   "time": "2026-12-28T17:46:51+00:00",
+   "source": "Guardian",
+   "region": "UK",
+   "title": "Poundstretcher nears administration, putting thousands of jobs at risk",
+   "summary": "Notice to kick off process reportedly expected as early as Tuesday after efforts to find viable offer for retailer fail The budget retail chain Poundstretcher is said to be considering calling in administrators, in a move that would threaten more than 3,000 jobs. Directors of…",
+   "link": "https://www.theguardian.com/business/2026/dec/28/poundstretcher-nears-administration-thousands-of-jobs-at-risk"
+  },
+  {
+   "time": "2026-12-28T17:44:45+00:00",
+   "source": "Guardian",
+   "region": "UK",
+   "title": "Mike Watts obituary",
+   "summary": "My former colleague and friend Mike Watts, who has died aged 83, spent five years as the Labour party’s director of finance and personnel in the late 1980s and early 90s, under Neil Kinnock. Mike proved to be a sound financial controller during a period when the party certainly…",
+   "link": "https://www.theguardian.com/politics/2026/dec/28/mike-watts-obituary"
+  },
+  {
+   "time": "2026-12-28T17:38:00+00:00",
+   "source": "Deutsche Welle",
+   "region": "Europe",
+   "title": "Why South Korea's students have lost faith in another leader",
+   "summary": "Economic woes and concerns over judicial independence are driving student protests against President Lee Jae Myung. Could the demonstrations signal a broader crisis of confidence in his leadership?",
+   "link": "https://www.dw.com/en/why-south-korea-s-students-have-lost-faith-in-another-leader/a-80306447?maca=en-rss-en-top-1022-rdf"
+  },
+  {
+   "time": "2026-12-28T17:16:46+00:00",
+   "source": "Guardian",
+   "region": "UK",
+   "title": "Iran dismisses leaked US talks proposal as spin before ‘another attack’",
+   "summary": "Tehran says US attack on Cuba another example of Trump’s disregard for international law over use of force US attacks Cuba – live updates The leak to US media of a three-week-old letter from the US vice-president, JD Vance, and the treasury secretary, Scott Bessent, to the…",
+   "link": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks"
+  },
+  {
+   "time": "2026-12-28T17:10:58+00:00",
+   "source": "CGTN",
+   "region": "China",
+   "title": "Antonio Guterres calls US attack on Cuba 'Illegal'",
+   "summary": "Antonio Guterres calls US attack on Cuba 'Illegal'",
+   "link": "https://newsus.cgtn.com/news/2026-12-29/Antonio-Guterres-calls-US-attack-on-Cuba-Illegal--1TfK6GaxtAY/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World"
+  },
+  {
+   "time": "2026-12-28T17:05:27+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000, says Gaza's Health Ministry",
+   "summary": "Israel's new Foreign Minister, Yair Lapid, has said that Gaza's humanitarian crisis “contributes nothing to Israel's security” and that children shouldn't have to die in war",
+   "link": "https://www.thehindu.com/news/international/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75000-says-gazas-health-ministry/article71866242.ece"
+  },
+  {
+   "time": "2026-12-28T17:00:26+00:00",
+   "source": "Euronews",
+   "region": "Europe",
+   "title": "Latest news bulletin | December 28th, 2026 – Evening",
+   "summary": "Catch up with the most important stories from around Europe and beyond this December 28th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+   "link": "https://www.euronews.com/video/2026/12/28/latest-news-bulletin-december-28th-2026-evening"
+  },
+  {
+   "time": "2026-12-28T16:56:49+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Political parties criticise India for facilitating Hasina's attempt to enter Bangladesh: BNP",
+   "summary": "For two years now, Dhaka has been seeking Sheikh Hasina's extradition from India under a bilateral treaty, while New Delhi maintains the request is being processed.",
+   "link": "https://www.thehindu.com/news/international/political-parties-criticise-india-for-facilitating-hasinas-attempt-to-enter-bangladesh-bnp/article71866237.ece"
+  },
+  {
+   "time": "2026-12-28T16:48:14+00:00",
+   "source": "CGTN",
+   "region": "China",
+   "title": "Trump: Something could have happened at some point",
+   "summary": "Trump: Something could have happened at some point",
+   "link": "https://newsus.cgtn.com/news/2026-12-29/Trump-Something-could-have-happened-at-some-point-1TfIiCdPU4M/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World"
+  },
+  {
+   "time": "2026-12-28T16:46:42+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Left parties condemn U.S. attack on Cuba, urge India to press Washington to halt aggression",
+   "summary": "CPI(M) rejects Washington's justification that Cuba posed a security threat to the U.S., saying the United States had a history of military aggression and covert operations against the island nation",
+   "link": "https://www.thehindu.com/news/national/left-parties-condemn-us-attack-on-cuba-urge-india-to-press-washington-to-halt-aggression/article71866101.ece"
+  },
+  {
+   "time": "2026-12-28T16:43:36+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Sudan declares Ethiopia 'aggressor state' as thousands flee border fighting",
+   "summary": "Defence Minister Hassan Daoud Kabroun said Sudan would take \"all necessary measures to protect its interests, safeguard its sovereignty and preserve its territory and people\", according to a statement by the military-led Transitional Sovereignty Council",
+   "link": "https://www.thehindu.com/news/international/sudan-declares-ethiopia-aggressor-state-as-thousands-flee-border-fighting/article71866234.ece"
+  },
+  {
+   "time": "2026-12-28T16:33:00+00:00",
+   "source": "Deutsche Welle",
+   "region": "Europe",
+   "title": "Why Cuba's economy is collapsing",
+   "summary": "Donald Trump's airstrikes on Cuba have drawn international condemnation and threaten to deepen an economic and humanitarian crisis already worsened by US sanctions and fuel shortages.",
+   "link": "https://www.dw.com/en/why-cuba-s-economy-is-collapsing/a-80303624?maca=en-rss-en-top-1022-rdf"
+  },
+  {
+   "time": "2026-12-28T16:29:21+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "After failed attempt to return to Bangladesh, deposed PM Sheikh Hasina vows to try again",
+   "summary": "‘It is only a matter of time; I will return to Bangladesh. Inshallah, I will come again,’ Ms. Hasina says, after a confrontation with a hostile mob gathered beyond the closed gates of the Bangladesh side of the border crossing",
+   "link": "https://www.thehindu.com/news/national/sheikh-hasina-returns-to-bangladesh-border-petrapole-december-28-2026/article71864186.ece"
+  },
+  {
+   "time": "2026-12-28T16:28:46+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Iran says no talks with U.S. unless sanctions lifted, naval blockade ended",
+   "summary": "The security official said Iran had responded that negotiations would begin and the Strait of Hormuz would reopen if Iran’s seven conditions were met",
+   "link": "https://www.thehindu.com/news/international/iran-says-it-received-message-from-us-on-direct-talks/article71864544.ece"
+  },
+  {
+   "time": "2026-12-28T16:27:50+00:00",
+   "source": "Euronews",
+   "region": "Europe",
+   "title": "EU urges Trump to show restraint after US strikes on Cuba",
+   "summary": "EU leaders Ursula von der Leyen and António Costa have called for restraint following US strikes on Cuba, with the European Council president warning against violating international law.",
+   "link": "https://www.euronews.com/2026/12/28/eu-urges-trump-to-show-restraint-after-us-strikes-on-cuba"
+  },
+  {
+   "time": "2026-12-28T16:24:49+00:00",
+   "source": "CGTN",
+   "region": "China",
+   "title": "US launches military strikes on Cuba, hear what witnesses saw",
+   "summary": "US launches military strikes on Cuba, hear what witnesses saw",
+   "link": "https://newsus.cgtn.com/news/2026-12-29/US-launches-military-strikes-on-Cuba-hear-what-witnesses-saw-1TfGOsnlUuk/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World"
+  },
+  {
+   "time": "2026-12-28T16:20:34+00:00",
+   "source": "CGTN",
+   "region": "China",
+   "title": "Watch: Cuban ambassador to the United Nations speaks at UN",
+   "summary": "Watch: Cuban ambassador to the United Nations speaks at UN",
+   "link": "https://news.cgtn.com/news/2026-12-29/Watch-Cuban-ambassador-to-the-United-Nations-speaks-at-UN-1TfGxgRrBcc/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World"
+  },
+  {
+   "time": "2026-12-28T16:11:47+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Sheikh Hasina came to India ‘legally at the request of Bangladesh government’, says official",
+   "summary": "Responding to Dhaka’s request for extradition, India says the former Bangladesh Prime Minister has expressed her intention to return to her country of her own free will",
+   "link": "https://www.thehindu.com/news/international/sheikh-hasina-came-to-india-legally-at-bangladesh-governments-request-says-official/article71864681.ece"
+  },
+  {
+   "time": "2026-12-28T16:01:32+00:00",
+   "source": "Euronews",
+   "region": "Europe",
+   "title": "Trump says Cuba has been a base for 'foreign powers' after US strikes on Havana",
+   "summary": "Trump also accused Cuba of \"covertly\" developing a weapons programme, adding that some of its systems such as torpedoes were \"unbelievably sophisticated.\" Havana has called the attack \"entirely unjustified.\"",
+   "link": "https://www.euronews.com/2026/12/28/trump-says-cuba-has-been-a-base-for-foreign-powers-following-strikes-on-havana"
+  },
+  {
+   "time": "2026-12-28T15:37:39+00:00",
+   "source": "CGTN",
+   "region": "China",
+   "title": "CARICOM voices grave concern over US strike on Cuba, urges restraint",
+   "summary": "The Caribbean Community (CARICOM) on Monday expressed grave concern and deep regret over the US military strike on Cuba earlier in the day, urging all parties to exercise restraint.",
+   "link": "https://news.cgtn.com/news/2026-12-28/CARICOM-voices-grave-concern-over-US-strike-on-Cuba-urges-restraint-1TfB2dS4gKY/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World"
+  },
+  {
+   "time": "2026-12-28T15:36:43+00:00",
+   "source": "CGTN",
+   "region": "China",
+   "title": "Canada PM 'deeply concerned' by the US military strikes on Cuba",
+   "summary": "Canada is deeply concerned by the US military strikes on Cuba and calls for restraint, dialogue and de-escalation, Canadian Prime Minister Mark Carney said on Monday.",
+   "link": "https://news.cgtn.com/news/2026-12-28/Canada-PM-deeply-concerned-by-the-US-military-strikes-on-Cuba-1TfAkcI1oM8/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World"
+  },
+  {
+   "time": "2026-12-28T15:30:34+00:00",
+   "source": "ABC Australia",
+   "region": "Asia-Pacific",
+   "title": "Trump says Cuba 'will do as we say' as world reacts to Havana strike",
+   "summary": "The US president accuses Cuba of posing a direct threat to the US and claims \"something would have happened\" if he had not authorised a strike on the Cuban capital, Havana.",
+   "link": "https://www.abc.net.au/news/2026-12-29/donald-trump-warns-more-cuba-strikes-could-come/107541960"
+  },
+  {
+   "time": "2026-12-28T15:28:08+00:00",
+   "source": "Euronews",
+   "region": "Europe",
+   "title": "Europe's unexpected AI winners: 3 cybersecurity stocks that soared by up to 288%",
+   "summary": "Software was meant to be AI's great victim. Cybersecurity is enjoying a golden age instead, and three European companies are riding the wave.",
+   "link": "https://www.euronews.com/2026/12/28/europes-unexpected-ai-winners-3-cybersecurity-stocks-that-soared-by-up-to-288"
+  },
+  {
+   "time": "2026-12-28T15:25:00+00:00",
+   "source": "Deutsche Welle",
+   "region": "Europe",
+   "title": "Women finally compete at Four Hills ski jumping tournament",
+   "summary": "​​​​​​​The 75th edition of the Four Hills Tournament is the first to feature women competing parallel to the men. The prize money they are being offered is a fraction of what the men stand to earn.",
+   "link": "https://www.dw.com/en/women-finally-compete-at-four-hills-ski-jumping-tournament/a-80308229?maca=en-rss-en-top-1022-rdf"
+  },
+  {
+   "time": "2026-12-28T15:23:00+00:00",
+   "source": "CBS News",
+   "region": "United States",
+   "title": "Japan executes mass killer who murdered 19 disabled people",
+   "summary": "Japan executed two death row inmates, including a man convicted of killing 19 disabled people in a knife attack at a care home in 2016.",
+   "link": "https://www.cbsnews.com/news/japan-executes-mass-killer-care-home-19-murders/"
+  },
+  {
+   "time": "2026-12-28T15:13:58+00:00",
+   "source": "CGTN",
+   "region": "China",
+   "title": "Chinese premier calls for common development with Vietnam",
+   "summary": "Chinese Premier Li Qiang said on Monday that China is ready to leverage the two countries' shared advantage of being linked by land and sea, further integrate industrial and supply chains and boost common development.",
+   "link": "https://news.cgtn.com/news/2026-12-28/Chinese-premier-calls-for-common-development-with-Vietnam-1TfAvIsFz8c/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China"
+  },
+  {
+   "time": "2026-12-28T15:13:58+00:00",
+   "source": "CGTN",
+   "region": "China",
+   "title": "Chinese premier calls for common development with Vietnam",
+   "summary": "Chinese Premier Li Qiang said on Monday that China is ready to leverage the two countries' shared advantage of being linked by land and sea, further integrate industrial and supply chains and boost common development.",
+   "link": "https://news.cgtn.com/news/2026-12-28/Chinese-premier-calls-for-common-development-with-Vietnam-1TfAvIsFz8c/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World"
+  },
+  {
+   "time": "2026-12-28T15:09:04+00:00",
+   "source": "Euronews",
+   "region": "Europe",
+   "title": "Poland's €31bn mega-airport near Warsaw gets key permit ahead of 2032 opening",
+   "summary": "The first phase is designed to accommodate an impressive 44 million passengers a year, with room for further expansion as demand grows.",
+   "link": "https://www.euronews.com/2026/12/28/polands-31bn-mega-airport-near-warsaw-gets-key-permit-ahead-of-2032-opening"
+  },
+  {
+   "time": "2026-12-28T15:08:52+00:00",
+   "source": "CGTN",
+   "region": "China",
+   "title": "A millennium of care: Protecting the Yingxian Wooden Pagoda",
+   "summary": "A millennium of care: Protecting the Yingxian Wooden Pagoda",
+   "link": "https://news.cgtn.com/news/2026-12-28/A-millennium-of-care-Protecting-the-Yingxian-Wooden-Pagoda-1T8rIFQFF5e/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China"
+  },
+  {
+   "time": "2026-12-28T15:05:40+00:00",
+   "source": "CGTN",
+   "region": "China",
+   "title": "UN chief condemns US military strike on Cuba",
+   "summary": "UN Secretary-General Antonio Guterres on Monday condemned the US military strike on Cuba and called for maximum restraint.",
+   "link": "https://news.cgtn.com/news/2026-12-28/news-1TfBbqh09s4/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World"
+  },
+  {
+   "time": "2026-12-28T15:05:38+00:00",
+   "source": "CGTN",
+   "region": "China",
+   "title": "Expert Q&A: US strikes on Cuba, Venezuela set dangerous precedent",
+   "summary": "Expert Q&A: US strikes on Cuba, Venezuela set dangerous precedent",
+   "link": "https://news.cgtn.com/news/2026-12-28/Expert-Q-A-US-strikes-on-Cuba-Venezuela-set-dangerous-precedent-1TfwBhF00mY/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World"
+  },
+  {
+   "time": "2026-12-28T15:00:23+00:00",
+   "source": "Guardian",
+   "region": "UK",
+   "title": "‘Just give him a chance’: Andy Burnham’s constituents on his first months in office",
+   "summary": "People in Ashton-in-Makerfield, Greater Manchester, reflect on being represented by the new prime minister A year ago, the market town of Ashton-in-Makerfield, in the metropolitan borough of Wigan, Greater Manchester, was not particularly used to publicity. But when Josh Simons…",
+   "link": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-constituents-ashton-in-makerfield-greater-manchester"
+  },
+  {
+   "time": "2026-12-28T15:00:23+00:00",
+   "source": "Guardian",
+   "region": "UK",
+   "title": "Project to shape teaching of Black history in UK to open in Liverpool’s former Albert Dock traffic office",
+   "summary": "National Centre for Teaching Black History will take ‘cross-curricular’ approach, taking in Ancient Egypt, Anansi and Black British histories A historic project to shape how Black history is taught in the UK is taking shape in a building that was a bastion of the British empire…",
+   "link": "https://www.theguardian.com/education/2026/dec/28/project-to-shape-teaching-of-black-history-in-uk-to-open-in-liverpools-former-albert-dock-traffic-office"
+  },
+  {
+   "time": "2026-12-28T14:56:56+00:00",
+   "source": "Euronews",
+   "region": "Europe",
+   "title": "Russian overnight strikes kill at least four in Ukraine and trigger blackout in Kyiv",
+   "summary": "The Ukrainian Armed Forces have, in turn, launched several strikes on Russian defence and industrial sites, including the Smolensk aircraft plant producing missiles used in the war against Ukraine.",
+   "link": "https://www.euronews.com/2026/12/28/russian-overnight-strikes-kill-at-least-four-in-ukraine-and-trigger-blackout-in-kyiv"
+  },
+  {
+   "time": "2026-12-28T14:47:15+00:00",
+   "source": "BBC",
+   "region": "UK",
+   "title": "Cuban drone pictures shared by US 'underwhelming' - analyst",
+   "summary": "The Economist's Washington Bureau chief says there's a gap between the threat portrayed by the US and the photos shared.",
+   "link": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "time": "2026-12-28T14:46:21+00:00",
+   "source": "CGTN",
+   "region": "China",
+   "title": "South Africa identifies nearly 88,000 unresolved gender violence cases",
+   "summary": "South African police have identified 87,951 unresolved cases involving violence against women and children, as the government reports progress on efforts to tackle gender-based violence, including addressing forensic backlogs and expanding support services.",
+   "link": "https://newsaf.cgtn.com/news/2026-12-28/South-Africa-identifies-nearly-88-000-unresolved-gender-violence-cases-1TfwfIFbM9q/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World"
+  },
+  {
+   "time": "2026-12-28T14:39:12+00:00",
+   "source": "CGTN",
+   "region": "China",
+   "title": "Africa in 2026: Floods, drought and rising heat",
+   "summary": "From devastating floods in Southern Africa to drought and extreme heat in parts of the Horn of Africa, climate-related shocks continued to disrupt livelihoods, agriculture and essential services across the continent in 2026.",
+   "link": "https://newsaf.cgtn.com/news/2026-12-28/Africa-in-2026-Floods-drought-and-rising-heat-1Tfes60HNo4/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World"
+  },
+  {
+   "time": "2026-12-28T14:38:40+00:00",
+   "source": "CGTN",
+   "region": "China",
+   "title": "Wild cherry blossoms paint Yunnan mountains pink in winter",
+   "summary": "Wild cherry blossoms paint Yunnan mountains pink in winter",
+   "link": "https://news.cgtn.com/news/2026-12-28/Wild-cherry-blossoms-paint-Yunnan-mountains-pink-in-winter--1TfiEQ6LFVC/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China"
+  },
+  {
+   "time": "2026-12-28T14:37:38+00:00",
+   "source": "CGTN",
+   "region": "China",
+   "title": "Meet the robots tackling ice on high-altitude power lines",
+   "summary": "Meet the robots tackling ice on high-altitude power lines",
+   "link": "https://news.cgtn.com/news/2026-12-28/Meet-the-robots-tackling-ice-on-high-altitude-power-lines-1TfeSQJ8mXe/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China"
+  },
+  {
+   "time": "2026-12-28T14:33:55+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Syria says 'nowhere near' normalisation with Israel",
+   "summary": "The two countries have held several rounds of direct negotiations under U.S. auspices over the past two years",
+   "link": "https://www.thehindu.com/news/international/syria-says-nowhere-near-normalisation-with-israel/article71865682.ece"
+  },
+  {
+   "time": "2026-12-28T14:23:20+00:00",
+   "source": "CGTN",
+   "region": "China",
+   "title": "The Great Wall gets a snow-white makeover",
+   "summary": "The Great Wall gets a snow-white makeover",
+   "link": "https://news.cgtn.com/news/2026-12-28/The-Great-Wall-gets-a-snow-white-makeover-1TePH1QtXzy/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China"
+  },
+  {
+   "time": "2026-12-28T14:22:56+00:00",
+   "source": "Guardian",
+   "region": "UK",
+   "title": "Bayer to resume scheme giving UK patients early access to cancer drugs",
+   "summary": "Moves follows Treasury decision to lift tax on free ‘innovative treatments’, as UK seeks pharma investment The drug company Bayer has said it will start accepting new patients again on a scheme to give free early access to medicines, after the government removed VAT charges…",
+   "link": "https://www.theguardian.com/business/2026/dec/28/bayer-early-uk-access-cancer-drugs-vat-lifted-pharma"
+  },
+  {
+   "time": "2026-12-28T14:19:16+00:00",
+   "source": "CGTN",
+   "region": "China",
+   "title": "US lawmakers question legality of Trump's strike on Cuba",
+   "summary": "US lawmakers question legality of Trump's strike on Cuba",
+   "link": "https://news.cgtn.com/news/2026-12-28/US-lawmakers-question-legality-of-Trump-s-strike-on-Cuba-1TfmbCibJLy/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World"
+  },
+  {
+   "time": "2026-12-28T14:19:07+00:00",
+   "source": "BBC",
+   "region": "UK",
+   "title": "Why has the US launched an attack on Cuba?",
+   "summary": "BBC security correspondent Frank Gardner analyses why the US attacked Cuba and what comes next.",
+   "link": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "time": "2026-12-28T14:16:48+00:00",
+   "source": "CGTN",
+   "region": "China",
+   "title": "'Frozen' scenes make debut at world's largest ice-and-snow park",
+   "summary": "'Frozen' scenes make debut at world's largest ice-and-snow park",
+   "link": "https://news.cgtn.com/news/2026-12-28/-Frozen-scenes-make-debut-at-world-s-largest-ice-and-snow-park-1TdORzZFUfm/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China"
+  },
+  {
+   "time": "2026-12-28T14:16:14+00:00",
+   "source": "BBC",
+   "region": "UK",
+   "title": "'Fireball' meteor shower to end the year and start 2027",
+   "summary": "The Quadrantid meteor shower is active until 12 January 2027 with peak viewing expected between 3 and 4 January.",
+   "link": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "time": "2026-12-28T14:14:08+00:00",
+   "source": "CBS News",
+   "region": "United States",
+   "title": "Vance sent Iran fresh proposal for talks \"within days,\" reports say",
+   "summary": "The Vice President and Treasury Secretary wrote a letter to Iran proposing talks \"to avoid escalation\" in early December, but have not heard back.",
+   "link": "https://www.cbsnews.com/news/iran-war-us-jd-vance-scott-bessent-talks-proposal-within-days/"
+  },
+  {
+   "time": "2026-12-28T14:09:00+00:00",
+   "source": "Deutsche Welle",
+   "region": "Europe",
+   "title": "Can Africa build its own humanoid robots?",
+   "summary": "From classrooms in Kenya to robotics labs in Ethiopia, humanoid robots are gaining ground in Africa. But as the technology advances, will Africa simply import these intelligent machines or develop and control its own?",
+   "link": "https://www.dw.com/en/can-africa-build-its-own-humanoid-robots/a-80288161?maca=en-rss-en-top-1022-rdf"
+  },
+  {
+   "time": "2026-12-28T14:05:23+00:00",
+   "source": "CBS News",
+   "region": "United States",
+   "title": "How King Charles helped one of Hollywood's favorites become an actor",
+   "summary": "A new documentary is showing the emotional impact of the charity King Charles set up in 1976. Leigh Kiniry reports.",
+   "link": "https://www.cbsnews.com/video/how-king-charles-helped-one-of-hollywoods-favorites-become-an-actor/"
+  },
+  {
+   "time": "2026-12-28T14:00:38+00:00",
+   "source": "CGTN",
+   "region": "China",
+   "title": "Cuban FM: Cuba cuts diplomatic ties with US, will expel diplomats",
+   "summary": "Cuban Foreign Minister Bruno Rodriguez announced on Monday that Cuba was severing diplomatic relations with the United States following US military strike on the island.",
+   "link": "https://news.cgtn.com/news/2026-12-28/news-1Tfwxj7wJZS/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World"
+  },
+  {
+   "time": "2026-12-28T13:59:20+00:00",
+   "source": "BBC",
+   "region": "UK",
+   "title": "Man in court accused of Christmas Day murder",
+   "summary": "Philip Quinn appears in court charged with the murder of a 41-year-old woman in Hartlepool.",
+   "link": "https://www.bbc.co.uk/news/articles/cr3ee1q3xpkjo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "time": "2026-12-28T13:45:20+00:00",
+   "source": "CGTN",
+   "region": "China",
+   "title": "CMG releases top 10 international news stories of 2026",
+   "summary": "China Media Group (CMG) on Monday released the top 10 international news stories of 2026.",
+   "link": "https://news.cgtn.com/news/2026-12-28/CMG-releases-top-10-international-news-stories-of-2026-1TeNqq9Va9y/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China"
+  },
+  {
+   "time": "2026-12-28T13:45:20+00:00",
+   "source": "CGTN",
+   "region": "China",
+   "title": "CMG releases top 10 international news stories of 2026",
+   "summary": "China Media Group (CMG) on Monday released the top 10 international news stories of 2026.",
+   "link": "https://news.cgtn.com/news/2026-12-28/CMG-releases-top-10-international-news-stories-of-2026-1TeNqq9Va9y/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World"
+  },
+  {
+   "time": "2026-12-28T13:41:11+00:00",
+   "source": "Guardian",
+   "region": "UK",
+   "title": "Labour’s Darren Jones creates ‘apocalypse app’ to help people stockpile",
+   "summary": "Ex-minister says government’s Be Ready campaign was motivation for app but he also wants to show potential of AI The former cabinet minister Darren Jones has built an “apocalypse app” that lists preparations people should make for emergencies, saying he was concerned about…",
+   "link": "https://www.theguardian.com/society/2026/dec/28/labour-darren-jones-apocalypse-app-stockpile-be-ready"
+  },
+  {
+   "time": "2026-12-28T13:36:38+00:00",
+   "source": "CBS News",
+   "region": "United States",
+   "title": "U.S. strikes Cuba after weeks of anticipation",
+   "summary": "The U.S. military launched airstrikes on Cuba early Monday morning after weeks of anticipated action by the Trump administration. President Trump said on social media that a military facility and naval shipyard were destroyed. Ed O'Keefe, Charlie D'Agata and Aaron MacLean report.",
+   "link": "https://www.cbsnews.com/video/us-strikes-cuba-after-weeks-of-anticipation/"
+  },
+  {
+   "time": "2026-12-28T13:26:40+00:00",
+   "source": "CGTN",
+   "region": "China",
+   "title": "AU, IGAD urge restraint as Ethiopia-Sudan border tensions rise",
+   "summary": "The African Union and IGAD have urged Ethiopia and Sudan to de-escalate tensions along their shared border, calling for restraint and dialogue amid mutual accusations of supporting armed groups.",
+   "link": "https://newsaf.cgtn.com/news/2026-12-28/AU-IGAD-urge-restraint-as-Ethiopia-Sudan-border-tensions-rise-1Tfp0sD7dFC/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World"
+  },
+  {
+   "time": "2026-12-28T13:24:50+00:00",
+   "source": "CGTN",
+   "region": "China",
+   "title": "Chinese premier calls for continuous close collaboration with Thailand",
+   "summary": "Chinese Premier Li Qiang on Monday said China has always regarded Thailand as an important priority in its neighborhood diplomacy, and is willing to enhance communication and dialogue with Thailand and continue to closely collaborate with the country.",
+   "link": "https://news.cgtn.com/news/2026-12-28/Chinese-premier-calls-for-continuous-close-collaboration-with-Thailand-1TfrCpJzZvO/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China"
+  },
+  {
+   "time": "2026-12-28T13:24:50+00:00",
+   "source": "CGTN",
+   "region": "China",
+   "title": "Chinese premier calls for continuous close collaboration with Thailand",
+   "summary": "Chinese Premier Li Qiang on Monday said China has always regarded Thailand as an important priority in its neighborhood diplomacy, and is willing to enhance communication and dialogue with Thailand and continue to closely collaborate with the country.",
+   "link": "https://news.cgtn.com/news/2026-12-28/Chinese-premier-calls-for-continuous-close-collaboration-with-Thailand-1TfrCpJzZvO/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World"
+  },
+  {
+   "time": "2026-12-28T13:24:32+00:00",
+   "source": "CGTN",
+   "region": "China",
+   "title": "As US chip export controls head into law, how might China respond?",
+   "summary": "As US chip export controls head into law, how might China respond?",
+   "link": "https://news.cgtn.com/news/2026-12-28/As-US-chip-export-controls-head-into-law-how-might-China-respond--1TeYM5peo0w/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China"
+  },
+  {
+   "time": "2026-12-28T13:24:32+00:00",
+   "source": "CGTN",
+   "region": "China",
+   "title": "As US chip export controls head into law, how might China respond?",
+   "summary": "As US chip export controls head into law, how might China respond?",
+   "link": "https://news.cgtn.com/news/2026-12-28/As-US-chip-export-controls-head-into-law-how-might-China-respond--1TeYM5peo0w/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World"
+  },
+  {
+   "time": "2026-12-28T13:16:53+00:00",
+   "source": "CGTN",
+   "region": "China",
+   "title": "Sudan accuses Ethiopia of backing fighters in eastern border attack",
+   "summary": "Sudan claimed that approximately 5,000 fighters had attacked its eastern border.",
+   "link": "https://newsaf.cgtn.com/news/2026-12-28/Sudan-accuses-Ethiopia-of-backing-fighters-in-eastern-border-attack-1Tf6p68Nlhm/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World"
+  },
+  {
+   "time": "2026-12-28T13:06:30+00:00",
+   "source": "Guardian",
+   "region": "UK",
+   "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+   "summary": "Former leader attempts to return from India despite facing death sentence, as fresh political violence erupts in Bangladesh Bangladesh’s ousted prime minister Sheikh Hasina has been turned back at the country’s border with India, thwarting an attempt to return after more than…",
+   "link": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh"
+  },
+  {
+   "time": "2026-12-28T13:02:52+00:00",
+   "source": "Guardian",
+   "region": "UK",
+   "title": "Israeli court upholds detention of Palestinian peace activist without trial",
+   "summary": "Civil society groups have criticised arrest of Mahdi Tounsi, who will remain in jail in harsh conditions A judge in Israel has rejected an attempt to overturn a six-month administrative detention order against the Palestinian student peace activist Mahdi Tounsi, allowing for him…",
+   "link": "https://www.theguardian.com/world/2026/dec/28/israel-detention-palestinian-activist-mahdi-tounsi"
+  }
+ ]
+}
