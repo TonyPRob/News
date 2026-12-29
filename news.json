@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T17:57:18.405318+00:00",
+ "updated": "2026-12-29T17:59:04.678558+00:00",
  "stateMedia": [
   "CGTN",
   "China Daily"
@@ -30,7 +30,7 @@
    "source": "France 24",
    "read": 24,
    "pictures": 24,
-   "newest": "2026-12-29T17:10:12+00:00",
+   "newest": "2026-12-29T17:56:02+00:00",
    "errors": []
   },
   {
@@ -98,6 +98,15 @@
   }
  ],
  "items": [
+  {
+   "time": "2026-12-29T17:56:02+00:00",
+   "source": "France 24",
+   "region": "Europe",
+   "title": "Direct threat or pretext: Do US claims of a Cuban drone arsenal hold up?",
+   "summary": "US President Donald Trump's administration says the US strikes on Cuba were aimed at destroying an arsenal of drones that posed a “direct threat” to US territory. But an analysis of the photos proffered by US authorities have left experts questioning whether the drones were…",
+   "link": "https://www.france24.com/en/americas/20261229-direct-threat-or-pretext-do-us-claims-cuban-drone-arsenal-hold-up",
+   "image": "https://s.france24.com/media/display/dba69c12-02d8-11f2-aaee-216aed18483f/w:1024/p:16x9/cuba-drones.jpg"
+  },
   {
    "time": "2026-12-29T17:54:00+00:00",
    "source": "BBC",
