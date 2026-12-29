@@ -19,6 +19,8 @@ a{color:var(--link)}
 #regions{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
 button{font:inherit;font-size:16px;min-height:44px;padding:6px 14px;border:0;border-radius:22px;background:var(--chip);color:var(--fg);cursor:pointer}
 button[aria-pressed=true]{background:var(--fg);color:var(--bg)}
+.photo{float:right;width:200px;height:132px;object-fit:cover;border-radius:10px;margin:0 0 8px 16px;background:var(--chip)}
+.story .body{display:flow-root;min-width:0}
 .story{display:grid;grid-template-columns:90px 150px 1fr;gap:16px;padding:16px 0;border-top:1px solid var(--line)}
 .time,.source{font-size:16px;color:var(--sub)}
 .tag{display:inline-block;font-size:13px;background:var(--chip);border-radius:8px;padding:1px 8px;margin-top:4px}
@@ -29,7 +31,8 @@ button[aria-pressed=true]{background:var(--fg);color:var(--bg)}
 @media (max-width:699px){
 .story{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center}
 .story .body{width:100%}
-.tag{margin:0 0 0 6px}}
+.tag{margin:0 0 0 6px}
+.photo{float:none;display:block;width:100%;height:auto;aspect-ratio:16/9;margin:4px 0 10px}}
 details{margin:24px 0;color:var(--sub);font-size:15px}
 </style>
 </head>
@@ -77,6 +80,15 @@ function story(item) {
   link.target = "_blank";
   link.rel = "noopener noreferrer";
   heading.append(link);
+  if (/^https:\/\//i.test(item.image || "")) {
+    const photo = el("img", "", "photo");
+    photo.alt = "";
+    photo.loading = "lazy";
+    photo.referrerPolicy = "no-referrer";
+    photo.onerror = () => photo.remove();
+    photo.src = item.image;
+    body.append(photo);
+  }
   body.append(heading, el("p", item.summary));
   row.append(time, source, body);
   return row;
@@ -103,7 +115,7 @@ function status() {
     $("updated").className = old ? "old" : "";
   } else $("updated").textContent = "Waiting for the first collection.";
   $("report").replaceChildren(...data.status.map(s => el("li",
-    s.source + ": " + (s.read ? s.read + " stories read" : "nothing read") +
+    s.source + ": " + (s.read ? s.read + " stories read" + (s.pictures === undefined ? "" : ", " + s.pictures + " with pictures") : "nothing read") +
     (s.newest ? ", newest " + ukDay.format(new Date(s.newest)) + " " + ukTime.format(new Date(s.newest)) : "") +
     (s.errors.length ? ". Problem: " + s.errors.join("; ") : ""))));
 }

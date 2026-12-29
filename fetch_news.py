@@ -12,6 +12,7 @@ import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
+from urllib.parse import urljoin
 
 HOURS_KEPT = 24
 SUMMARY_LENGTH = 280
@@ -75,6 +76,40 @@ def parse_date(value, default_zone):
     return when.astimezone(timezone.utc)
 
 
+def find_picture(node, link):
+    """Returns the address of the story's picture, if the feed gives one."""
+    found = []  # (width, address)
+    for child in node.iter():
+        name = local(child.tag)
+        kind = (child.get("type") or child.get("medium") or "").lower()
+        address = child.get("url") or (child.get("href") if child.get("rel") == "enclosure" else None)
+        media = "search.yahoo.com/mrss" in child.tag
+        picture_type = kind.startswith("image")
+        unlabelled = not kind and address and re.search(r"\.(jpe?g|png|webp|gif)(\?|$)", address, re.I)
+        if address and ((media and name == "thumbnail")
+                        or (media and name == "content" and (picture_type or not kind))
+                        or (name in ("enclosure", "link") and (picture_type or unlabelled))):
+            width = child.get("width") or ""
+            found.append((int(width) if width.isdigit() else 0, address))
+    if found:
+        # The smallest picture at least 300 pixels wide, otherwise the widest.
+        big = [f for f in found if f[0] >= 300]
+        address = min(big)[1] if big else max(found, key=lambda f: f[0])[1]
+    else:
+        # Some feeds put the picture inside the story text instead.
+        text = " ".join(c.text or "" for c in node
+                        if local(c.tag) in ("description", "encoded", "summary", "content", "image"))
+        match = re.search(r"""<img[^>]+?\ssrc=["']([^"']+)["']""", text, re.I)
+        plain = next(((c.text or "").strip() for c in node if local(c.tag) == "image"), "")
+        address = html.unescape(match.group(1)) if match else plain
+    if not address or "<" in address:
+        return ""
+    address = urljoin(link, address.strip())
+    if address.startswith("http://"):
+        address = "https://" + address[7:]
+    return address if address.startswith("https://") else ""
+
+
 def parse_feed(data, outlet, region):
     root = ET.fromstring(data.strip())
     # Chinese feeds that give no time zone are assumed to use China time.
@@ -107,6 +142,7 @@ def parse_feed(data, outlet, region):
             "title": title,
             "summary": clean(fields.get("description") or fields.get("summary"), SUMMARY_LENGTH),
             "link": link,
+            "image": find_picture(node, link),
         })
     return items
 
@@ -145,6 +181,7 @@ def build(results, previous, now):
         status.append({
             "source": outlet,
             "read": len(items),
+            "pictures": sum(1 for i in items if i.get("image")),
             "newest": max((i["time"] for i in items), default=None),
             "errors": errors,
         })
