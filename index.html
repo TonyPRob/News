@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>World News</title>
+<style>
+:root{--bg:#fff;--fg:#14171a;--sub:#555d66;--line:#e3e6ea;--chip:#eef1f4;--link:#0b57a4;--warn:#8a4b00}
+@media (prefers-color-scheme:dark){:root{--bg:#15171b;--fg:#eceef1;--sub:#a9b0ba;--line:#32363d;--chip:#262a31;--link:#8ec2ff;--warn:#ffc266}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.5 system-ui,-apple-system,sans-serif}
+main{max-width:1100px;margin:0 auto;padding:16px}
+h1{font-size:30px;margin:4px 0}
+a{color:var(--link)}
+#updated{color:var(--sub);font-size:15px;margin:0 0 12px}
+#updated.old{color:var(--warn)}
+#search{width:100%;font:inherit;padding:10px 14px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--fg)}
+#regions{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+button{font:inherit;font-size:16px;min-height:44px;padding:6px 14px;border:0;border-radius:22px;background:var(--chip);color:var(--fg);cursor:pointer}
+button[aria-pressed=true]{background:var(--fg);color:var(--bg)}
+.story{display:grid;grid-template-columns:90px 150px 1fr;gap:16px;padding:16px 0;border-top:1px solid var(--line)}
+.time,.source{font-size:16px;color:var(--sub)}
+.tag{display:inline-block;font-size:13px;background:var(--chip);border-radius:8px;padding:1px 8px;margin-top:4px}
+.story h2{font-size:21px;line-height:1.35;margin:0 0 4px}
+.story h2 a{color:var(--fg);text-decoration:none}
+.story p{margin:0;color:var(--sub)}
+@media (min-width:700px){.source .tag{display:block;width:fit-content}}
+@media (max-width:699px){
+.story{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center}
+.story .body{width:100%}
+.tag{margin:0 0 0 6px}}
+details{margin:24px 0;color:var(--sub);font-size:15px}
+</style>
+</head>
+<body>
+<main>
+<a id="menu" hidden>&larr; Main menu</a>
+<h1>World News</h1>
+<p id="updated" aria-live="polite">Loading&hellip;</p>
+<input id="search" type="search" placeholder="Search headlines and summaries" aria-label="Search headlines and summaries">
+<div id="regions" role="group" aria-label="Choose a region"></div>
+<div id="list"></div>
+<details><summary>Feed report: which outlets are working</summary><ul id="report"></ul></details>
+</main>
+<script>
+// To show a link back to your main menu, put its web address between the quotes.
+const MENU_URL = "";
+
+const $ = id => document.getElementById(id);
+const REGIONS = ["All","UK","Europe","United States","Middle East","Asia-Pacific","India","South America","China"];
+let data = {items:[], status:[], stateMedia:[], updated:null};
+let region = "All";
+
+if (MENU_URL) { $("menu").href = MENU_URL; $("menu").hidden = false; }
+
+function el(tag, text, cls) {
+  const node = document.createElement(tag);
+  if (text) node.textContent = text;
+  if (cls) node.className = cls;
+  return node;
+}
+const ukTime = new Intl.DateTimeFormat("en-GB", {timeZone:"Europe/London", hour:"2-digit", minute:"2-digit"});
+const ukDay = new Intl.DateTimeFormat("en-GB", {timeZone:"Europe/London", weekday:"short", day:"numeric", month:"short"});
+
+function story(item) {
+  const row = el("article", "", "story");
+  const when = new Date(item.time);
+  const time = el("div", ukTime.format(when), "time");
+  if (ukDay.format(when) !== ukDay.format(new Date())) time.append(el("div", ukDay.format(when)));
+  const source = el("div", item.source, "source");
+  source.append(el("div", data.stateMedia.includes(item.source) ? "Chinese state media" : item.region, "tag"));
+  const body = el("div", "", "body");
+  const heading = el("h2");
+  const link = el("a", item.title);
+  if (/^https?:\/\//i.test(item.link)) link.href = item.link;
+  link.target = "_blank";
+  link.rel = "noopener noreferrer";
+  heading.append(link);
+  body.append(heading, el("p", item.summary));
+  row.append(time, source, body);
+  return row;
+}
+
+function show() {
+  const words = $("search").value.trim().toLowerCase();
+  const oldest = Date.now() - 24 * 3600 * 1000;
+  const items = data.items.filter(i =>
+    new Date(i.time) >= oldest &&
+    (region === "All" || i.region === region) &&
+    (i.title + " " + i.summary + " " + i.source).toLowerCase().includes(words));
+  items.sort((a, b) => new Date(b.time) - new Date(a.time));
+  $("list").replaceChildren(...items.map(story));
+  if (!items.length) $("list").append(el("p", data.updated ? "No stories match." : "No stories yet. The first collection has not run."));
+}
+
+function status() {
+  if (data.updated) {
+    const when = new Date(data.updated);
+    const old = Date.now() - when > 3 * 3600 * 1000;
+    $("updated").textContent = "Collected " + ukDay.format(when) + " at " + ukTime.format(when) +
+      (old ? " (more than 3 hours ago: check the Actions tab on GitHub)" : "");
+    $("updated").className = old ? "old" : "";
+  } else $("updated").textContent = "Waiting for the first collection.";
+  $("report").replaceChildren(...data.status.map(s => el("li",
+    s.source + ": " + (s.read ? s.read + " stories read" : "nothing read") +
+    (s.newest ? ", newest " + ukDay.format(new Date(s.newest)) + " " + ukTime.format(new Date(s.newest)) : "") +
+    (s.errors.length ? ". Problem: " + s.errors.join("; ") : ""))));
+}
+
+for (const name of REGIONS) {
+  const button = el("button", name);
+  button.type = "button";
+  button.setAttribute("aria-pressed", name === region);
+  button.onclick = () => {
+    region = name;
+    for (const b of $("regions").children) b.setAttribute("aria-pressed", b === button);
+    show();
+  };
+  $("regions").append(button);
+}
+$("search").oninput = show;
+
+async function load() {
+  try {
+    const response = await fetch("news.json?t=" + Date.now(), {cache:"no-store"});
+    if (!response.ok) throw new Error(response.status);
+    data = await response.json();
+    status(); show();
+  } catch (error) {
+    $("updated").textContent = "Could not load the news. Check your connection and reload.";
+  }
+}
+document.addEventListener("visibilitychange", () => { if (!document.hidden) load(); });
+load();
+</script>
+</body>
+</html>
