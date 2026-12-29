@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T13:01:44.614372+00:00",
+ "updated": "2026-12-29T13:55:30.498943+00:00",
  "stateMedia": [
   "CGTN",
   "China Daily"
@@ -7,27 +7,29 @@
  "status": [
   {
    "source": "BBC",
-   "read": 51,
-   "newest": "2026-12-29T12:51:37+00:00",
+   "read": 49,
+   "newest": "2026-12-29T13:52:30+00:00",
    "errors": []
   },
   {
    "source": "Guardian",
    "read": 90,
-   "newest": "2026-12-29T12:46:33+00:00",
+   "newest": "2026-12-29T13:50:00+00:00",
    "errors": []
   },
   {
    "source": "Sky News",
    "read": 20,
-   "newest": "2026-12-29T09:15:00+00:00",
+   "newest": "2026-12-29T09:38:00+00:00",
    "errors": []
   },
   {
    "source": "France 24",
-   "read": 23,
-   "newest": "2026-12-29T12:49:24+00:00",
-   "errors": []
+   "read": 0,
+   "newest": null,
+   "errors": [
+    "https://www.france24.com/en/rss: HTTPError: HTTP Error 403: Forbidden"
+   ]
   },
   {
    "source": "Deutsche Welle",
@@ -38,7 +40,7 @@
   {
    "source": "Euronews",
    "read": 50,
-   "newest": "2026-12-29T12:53:06+00:00",
+   "newest": "2026-12-29T13:43:55+00:00",
    "errors": []
   },
   {
@@ -50,13 +52,13 @@
   {
    "source": "CBS News",
    "read": 30,
-   "newest": "2026-12-29T12:10:48+00:00",
+   "newest": "2026-12-29T13:55:20+00:00",
    "errors": []
   },
   {
    "source": "Al Jazeera",
    "read": 24,
-   "newest": "2026-12-29T12:46:45+00:00",
+   "newest": "2026-12-29T13:11:16+00:00",
    "errors": []
   },
   {
@@ -67,14 +69,14 @@
   },
   {
    "source": "The Hindu",
-   "read": 117,
-   "newest": "2026-12-29T12:51:10+00:00",
+   "read": 118,
+   "newest": "2026-12-29T13:53:00+00:00",
    "errors": []
   },
   {
    "source": "MercoPress",
    "read": 10,
-   "newest": "2026-12-29T03:42:00+00:00",
+   "newest": "2026-12-29T13:10:00+00:00",
    "errors": []
   },
   {
@@ -88,11 +90,467 @@
    "read": 0,
    "newest": null,
    "errors": [
-    "https://www.chinadaily.com.cn/rss/world_rss.xml: HTTPError: HTTP Error 404: Not Found"
+    "http://europe.chinadaily.com.cn/world_rss.xml: HTTPError: HTTP Error 404: Not Found"
    ]
   }
  ],
  "items": [
+  {
+   "time": "2026-12-29T13:55:20+00:00",
+   "source": "CBS News",
+   "region": "United States",
+   "title": "Pope Leo welcomes new puppy Max into his household",
+   "summary": "The Vatican published images of a new puppy gifted to Pope Leo XIV roaming the city state's picturesque gardens.",
+   "link": "https://www.cbsnews.com/news/pope-leo-new-chow-chow-puppy-max/"
+  },
+  {
+   "time": "2026-12-29T13:53:00+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Six people linked to marijuana network nabbed in Hyderabad",
+   "summary": "",
+   "link": "https://www.thehindu.com/news/national/telangana/six-people-linked-to-marijuana-network-nabbed-in-hyderabad/article71868263.ece"
+  },
+  {
+   "time": "2026-12-29T13:52:30+00:00",
+   "source": "BBC",
+   "region": "UK",
+   "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+   "summary": "One survivor was recovered after the plane came down on Monday, authorities say.",
+   "link": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "time": "2026-12-29T13:51:06+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Karnataka CM urges Centre to convene High-Level Committee for drought relief",
+   "summary": "After writing to Prime Minister Narendra Modi, Chief Minister D.K. Shivakumar has now urged Union Home Minister Amit Shah to convene a meeting of the High-Level Committee (HLC) at the earliest to clear pending drought relief for Karnataka",
+   "link": "https://www.thehindu.com/news/national/karnataka/karnataka-cm-urges-centre-to-convene-high-level-committee-for-drought-relief/article71868740.ece"
+  },
+  {
+   "time": "2026-12-29T13:50:58+00:00",
+   "source": "CBS News",
+   "region": "United States",
+   "title": "World leaders denounce U.S. airstrikes on Cuba",
+   "summary": "President Trump announced Monday that predawn military airstrikes had been launched in Cuba, destroying a military facility and a naval shipyard.",
+   "link": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/"
+  },
+  {
+   "time": "2026-12-29T13:50:05+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Sheikh Hasina condemns killings of Awami League activists; blames Bangladesh security forces",
+   "summary": "Sheikh Hasina condemned what she described as \"barbaric killings\" and called for justice for the victims and their families",
+   "link": "https://www.thehindu.com/news/international/sheikh-hasina-condemns-killings-of-awami-league-activists-blames-bangladesh-security-forces/article71868965.ece"
+  },
+  {
+   "time": "2026-12-29T13:50:00+00:00",
+   "source": "Guardian",
+   "region": "UK",
+   "title": "US attack on Cuba draws global condemnation as Trump threatens further strikes – live",
+   "summary": "UK and China among nations to criticise US use of military force against Cuba Explainer: what next for Cuba’s government? Podcast: how far will Trump go? Are you Cuban? Tell us about the impact of the attacks Within hours of Monday’s attack on the naval shipyard in Havana…",
+   "link": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting"
+  },
+  {
+   "time": "2026-12-29T13:48:26+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "U.S. attack on Cuba LIVE updates: Kremlin says Trump did not inform Putin of plans to attack Cuba",
+   "summary": "Trump faces mounting questions over Cuba strikes as protests erupt across Europe, India",
+   "link": "https://www.thehindu.com/news/international/us-attacks-cuba-strikes-protest-donald-trump-news-december-29-2026-live-updates/article71867271.ece"
+  },
+  {
+   "time": "2026-12-29T13:47:43+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Kannur University earmarks ₹77.41 crore for academic excellence, infrastructure, research, and student welfare",
+   "summary": "Budget for 2027-28 projects a total revenue of ₹361.03 crore and an expenditure of ₹360.08 crore, with a focus on strengthening academic capabilities and contributing to the economic development of north Malabar",
+   "link": "https://www.thehindu.com/news/national/kerala/kannur-university-earmarks-7741-crore-for-academic-excellence-infrastructure-research-and-student-welfare/article71868330.ece"
+  },
+  {
+   "time": "2026-12-29T13:46:13+00:00",
+   "source": "BBC",
+   "region": "UK",
+   "title": "Man arrested after woman found dead in Dulwich",
+   "summary": "A man, 43, is arrested on suspicion of murder after a woman in her 60s is found dead in south London.",
+   "link": "https://www.bbc.co.uk/news/articles/c6ewwkd04rq4o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "time": "2026-12-29T13:45:53+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Karnataka: MP seeks Bharat Ratna for Shivakumara Swami, Kuvempu and Rajkumar",
+   "summary": "",
+   "link": "https://www.thehindu.com/news/national/karnataka/karnataka-mp-seeks-bharat-ratna-for-shivakumara-swami-kuvempu-and-rajkumar/article71869005.ece"
+  },
+  {
+   "time": "2026-12-29T13:45:17+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Technical snag disrupts Bengaluru’s Green Line Metro services briefly",
+   "summary": "According to the Bangalore Metro Rail Corporation Limited, the snag occurred on the down line at 5.48 p.m.",
+   "link": "https://www.thehindu.com/news/national/karnataka/technical-snag-disrupts-bengalurus-green-line-metro-services-briefly/article71869054.ece"
+  },
+  {
+   "time": "2026-12-29T13:43:55+00:00",
+   "source": "Euronews",
+   "region": "Europe",
+   "title": "Greece to enforce social media ban for under-15s from January 2027",
+   "summary": "Under the GEN FREE initiative, social media platforms, rather than parents, will be responsible for identifying and deactivating accounts that clearly belong to children under 15.",
+   "link": "https://www.euronews.com/2026/12/29/greece-to-enforce-social-media-ban-for-under-15s-from-january-2027"
+  },
+  {
+   "time": "2026-12-29T13:42:02+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Writer Gulaganji passes away at 99",
+   "summary": "",
+   "link": "https://www.thehindu.com/news/national/karnataka/writer-gulaganji-passes-away-at-99/article71868681.ece"
+  },
+  {
+   "time": "2026-12-29T13:39:58+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Man gets life term for sexually assaulting two minor girls in Villupuram",
+   "summary": "According to the prosecution, the accused assaulted an eight-year-old girl and her six-year-old sister on December 22, 2018",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/man-gets-life-term-for-sexually-assaulting-minors-in-villupuram/article71867811.ece"
+  },
+  {
+   "time": "2026-12-29T13:38:08+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Two more FIRs registered against accused in jogger harassment case at Bengaluru’s Kasturinagar",
+   "summary": "The police have registered two additional FIRs for similar offences against the arrested accused, Shane Christopher Paul, 25, a BPO employee and resident of Banaswadi",
+   "link": "https://www.thehindu.com/news/national/karnataka/two-more-firs-registered-against-accused-in-jogger-harassment-case-at-bengalurus-kasturi-nagar/article71868773.ece"
+  },
+  {
+   "time": "2026-12-29T13:36:40+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Rajiv Yuva Vikasam scheme will be implemented in phases from Jan. 30: Minister Adluri",
+   "summary": "Over 16.30 lakh applications received; ₹1,875 crore released against budgetary allocation of ₹6,240.50 crore; BRS questions delay in implementation",
+   "link": "https://www.thehindu.com/news/national/telangana/rajiv-yuva-vikasam-scheme-will-be-implemented-in-phases-from-jan-30-minister-adluri/article71868529.ece"
+  },
+  {
+   "time": "2026-12-29T13:36:04+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Thodupuzha municipality to replace P.T. Thomas statue after backlash",
+   "summary": "The unveiling of the statue had drawn backlash on social media and from municipal councillors over the lack of likeness to the late Congress leader",
+   "link": "https://www.thehindu.com/news/national/kerala/thodupuzha-municipality-to-replace-pt-thomas-statue-after-backlash/article71868850.ece"
+  },
+  {
+   "time": "2026-12-29T13:35:42+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "2026: a year of big bets on classrooms and campuses for Telangana",
+   "summary": "",
+   "link": "https://www.thehindu.com/news/national/telangana/2026-a-year-of-big-bets-on-classrooms-and-campuses-for-telangana/article71868709.ece"
+  },
+  {
+   "time": "2026-12-29T13:35:23+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "‘Contribution of science has been vital in achieving equality in society’",
+   "summary": "Its benefits reach not only the entire humanity but also the entire living species, according to senior advocate Ravi Varma Kumar",
+   "link": "https://www.thehindu.com/news/national/karnataka/contribution-of-science-has-been-vital-in-achieving-equality-in-society/article71865422.ece"
+  },
+  {
+   "time": "2026-12-29T13:34:11+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Kurnool school students launch indigenously built CubeSat DyuViksha-1",
+   "summary": "The CubeSat was among the six built by schools across India and launched by Chief Minister N. Chandrababu Naidu and Union Minister for Civil Aviation K. Rammohan Naidu at Vignan University",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/kurnool-school-students-build-cubesat-dyuviksha-1-launched-by-chandrababu-naidu/article71867636.ece"
+  },
+  {
+   "time": "2026-12-29T13:30:15+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "The Petrapole moment and what it means for India-Bangladesh ties",
+   "summary": "The activities surrounding Sheikh Hasina’s return to Bangladesh have raised questions about India-Bangladesh ties, as a year prior, India began reaching out to Tarique Rahman and the BNP. Questions are also being raised on the future of bilateral ties between India and…",
+   "link": "https://www.thehindu.com/news/national/the-petrapole-moment-and-what-it-means-for-india-bangladesh-relation/article71868462.ece"
+  },
+  {
+   "time": "2026-12-29T13:29:07+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Police identify 48 victims in oocyte racket case",
+   "summary": "36 victims belong to SC, ST and minority communities; 10 additional accused identified in Saroornagar case; police collect electronic and financial evidence from three hospitality establishments",
+   "link": "https://www.thehindu.com/news/national/telangana/police-identify-48-victims-in-oocyte-racket-case/article71868635.ece"
+  },
+  {
+   "time": "2026-12-29T13:29:00+00:00",
+   "source": "CBS News",
+   "region": "United States",
+   "title": "Trump faces backlash for Cuba strikes",
+   "summary": "President Trump is facing backlash for Monday's strikes on Cuba's military assets, which Mr. Trump claims were a \"direct threat\" to the U.S. Ed O'Keefe and Aaron MacLean report.",
+   "link": "https://www.cbsnews.com/video/trump-faces-backlash-for-cuba-strikes/"
+  },
+  {
+   "time": "2026-12-29T13:28:50+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "J&K: 500 stranded people rescued from snow-hit Sonamarg; 300 more to be evacuated",
+   "summary": "Four bodies were recovered from the Tulail area, while one each was recovered from the Angaiekoot and Badugam areas of Gurez, taking the death toll to 23",
+   "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/jk-500-stranded-people-rescued-from-snow-hit-sonamarg-300-more-to-be-evacuated/article71867655.ece"
+  },
+  {
+   "time": "2026-12-29T13:28:39+00:00",
+   "source": "Guardian",
+   "region": "UK",
+   "title": "US allies’ response to Cuba attack is divided, and wary of causing diplomatic offence",
+   "summary": "Countries unwilling to condemn strikes as a breach of international law, while making general statements over need to uphold it US attack on Cuba – latest updates Faced with what has been widely described by international lawyers as a self-evident act of unlawful aggression by…",
+   "link": "https://www.theguardian.com/world/2026/dec/29/us-allies-response-cuba-attack-divided-wary-diplomatic-offence-analysis"
+  },
+  {
+   "time": "2026-12-29T13:27:14+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "NEP 2020 a boon for schoolchildren, boosts skill-based education, says CTU-A.P. Vice-Chancellor",
+   "summary": "",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/nep-2020-a-boon-for-schoolchildren-boosts-skill-based-education-says-ctu-ap-vice-chancellor/article71868050.ece"
+  },
+  {
+   "time": "2026-12-29T13:24:05+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Here are the big stories from Karnataka today",
+   "summary": "Welcome to the Karnataka Today newsletter, your guide from The Hindu on the major news stories to follow today. Curated and written by Nalme Nachiyar.",
+   "link": "https://www.thehindu.com/newsletter/karnataka-today/here-are-the-big-stories-from-karnataka-today/article71868937.ece"
+  },
+  {
+   "time": "2026-12-29T13:23:33+00:00",
+   "source": "Guardian",
+   "region": "UK",
+   "title": "Coroner urges action on ‘harmful algorithms’ after death of girl, 14",
+   "summary": "Government and Ofcom asked to respond to safety concerns over TikTok content that may have contributed to Adriana Retyte taking her own life A coroner has asked the government to answer concerns that “harmful algorithms” are still pushing dangerous content to children despite…",
+   "link": "https://www.theguardian.com/technology/2026/dec/29/coroner-urges-action-on-harmful-algorithms-after-death-of-girl-14"
+  },
+  {
+   "time": "2026-12-29T13:22:01+00:00",
+   "source": "Euronews",
+   "region": "Europe",
+   "title": "What impressed visitors at Uzbekistan’s Islamic Civilization Center in 2026?",
+   "summary": "Discover the highlights of Uzbekistan’s Islamic Civilization Center, from ancient Quran manuscripts and Timurid treasures to remarkable architecture and immersive displays.",
+   "link": "https://www.euronews.com/2026/12/29/what-impressed-visitors-at-uzbekistans-islamic-civilization-center-in-2026"
+  },
+  {
+   "time": "2026-12-29T13:21:03+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Bengaluru ranks third in foreign tourist arrivals, Karnataka fourth in domestic tourism",
+   "summary": "City right behind Delhi and Mumbai; foreign tourist arrivals through Kempegowda International Airport increased from 6.96 lakh in 2024 to 8.3 lakh in 2025, registering a growth of 19.21%, says India Tourism Statistics 2026 report by Union Tourism Ministry",
+   "link": "https://www.thehindu.com/news/national/karnataka/bengaluru-ranks-third-in-foreign-tourist-arrivals-karnataka-fourth-in-domestic-tourism/article71868600.ece"
+  },
+  {
+   "time": "2026-12-29T13:21:02+00:00",
+   "source": "BBC",
+   "region": "UK",
+   "title": "Discount retailer Poundstretcher on brink of administration",
+   "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
+   "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "time": "2026-12-29T13:20:10+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "UN human rights experts welcome repeal of Karnataka’s anti-conversion law, urge other States to follow",
+   "summary": "Experts urge other States in India with similar legislation to bring their laws and practices into conformity with India’s international human rights obligations",
+   "link": "https://www.thehindu.com/news/national/karnataka/un-human-rights-experts-welcome-repeal-of-karnatakas-anti-conversion-law-urge-other-states-to-follow/article71867512.ece"
+  },
+  {
+   "time": "2026-12-29T13:19:41+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Judicial officers’ retirement age raised in accordance with court orders: Bhatti",
+   "summary": "",
+   "link": "https://www.thehindu.com/news/national/telangana/judicial-officers-retirement-age-raised-in-accordance-with-court-orders-bhatti/article71868835.ece"
+  },
+  {
+   "time": "2026-12-29T13:19:34+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Three workers killed as granite block falls on them in Prakasam quarry",
+   "summary": "Three others sustain serious injuries in the accident which happened during night shift at A.P. Mid West quarry in Chimakurthy mandal",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/granite-block-kills-three-workers-on-night-shift-at-quarry-in-andhra-pradesh/article71867358.ece"
+  },
+  {
+   "time": "2026-12-29T13:18:30+00:00",
+   "source": "Euronews",
+   "region": "Europe",
+   "title": "Over 5,700 migrants died trying to reach Spain in 2026, Caminando Fronteras says",
+   "summary": "The Atlantic route, a main gateway to Europe alongside Mediterranean routes to Greece and Italy, has long been one of the world's deadliest migration crossings.",
+   "link": "https://www.euronews.com/2026/12/29/over-5700-migrants-died-trying-to-reach-spain-in-2026-caminando-fronteras-says"
+  },
+  {
+   "time": "2026-12-29T13:16:03+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Key decisions for journalists in next Cabinet: CM Revanth Reddy",
+   "summary": "",
+   "link": "https://www.thehindu.com/news/national/telangana/key-decisions-for-journalists-in-next-cabinet-cm-revanth-reddy/article71868752.ece"
+  },
+  {
+   "time": "2026-12-29T13:14:30+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "A.P. Information Commission imposes ₹75,000 penalty on officials in four RTI cases",
+   "summary": "Public information officers must uphold citizens’ RTI rights and provide requested information within statutory timelines, says Information Commissioner Gajula Adenna",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/ap-information-commission-imposes-75000-penalty-on-officials-in-four-rti-cases/article71868604.ece"
+  },
+  {
+   "time": "2026-12-29T13:11:49+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Clashes erupt at CITU transport strike called to protest encounter of truck driver",
+   "summary": "Protests witnessed across multiple districts of West Bengal; several injured in Left BJP clashes in Rampurhat",
+   "link": "https://www.thehindu.com/news/national/west-bengal/transport-services-begin-going-back-to-normal-in-west-bengal/article71867743.ece"
+  },
+  {
+   "time": "2026-12-29T13:11:16+00:00",
+   "source": "Al Jazeera",
+   "region": "Middle East",
+   "title": "Russian attacks kill three in Ukraine’s Zaporizhzhia before prisoner swap",
+   "summary": "Kyiv and Moscow plan to exchange 700 prisoners each as Ukraine warns of another major attack before New Year's truce.",
+   "link": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap?traffic_source=rss"
+  },
+  {
+   "time": "2026-12-29T13:11:04+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Karnataka CM presents Kuvempu Rashtriya Puraskara to Rajasthani poet in Kuppali",
+   "summary": "The Chief Minister announced that the annual grant to the Kuvempu Trust would be raised from ₹15 lakh, barely enough to pay salaries, to ₹1 crore",
+   "link": "https://www.thehindu.com/news/national/karnataka/karnatakas-cm-presents-kuvempu-rashtriya-puraskara-to-rajasthani-poet-in-kuppali-says-he-will-give-a-new-shape-to-kuvempu-memorial/article71868345.ece"
+  },
+  {
+   "time": "2026-12-29T13:10:39+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Two earthquakes in a week cause anxiety in Uttara Kannada",
+   "summary": "However, officials have clarified that since they were minor tremors, there is no cause for public alarm",
+   "link": "https://www.thehindu.com/news/national/karnataka/two-earthquakes-in-a-week-cause-anxiety-in-uttara-kannada/article71868908.ece"
+  },
+  {
+   "time": "2026-12-29T13:10:00+00:00",
+   "source": "MercoPress",
+   "region": "South America",
+   "title": "Happy New Year to all our readers!",
+   "summary": "As 2026 draws to a close, all of us at MercoPress extend our warmest wishes to our subscribers and readers around the globe. May this holiday season bring you peace, good health and time with the people who matter most.",
+   "link": "https://en.mercopress.com/2026/12/29/happy-new-year-to-all-our-readers?utm_medium=rss&utm_campaign=rss"
+  },
+  {
+   "time": "2026-12-29T13:04:38+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "How is drought declared in India",
+   "summary": "The declaration of drought is done at the level of the smallest administrative unit, like a ‘taluk ’, ‘mandal’ or district. All or some parts of a State may be declared drought-hit.",
+   "link": "https://www.thehindu.com/sci-tech/energy-and-environment/drought-declaration-2026-tamil-nadu-gujarat-karnataka-explained/article71868234.ece"
+  },
+  {
+   "time": "2026-12-29T13:03:00+00:00",
+   "source": "Al Jazeera",
+   "region": "Middle East",
+   "title": "Israeli former PM Bennett submits bill to designate Qatar as ‘enemy state’",
+   "summary": "Naftali Bennet claims Qatar is running a worldwide propaganda campaign against Israel, but offers no evidence.",
+   "link": "https://www.aljazeera.com/news/2026/12/29/israeli-former-pm-bennett-submits-bill-to-designate-qatar-as-enemy-state?traffic_source=rss"
+  },
+  {
+   "time": "2026-12-29T13:02:53+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Tamil Nadu govt. declares entire State drought-affected",
+   "summary": "CM Vijay orders ₹3,000 crore relief; another ₹3,000 crore allocated for rural employment generation under VB-G RAM G",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/northeast-monsoon-deficit-tamil-nadu-govt-declares-entire-state-drought-affected/article71867440.ece"
+  },
+  {
+   "time": "2026-12-29T13:01:56+00:00",
+   "source": "Guardian",
+   "region": "UK",
+   "title": "People aged 65 and over projected to outnumber children in UK next year for first time",
+   "summary": "PwC predicts population to rise 47,000 in 2027, the lowest this century, adding to concerns about falling ratio of workers to pensioners Britain could have more pensioners than children next year, with people aged 65 and over set to outnumber the under-18s for the first time in…",
+   "link": "https://www.theguardian.com/business/2026/dec/29/65s-and-over-projected-to-outnumber-children-uk-next-year-for-first-time"
+  },
+  {
+   "time": "2026-12-29T13:01:13+00:00",
+   "source": "Al Jazeera",
+   "region": "Middle East",
+   "title": "Avalanche kills four soldiers in Indian-administered Kashmir",
+   "summary": "India's army says the soldiers were killed while on operational duty in Kupwara district on Monday.",
+   "link": "https://www.aljazeera.com/news/2026/12/29/avalanche-kills-four-soldiers-in-indian-administered-kashmir?traffic_source=rss"
+  },
+  {
+   "time": "2026-12-29T13:00:54+00:00",
+   "source": "Guardian",
+   "region": "UK",
+   "title": "Suspension of refugee family reunions cost my girl her life, says UK-based father",
+   "summary": "Exclusive: Hira, an 11-year-old Kurd, died after crossing the Channel on a small boat on 4 December The father of a girl who died after crossing the Channel in a small boat said she would definitely be alive today if refugee family reunion had not been suspended last year. It is…",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/29/suspension-of-refugee-family-reunions-cost-my-girl-her-life-father"
+  },
+  {
+   "time": "2026-12-29T13:00:54+00:00",
+   "source": "Guardian",
+   "region": "UK",
+   "title": "Sanjeev Gupta was once seen as steel’s saviour. Now his empire is collapsing",
+   "summary": "The once-ebullient businessman is struggling to keep control of his global metals operation as litigation and debts pile up The first steelworks that Sanjeev Gupta bought in the UK was in Newport, south Wales. In 2015, VIPs gathered at a champagne reception at his nearby mansion…",
+   "link": "https://www.theguardian.com/business/2026/dec/29/sanjeev-gupta-steel-saviour-empire-collapsing"
+  },
+  {
+   "time": "2026-12-29T13:00:54+00:00",
+   "source": "Guardian",
+   "region": "UK",
+   "title": "Misinformation quickly circulates online in hours after US attack on Cuba",
+   "summary": "Experts say barrage of AI videos on social media falsely portray Cubans celebrating attack or exaggerate US strikes Misinformation quickly circulated online in the hours after the US launched a military strike on Cuba on Monday. Social media users shared AI-generated videos and…",
+   "link": "https://www.theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba"
+  },
+  {
+   "time": "2026-12-29T13:00:54+00:00",
+   "source": "Guardian",
+   "region": "UK",
+   "title": "Experts and officials question what’s next after Trump’s strikes on Cuba",
+   "summary": "Trump declared US airstrikes on Havana a success but it’s unclear what Washington plans to do and what the goal is Donald Trump has declared the US airstrikes on Cuba a success. But the administration’s comments after the military action have left experts and officials…",
+   "link": "https://www.theguardian.com/world/2026/dec/29/whats-next-trump-airstrikes-cuba"
+  },
+  {
+   "time": "2026-12-29T13:00:27+00:00",
+   "source": "Al Jazeera",
+   "region": "Middle East",
+   "title": "Lebanon’s second airport brings optimism over potential economic boost",
+   "summary": "Locals have high hopes that opening of Rene Moawad International Airport will help underserved region.",
+   "link": "https://www.aljazeera.com/features/2026/12/29/lebanons-second-airport-brings-optimism-over-potential-economic-boost?traffic_source=rss"
+  },
+  {
+   "time": "2026-12-29T12:59:59+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Parents of suspect in Coimbatore techie murder transferred to Salem Police Range",
+   "summary": "The victim’s relatives had raised concerns that the presence of the two SSIs in Coimbatore would affect the investigation",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/coimbatore-techie-murder-parents-of-suspect-sanjay-transferred-to-salem-range/article71868745.ece"
+  },
+  {
+   "time": "2026-12-29T12:57:16+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Jharkhand final electoral roll lists 2.30 crore voters; 45.27 lakh names deleted",
+   "summary": "“The final electoral roll has 2,30,44,379 voters, comprising 1,17,04,143 men, 1,13,39,936 women and 300 third-gender electors,” Chief Electoral Officer K. Ravi Kumar said",
+   "link": "https://www.thehindu.com/news/national/jharkhand/jharkhand-final-electoral-roll-lists-230-crore-voters-4527-lakh-names-deleted/article71868644.ece"
+  },
+  {
+   "time": "2026-12-29T12:56:59+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Winter Session of Parliament Day 6 LIVE updates: National Anti-Doping (Amendment) Bill passed in LS to criminalise supply and trafficking of banned Performance-enhancing drugs",
+   "summary": "Wheat, mustard and lentil crops may be hit this Rabi season with very strong El Niño conditions likely to persist till March-May 2027, the government informed Parliament",
+   "link": "https://www.thehindu.com/news/national/parliament-winter-session-2026-lok-sabha-rajya-sabha-bjp-congress-debate-live-updates-december-29-2026/article71867365.ece"
+  },
+  {
+   "time": "2026-12-29T12:56:00+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "MP proposes dedicated mango production, export cluster in Nandyal",
+   "summary": "Replying to the issues raised by Byreddy Shabari on the problems faced by Banaganapalli mango farmers in the Lok Sabha, Union Minister Shivraj Singh Chouhan says he will take up the proposal with APEDA and other departments",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/nandyal-mp-byreddy-shabari-raises-plight-of-banganapalli-mango-farmers-in-lok-sabha/article71868584.ece"
+  },
   {
    "time": "2026-12-29T12:53:06+00:00",
    "source": "Euronews",
@@ -102,20 +560,28 @@
    "link": "https://www.euronews.com/2026/12/29/5-santander-x-businesses-developing-solutions-across-industries"
   },
   {
+   "time": "2026-12-29T12:52:59+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Guntur Collector invites public to name Uppalapadu Bird Festival for ₹10,000 prize",
+   "summary": "Suggestions must be submitted by December 30 for the festival to be held on January 12 and 13",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/guntur-collector-invites-public-to-name-uppalapadu-bird-festival-for-10000-prize/article71868289.ece"
+  },
+  {
+   "time": "2026-12-29T12:52:16+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Aspirants protest in Prayagraj over TGT-PGT paper, accuses police of lathi charge",
+   "summary": "‘We are demanding re-examination; when we moved from the protest site to the Education Commission office, police used force to target students and detained several of us,’ said a candidate",
+   "link": "https://www.thehindu.com/news/national/uttar-pradesh/aspirants-protest-in-prayagraj-over-tgt-pgt-paper-accuses-police-of-lathi-charge/article71868679.ece"
+  },
+  {
    "time": "2026-12-29T12:51:37+00:00",
    "source": "BBC",
    "region": "UK",
    "title": "UK 'can't support' US strikes on Cuba, says Burnham",
    "summary": "The prime minister says the UK government has not seen evidence that would justify the US's military action.",
    "link": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "time": "2026-12-29T12:51:10+00:00",
-   "source": "The Hindu",
-   "region": "India",
-   "title": "Winter Session of Parliament Day 6 LIVE updates: National Anti-Doping (Amendment) Bill passed in LS to criminalise supply and trafficking of banned Performance-enhancing drugs",
-   "summary": "Wheat, mustard and lentil crops may be hit this Rabi season with very strong El Niño conditions likely to persist till March-May 2027, the government informed Parliament",
-   "link": "https://www.thehindu.com/news/national/parliament-winter-session-2026-lok-sabha-rajya-sabha-bjp-congress-debate-live-updates-december-29-2026/article71867365.ece"
   },
   {
    "time": "2026-12-29T12:50:52+00:00",
@@ -142,20 +608,20 @@
    "link": "https://www.france24.com/en/science/20261229-two-astronauts-complete-third-spacewalk-to-fix-broken-iss-pump"
   },
   {
+   "time": "2026-12-29T12:49:24+00:00",
+   "source": "BBC",
+   "region": "UK",
+   "title": "Appeal for women sexually assaulted in Canary Wharf",
+   "summary": "Police want to trace four women after incidents on 1 December, while a man has been arrested and is on bail.",
+   "link": "https://www.bbc.co.uk/news/articles/cmx22epywlv9o?at_medium=RSS&at_campaign=rss"
+  },
+  {
    "time": "2026-12-29T12:46:45+00:00",
    "source": "Al Jazeera",
    "region": "Middle East",
    "title": "What ties does Cuba have to Russia and China, and could they act?",
    "summary": "Moscow and Beijing have requested emergency UN Security Council session to discuss US attacks on their longtime ally.",
    "link": "https://www.aljazeera.com/news/2026/12/29/what-ties-does-cuba-have-to-russia-and-china-and-could-they-act?traffic_source=rss"
-  },
-  {
-   "time": "2026-12-29T12:46:33+00:00",
-   "source": "Guardian",
-   "region": "UK",
-   "title": "UK ‘can’t support’ US attack on Cuba as Trump threatens further strikes – live",
-   "summary": "British foreign secretary says he has seen no evidence to ‘justify this military action in terms of international law’ Explainer: what next for Cuba’s government? Podcast: how far will Trump go? Are you Cuban? Tell us about the impact of the attacks Within hours of Monday’s…",
-   "link": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting"
   },
   {
    "time": "2026-12-29T12:44:33+00:00",
@@ -286,14 +752,6 @@
    "link": "https://www.thehindu.com/news/national/karnataka/hassan-cpm-workers-stage-protest-condemning-us-attack-on-cuba/article71868464.ece"
   },
   {
-   "time": "2026-12-29T12:13:09+00:00",
-   "source": "The Hindu",
-   "region": "India",
-   "title": "Aspirants protest in Prayagraj over TGT-PGT paper, accuses police of lathi charge",
-   "summary": "‘We are demanding re-examination; when we moved from the protest site to the Education Commission office, police used force to target students and detained several of us,’ said a candidate",
-   "link": "https://www.thehindu.com/news/national/uttar-pradesh/aspirants-protest-in-prayagraj-over-tgt-pgt-paper-accuses-police-of-lathi-charge/article71868679.ece"
-  },
-  {
    "time": "2026-12-29T12:12:57+00:00",
    "source": "Guardian",
    "region": "UK",
@@ -310,14 +768,6 @@
    "link": "https://www.euronews.com/video/2026/12/29/paraguay-river-hits-record-levels-forcing-evacuations"
   },
   {
-   "time": "2026-12-29T12:10:48+00:00",
-   "source": "CBS News",
-   "region": "United States",
-   "title": "UN Security Council to hold meeting today after Cuba strikes",
-   "summary": "President Trump announced Monday that predawn military airstrikes had been launched in Cuba, destroying a military facility and a naval shipyard.",
-   "link": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/"
-  },
-  {
    "time": "2026-12-29T12:08:45+00:00",
    "source": "Guardian",
    "region": "UK",
@@ -332,14 +782,6 @@
    "title": "'A war in search of justification': Trump offers shifting explanations for Cuba strikes",
    "summary": "US President Donald Trump sought to justify Monday’s airstrikes on a naval shipyard in the Cuban capital, Havana, claiming at a news conference that Cuba possessed drones capable of reaching the United States “in a matter of minutes”. He offered no evidence to support the claim…",
    "link": "https://www.france24.com/en/video/20261229-a-war-in-search-of-justification-trump-offers-shifting-explanations-for-cuba-strikes"
-  },
-  {
-   "time": "2026-12-29T12:08:43+00:00",
-   "source": "The Hindu",
-   "region": "India",
-   "title": "Nandyal MP Byreddy Shabari raises plight of Banganapalli mango farmers in Lok Sabha",
-   "summary": "Union Minister Shivraj Singh Chouhan says he will take up the proposal with APEDA and other departments",
-   "link": "https://www.thehindu.com/news/national/andhra-pradesh/nandyal-mp-byreddy-shabari-raises-plight-of-banganapalli-mango-farmers-in-lok-sabha/article71868584.ece"
   },
   {
    "time": "2026-12-29T12:07:57+00:00",
@@ -364,14 +806,6 @@
    "title": "Whodunnit? Who cares: study finds crime fiction fans read for the people, not the puzzle",
    "summary": "In-depth interviews suggest genre’s popularity stems from its ability to shine light on life’s complexities Do people read Poirot for the puzzle of whodunnit? Are they drawn to action thrillers by bone-crunching violence or deranged killers? For some the answer is yes, but the…",
    "link": "https://www.theguardian.com/books/2026/dec/29/crime-fiction-fans-read-for-the-people-not-the-puzzle"
-  },
-  {
-   "time": "2026-12-29T11:59:19+00:00",
-   "source": "BBC",
-   "region": "UK",
-   "title": "Discounter retailer Poundstretcher on brink of administration",
-   "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
-   "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss"
   },
   {
    "time": "2026-12-29T11:57:21+00:00",
@@ -486,14 +920,6 @@
    "link": "https://www.cbsnews.com/news/iran-british-couple-jailed-plead-release-craig-lindsay-foreman/"
   },
   {
-   "time": "2026-12-29T11:33:37+00:00",
-   "source": "The Hindu",
-   "region": "India",
-   "title": "The Petrapole moment and what it means for India-Bangladesh relation",
-   "summary": "The activities surrounding Sheikh Hasina’s return to Bangladesh have raised questions about India-Bangladesh ties, as a year prior, India began reaching out to Tarique Rahman and the BNP. Questions are also being raised on the future of bilateral ties between India and…",
-   "link": "https://www.thehindu.com/news/national/the-petrapole-moment-and-what-it-means-for-india-bangladesh-relation/article71868462.ece"
-  },
-  {
    "time": "2026-12-29T11:31:00+00:00",
    "source": "The Hindu",
    "region": "India",
@@ -548,22 +974,6 @@
    "title": "Poundstretcher puts administrators on notice, with 3,000 jobs at risk",
    "summary": "Directors of retailer, owned by US private equity firm Fortress, file notice of intention after failing to find buyer The budget retailer Poundstretcher has said it intends to appoint administrators, putting about 3,000 high street jobs at risk across the UK. The directors of…",
    "link": "https://www.theguardian.com/business/2026/dec/29/poundstretcher-puts-administrators-on-notice-with-3000-jobs-at-risk"
-  },
-  {
-   "time": "2026-12-29T11:27:08+00:00",
-   "source": "The Hindu",
-   "region": "India",
-   "title": "Granite block kills three workers on night shift at quarry in Andhra Pradesh",
-   "summary": "Three others are seriously injured in the accident during the night shift at a quarry in Chimakurthy",
-   "link": "https://www.thehindu.com/news/national/andhra-pradesh/granite-block-kills-three-workers-on-night-shift-at-quarry-in-andhra-pradesh/article71867358.ece"
-  },
-  {
-   "time": "2026-12-29T11:23:37+00:00",
-   "source": "BBC",
-   "region": "UK",
-   "title": "Man arrested after woman found dead in Dulwich",
-   "summary": "A man, 43, is arrested on suspicion of murder after a woman in her 60s is found dead in south London.",
-   "link": "https://www.bbc.co.uk/news/articles/c6ewwkd04rq4o?at_medium=RSS&at_campaign=rss"
   },
   {
    "time": "2026-12-29T11:23:03+00:00",
@@ -662,14 +1072,6 @@
    "link": "https://www.thehindu.com/news/national/andhra-pradesh/jntu-anantapur-secures-56th-rank-in-iirf-artificial-intelligence-rankings-2026/article71867604.ece"
   },
   {
-   "time": "2026-12-29T11:10:37+00:00",
-   "source": "The Hindu",
-   "region": "India",
-   "title": "U.S. attack on Cuba LIVE updates: Kremlin says Trump did not inform Putin of plans to attack Cuba",
-   "summary": "Trump faces mounting questions over Cuba strikes as protests erupt across Europe",
-   "link": "https://www.thehindu.com/news/international/us-attacks-cuba-strikes-protest-donald-trump-news-december-29-2026-live-updates/article71867271.ece"
-  },
-  {
    "time": "2026-12-29T11:09:31+00:00",
    "source": "Guardian",
    "region": "UK",
@@ -750,14 +1152,6 @@
    "link": "https://www.aljazeera.com/opinions/2026/12/29/the-cuba-attack-a-desperate-attempt-to-distract?traffic_source=rss"
   },
   {
-   "time": "2026-12-29T10:53:35+00:00",
-   "source": "The Hindu",
-   "region": "India",
-   "title": "Guntur Collector invites public to name Uppalapadu Bird Festival for ₹10,000 prize",
-   "summary": "Suggestions must be submitted by December 30 for the festival to be held on January 12 and 13",
-   "link": "https://www.thehindu.com/news/national/andhra-pradesh/guntur-collector-invites-public-to-name-uppalapadu-bird-festival-for-10000-prize/article71868289.ece"
-  },
-  {
    "time": "2026-12-29T10:53:10+00:00",
    "source": "The Hindu",
    "region": "India",
@@ -774,28 +1168,12 @@
    "link": "https://www.euronews.com/2026/12/29/us-bombing-of-havana-seen-as-anaconda-plan-to-force-cuba-into-deal-analyst-says"
   },
   {
-   "time": "2026-12-29T10:49:46+00:00",
-   "source": "The Hindu",
-   "region": "India",
-   "title": "How is drought declared in India",
-   "summary": "The declaration of drought is done at the level of the smallest administrative unit, like a ‘taluk ’, ‘mandal’ or district. All or some parts of a State may be declared drought-hit.",
-   "link": "https://www.thehindu.com/sci-tech/energy-and-environment/drought-declaration-2026-tamil-nadu-gujarat-karnataka-explained/article71868234.ece"
-  },
-  {
    "time": "2026-12-29T10:47:21+00:00",
    "source": "The Hindu",
    "region": "India",
    "title": "El Nino | Telangana bets on mulching sheets to retain soil moisture; drip, sprinklers to conserve water",
    "summary": "Telangana government approves ₹1347 crore special package for crop diversification; Agriculture department Secretary K. Surendra Mohan said that farmers can begin availing the subsidies",
    "link": "https://www.thehindu.com/news/national/telangana/el-nino-telangana-bets-on-mulching-sheets-to-retain-soil-moisture-drip-sprinklers-to-conserve-water/article71868272.ece"
-  },
-  {
-   "time": "2026-12-29T10:45:31+00:00",
-   "source": "The Hindu",
-   "region": "India",
-   "title": "Karnataka’s CM presents Kuvempu Rashtriya Puraskara to Rajasthani poet in Kuppali",
-   "summary": "The Chief Minister announced that the annual grant to the Kuvempu Trust would be raised from ₹15 lakh, barely enough to pay salaries, to ₹1 crore",
-   "link": "https://www.thehindu.com/news/national/karnataka/karnatakas-cm-presents-kuvempu-rashtriya-puraskara-to-rajasthani-poet-in-kuppali-says-he-will-give-a-new-shape-to-kuvempu-memorial/article71868345.ece"
   },
   {
    "time": "2026-12-29T10:45:23+00:00",
@@ -1110,6 +1488,14 @@
    "link": "https://www.euronews.com/2026/12/29/an-11-year-old-boy-is-mongolias-new-spiritual-leader"
   },
   {
+   "time": "2026-12-29T09:38:00+00:00",
+   "source": "Sky News",
+   "region": "UK",
+   "title": "Government drafts in advisers as outsourcer Capita readies cash call",
+   "summary": "Ministers have drafted in a team of restructuring experts to assist with contingency planning for Capita, the London-listed outsourcer which has outlined plans for an emergency fundraising.",
+   "link": "https://news.sky.com/story/government-drafts-in-advisors-as-outsourcer-capita-readies-cash-call-13628276"
+  },
+  {
    "time": "2026-12-29T09:37:05+00:00",
    "source": "The Hindu",
    "region": "India",
@@ -1158,14 +1544,6 @@
    "link": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions"
   },
   {
-   "time": "2026-12-29T09:23:09+00:00",
-   "source": "The Hindu",
-   "region": "India",
-   "title": "J&K: 500 stranded people rescued from snow-hit Sonamarg; 300 more to be evacuated",
-   "summary": "Hundreds of people, including several tourists, were stuck in Sonamarg, which has been buried under mounds of snow in one of the heaviest snowfalls in recent years",
-   "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/jk-500-stranded-people-rescued-from-snow-hit-sonamarg-300-more-to-be-evacuated/article71867655.ece"
-  },
-  {
    "time": "2026-12-29T09:19:22+00:00",
    "source": "Euronews",
    "region": "Europe",
@@ -1198,28 +1576,12 @@
    "link": "https://news.sky.com/story/man-arrested-over-murder-of-woman-in-south-londons-dulwich-13628269"
   },
   {
-   "time": "2026-12-29T09:13:04+00:00",
-   "source": "BBC",
-   "region": "UK",
-   "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
-   "summary": "One survivor was recovered after the plane came down on Monday, authorities say.",
-   "link": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss"
-  },
-  {
    "time": "2026-12-29T09:12:47+00:00",
    "source": "The Hindu",
    "region": "India",
    "title": "India’s ignominious top three: Chennai ranked third in road accidents; Delhi holds the top slot; Bengaluru just shy of the pinnacle",
    "summary": "According to a report released by the Ministry of Road Transport and Highways, in 2025, Chennai recorded 503 deaths due to accidents on its roads. Though a small reduction from last year, this number places the city in the number three slot on the list of metros recording…",
    "link": "https://www.thehindu.com/news/cities/chennai/chennai-records-third-highest-number-of-road-accidents-in-india/article71835499.ece"
-  },
-  {
-   "time": "2026-12-29T09:10:25+00:00",
-   "source": "The Hindu",
-   "region": "India",
-   "title": "Tamil Nadu govt. declares entire State drought-affected",
-   "summary": "CM Vijay orders ₹3,000 crore relief; another ₹3,000 crore allocated for rural employment generation under VB-G RAM G",
-   "link": "https://www.thehindu.com/news/national/tamil-nadu/northeast-monsoon-deficit-tamil-nadu-govt-declares-entire-state-drought-affected/article71867440.ece"
   },
   {
    "time": "2026-12-29T09:05:38+00:00",
@@ -2278,6 +2640,14 @@
    "link": "https://www.euronews.com/2026/12/28/moodys-upgrades-azerbaijan-to-baa2-its-highest-rating-on-record"
   },
   {
+   "time": "2026-12-28T19:52:02+00:00",
+   "source": "BBC",
+   "region": "UK",
+   "title": "How we got here: 7 moments that explain US-Cuba relations",
+   "summary": "After a US strike on Cuba, we look back at seven key moments that turned the two neighbours into enemies.",
+   "link": "https://www.bbc.co.uk/news/videos/cmkggngw9n96o?at_medium=RSS&at_campaign=rss"
+  },
+  {
    "time": "2026-12-28T19:44:48+00:00",
    "source": "Euronews",
    "region": "Europe",
@@ -2804,102 +3174,6 @@
    "title": "Man in court accused of Christmas Day murder",
    "summary": "Philip Quinn appears in court charged with the murder of a 41-year-old woman in Hartlepool.",
    "link": "https://www.bbc.co.uk/news/articles/cr3ee1q3xpkjo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "time": "2026-12-28T13:45:20+00:00",
-   "source": "CGTN",
-   "region": "China",
-   "title": "CMG releases top 10 international news stories of 2026",
-   "summary": "China Media Group (CMG) on Monday released the top 10 international news stories of 2026.",
-   "link": "https://news.cgtn.com/news/2026-12-28/CMG-releases-top-10-international-news-stories-of-2026-1TeNqq9Va9y/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China"
-  },
-  {
-   "time": "2026-12-28T13:45:20+00:00",
-   "source": "CGTN",
-   "region": "China",
-   "title": "CMG releases top 10 international news stories of 2026",
-   "summary": "China Media Group (CMG) on Monday released the top 10 international news stories of 2026.",
-   "link": "https://news.cgtn.com/news/2026-12-28/CMG-releases-top-10-international-news-stories-of-2026-1TeNqq9Va9y/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World"
-  },
-  {
-   "time": "2026-12-28T13:41:11+00:00",
-   "source": "Guardian",
-   "region": "UK",
-   "title": "Labour’s Darren Jones creates ‘apocalypse app’ to help people stockpile",
-   "summary": "Ex-minister says government’s Be Ready campaign was motivation for app but he also wants to show potential of AI The former cabinet minister Darren Jones has built an “apocalypse app” that lists preparations people should make for emergencies, saying he was concerned about…",
-   "link": "https://www.theguardian.com/society/2026/dec/28/labour-darren-jones-apocalypse-app-stockpile-be-ready"
-  },
-  {
-   "time": "2026-12-28T13:36:38+00:00",
-   "source": "CBS News",
-   "region": "United States",
-   "title": "U.S. strikes Cuba after weeks of anticipation",
-   "summary": "The U.S. military launched airstrikes on Cuba early Monday morning after weeks of anticipated action by the Trump administration. President Trump said on social media that a military facility and naval shipyard were destroyed. Ed O'Keefe, Charlie D'Agata and Aaron MacLean report.",
-   "link": "https://www.cbsnews.com/video/us-strikes-cuba-after-weeks-of-anticipation/"
-  },
-  {
-   "time": "2026-12-28T13:26:40+00:00",
-   "source": "CGTN",
-   "region": "China",
-   "title": "AU, IGAD urge restraint as Ethiopia-Sudan border tensions rise",
-   "summary": "The African Union and IGAD have urged Ethiopia and Sudan to de-escalate tensions along their shared border, calling for restraint and dialogue amid mutual accusations of supporting armed groups.",
-   "link": "https://newsaf.cgtn.com/news/2026-12-28/AU-IGAD-urge-restraint-as-Ethiopia-Sudan-border-tensions-rise-1Tfp0sD7dFC/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World"
-  },
-  {
-   "time": "2026-12-28T13:24:50+00:00",
-   "source": "CGTN",
-   "region": "China",
-   "title": "Chinese premier calls for continuous close collaboration with Thailand",
-   "summary": "Chinese Premier Li Qiang on Monday said China has always regarded Thailand as an important priority in its neighborhood diplomacy, and is willing to enhance communication and dialogue with Thailand and continue to closely collaborate with the country.",
-   "link": "https://news.cgtn.com/news/2026-12-28/Chinese-premier-calls-for-continuous-close-collaboration-with-Thailand-1TfrCpJzZvO/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China"
-  },
-  {
-   "time": "2026-12-28T13:24:50+00:00",
-   "source": "CGTN",
-   "region": "China",
-   "title": "Chinese premier calls for continuous close collaboration with Thailand",
-   "summary": "Chinese Premier Li Qiang on Monday said China has always regarded Thailand as an important priority in its neighborhood diplomacy, and is willing to enhance communication and dialogue with Thailand and continue to closely collaborate with the country.",
-   "link": "https://news.cgtn.com/news/2026-12-28/Chinese-premier-calls-for-continuous-close-collaboration-with-Thailand-1TfrCpJzZvO/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World"
-  },
-  {
-   "time": "2026-12-28T13:24:32+00:00",
-   "source": "CGTN",
-   "region": "China",
-   "title": "As US chip export controls head into law, how might China respond?",
-   "summary": "As US chip export controls head into law, how might China respond?",
-   "link": "https://news.cgtn.com/news/2026-12-28/As-US-chip-export-controls-head-into-law-how-might-China-respond--1TeYM5peo0w/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China"
-  },
-  {
-   "time": "2026-12-28T13:24:32+00:00",
-   "source": "CGTN",
-   "region": "China",
-   "title": "As US chip export controls head into law, how might China respond?",
-   "summary": "As US chip export controls head into law, how might China respond?",
-   "link": "https://news.cgtn.com/news/2026-12-28/As-US-chip-export-controls-head-into-law-how-might-China-respond--1TeYM5peo0w/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World"
-  },
-  {
-   "time": "2026-12-28T13:16:53+00:00",
-   "source": "CGTN",
-   "region": "China",
-   "title": "Sudan accuses Ethiopia of backing fighters in eastern border attack",
-   "summary": "Sudan claimed that approximately 5,000 fighters had attacked its eastern border.",
-   "link": "https://newsaf.cgtn.com/news/2026-12-28/Sudan-accuses-Ethiopia-of-backing-fighters-in-eastern-border-attack-1Tf6p68Nlhm/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World"
-  },
-  {
-   "time": "2026-12-28T13:06:30+00:00",
-   "source": "Guardian",
-   "region": "UK",
-   "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
-   "summary": "Former leader attempts to return from India despite facing death sentence, as fresh political violence erupts in Bangladesh Bangladesh’s ousted prime minister Sheikh Hasina has been turned back at the country’s border with India, thwarting an attempt to return after more than…",
-   "link": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh"
-  },
-  {
-   "time": "2026-12-28T13:02:52+00:00",
-   "source": "Guardian",
-   "region": "UK",
-   "title": "Israeli court upholds detention of Palestinian peace activist without trial",
-   "summary": "Civil society groups have criticised arrest of Mahdi Tounsi, who will remain in jail in harsh conditions A judge in Israel has rejected an attempt to overturn a six-month administrative detention order against the Palestinian student peace activist Mahdi Tounsi, allowing for him…",
-   "link": "https://www.theguardian.com/world/2026/dec/28/israel-detention-palestinian-activist-mahdi-tounsi"
   }
  ]
 }
