@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T14:24:04.409226+00:00",
+ "updated": "2026-12-29T14:43:11.962552+00:00",
  "stateMedia": [
   "CGTN",
   "China Daily"
@@ -7,16 +7,16 @@
  "status": [
   {
    "source": "BBC",
-   "read": 49,
-   "pictures": 49,
-   "newest": "2026-12-29T14:04:39+00:00",
+   "read": 50,
+   "pictures": 50,
+   "newest": "2026-12-29T14:27:41+00:00",
    "errors": []
   },
   {
    "source": "Guardian",
    "read": 90,
    "pictures": 90,
-   "newest": "2026-12-29T14:00:53+00:00",
+   "newest": "2026-12-29T14:35:04+00:00",
    "errors": []
   },
   {
@@ -44,7 +44,7 @@
    "source": "Euronews",
    "read": 50,
    "pictures": 0,
-   "newest": "2026-12-29T14:13:04+00:00",
+   "newest": "2026-12-29T14:42:12+00:00",
    "errors": []
   },
   {
@@ -58,14 +58,14 @@
    "source": "CBS News",
    "read": 30,
    "pictures": 30,
-   "newest": "2026-12-29T14:15:41+00:00",
+   "newest": "2026-12-29T14:32:00+00:00",
    "errors": []
   },
   {
    "source": "Al Jazeera",
    "read": 23,
    "pictures": 0,
-   "newest": "2026-12-29T13:49:17+00:00",
+   "newest": "2026-12-29T14:24:30+00:00",
    "errors": []
   },
   {
@@ -78,8 +78,8 @@
   {
    "source": "The Hindu",
    "read": 120,
-   "pictures": 103,
-   "newest": "2026-12-29T14:18:02+00:00",
+   "pictures": 104,
+   "newest": "2026-12-29T14:38:35+00:00",
    "errors": []
   },
   {
@@ -95,18 +95,261 @@
    "pictures": 100,
    "newest": "2026-12-29T02:23:25+00:00",
    "errors": []
-  },
-  {
-   "source": "China Daily",
-   "read": 0,
-   "pictures": 0,
-   "newest": null,
-   "errors": [
-    "http://europe.chinadaily.com.cn/world_rss.xml: HTTPError: HTTP Error 404: Not Found"
-   ]
   }
  ],
  "items": [
+  {
+   "time": "2026-12-29T14:42:12+00:00",
+   "source": "Euronews",
+   "region": "Europe",
+   "title": "Spain's King Felipe VI asks conservative leader Feijóo to form government",
+   "summary": "The PP finished last month's election with 132 seats but fell short of the 176 needed for a majority in the 350-member parliament.",
+   "link": "https://www.euronews.com/2026/12/29/spains-king-felipe-vi-asks-conservative-leader-feijoo-to-form-government",
+   "image": ""
+  },
+  {
+   "time": "2026-12-29T14:38:35+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Keralam’s 7th State Finance Commission submits its fourth report",
+   "summary": "Expands upon concepts of Board of Finance and Employees’ Emoluments Fund for local bodies",
+   "link": "https://www.thehindu.com/news/national/kerala/7th-state-finance-commission-submits-its-fourth-report/article71868778.ece",
+   "image": "https://th-i.thgim.com/public/incoming/4mpltn/article71869470.ece/alternates/LANDSCAPE_1200/20261229456L.jpg"
+  },
+  {
+   "time": "2026-12-29T14:38:08+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Why has urban India declared a war on illegal hoardings? | Explained",
+   "summary": "With an increasing number of accidents caused by illegal hoardings, urban India is trying newer methods to tackle the issue",
+   "link": "https://www.thehindu.com/news/national/why-has-urban-india-declared-a-war-on-illegal-hoardings-explained/article71869355.ece",
+   "image": "https://th-i.thgim.com/public/incoming/yj8w02/article71869422.ece/alternates/LANDSCAPE_1200/PTI05_14_2024_000156A.jpg"
+  },
+  {
+   "time": "2026-12-29T14:37:55+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "JNTUA secures 56th rank in IIRF Artificial Intelligence Rankings 2026",
+   "summary": "AI research, faculty, jobs and industry links were among the parameters taken into consideration for the ranking, says university Vice-Chancellor",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/jntu-anantapur-secures-56th-rank-in-iirf-artificial-intelligence-rankings-2026/article71867604.ece",
+   "image": "https://th-i.thgim.com/public/incoming/9zc62v/article71649734.ece/alternates/LANDSCAPE_1200/10745_5_4_2026_20_57_39_1_IMG_20260405_WA0044.JPG"
+  },
+  {
+   "time": "2026-12-29T14:37:15+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Mild showers in Vellore, nearby districts",
+   "summary": "Low-lying areas like Sampath Nagar and Kansalpet in Old Town within Vellore Corporation limits, witnessed waterlogging",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/mild-showers-in-vellore-nearby-districts/article71869059.ece",
+   "image": ""
+  },
+  {
+   "time": "2026-12-29T14:35:04+00:00",
+   "source": "Guardian",
+   "region": "UK",
+   "title": "US attack on Cuba draws global condemnation as Trump threatens further strikes – live",
+   "summary": "UK and China among nations to criticise US use of military force against Cuba Explainer: what next for Cuba’s government? Are you Cuban? Tell us about the impact of the attacks Within hours of Monday’s attack on the naval shipyard in Havana, members of the Cuban military were…",
+   "link": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+   "image": "https://i.guim.co.uk/img/media/bad6f28589244a189b660982e08d85a3ec905d1b/0_0_2876_2301/master/2876.jpg?width=460&quality=85&auto=format&fit=max&s=544bbe0cd8620bc1555b5b7e41ca8dde"
+  },
+  {
+   "time": "2026-12-29T14:34:36+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "‘Poopoli’ flower show opens in Wayanad",
+   "summary": "One of the major attractions at ‘Poopoli 2027’ is a wave-themed garden designed to capture the movement and rhythmic patterns of ocean waves.",
+   "link": "https://www.thehindu.com/news/national/kerala/poopoli-flower-show-opens-in-wayanad/article71869381.ece",
+   "image": "https://th-i.thgim.com/public/news/national/kerala/tc2t9j/article71869374.ece/alternates/LANDSCAPE_1200/30tvkz1-wynd.jpg"
+  },
+  {
+   "time": "2026-12-29T14:34:02+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Indian seafarer killed in drone attack on vessel in Strait of Hormuz; 16 others safe",
+   "summary": "The continued attacks on commercial vessels and seafarers are a matter of grave concern, says MEA",
+   "link": "https://www.thehindu.com/news/national/indian-seafarer-killed-in-antiagua-and-barbuda-flagged-mv-ocean-freedom-ship-attack/article71867527.ece",
+   "image": ""
+  },
+  {
+   "time": "2026-12-29T14:33:47+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Keralam govt. approves new Compressed Biogas policy",
+   "summary": "The policy aims to enable local bodies, either individually or through regional clusters, to establish CBG plants on a voluntary basis as a complimentary component to existing biodegradable waste management measures",
+   "link": "https://www.thehindu.com/news/national/kerala/keralam-govt-approves-new-compressed-biogas-policy/article71869079.ece",
+   "image": "https://th-i.thgim.com/public/incoming/5jgmfb/article71869413.ece/alternates/LANDSCAPE_1200/10018_29_11_2025_18_5_56_2_BRHAMAPURAM26.JPG"
+  },
+  {
+   "time": "2026-12-29T14:32:54+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Horticulture field staff receive training to tackle El Nino impacts",
+   "summary": "Offering training for the village horticulture assistants, Tirupati District Horticulture Officer informs them about the challenges faced by horticulture farmers due to depletion of ground water levels and withering of leaves",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/horticulture-field-staff-receive-training-to-tackle-el-nino-impacts/article71869254.ece",
+   "image": "https://th-i.thgim.com/public/incoming/o0waa4/article71869397.ece/alternates/LANDSCAPE_1200/29122026horti.JPG"
+  },
+  {
+   "time": "2026-12-29T14:32:41+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Manhandled by police despite protection order, alleges Kumbh Mela fame actor; Kerala directs SPC to produce CCTV footage on her plea",
+   "summary": "The woman’s husband had been arrested by the Madhya Pradesh police on a complaint by her parents, alleging that she was a minor who was forced to marry. She had categorically denied this claim and had previously obtained a police protection order from the Kerala High Court",
+   "link": "https://www.thehindu.com/news/national/kerala/manhandled-by-police-despite-protection-order-alleges-kumbh-mela-fame-actor-kerala-directs-spc-to-produce-cctv-footage-on-her-plea/article71868753.ece",
+   "image": "https://th-i.thgim.com/public/incoming/m6gqop/article71869401.ece/alternates/LANDSCAPE_1200/Kerala-HC-leadsG07H0B19G.3.jpg.jpg"
+  },
+  {
+   "time": "2026-12-29T14:32:00+00:00",
+   "source": "CBS News",
+   "region": "United States",
+   "title": "World leaders denounce U.S. airstrikes on Cuba",
+   "summary": "President Trump announced Monday that predawn military airstrikes had been launched in Cuba, destroying a military facility and a naval shipyard.",
+   "link": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/",
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/28/f5d03efa-2717-4bce-a626-e02f45404e3e/thumbnail/60x60/d54f1a47b73302c2ef684cab640d3928/ap26362544665398.jpg"
+  },
+  {
+   "time": "2026-12-29T14:31:52+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Andhra Pradesh offers RTGS platform as testbed for quantum-safe solutions",
+   "summary": "Startups and researchers use the AWARE application, which supports 42 government services, to develop and validate indigenous cryptography solutions, officials say",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-offers-rtgs-platform-as-testbed-for-quantum-safe-solutions/article71869181.ece",
+   "image": ""
+  },
+  {
+   "time": "2026-12-29T14:29:55+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Expedite search in blast-hit coal mine, Meghalaya CM Sangma tells officials",
+   "summary": "No survivors or bodies of miners were located on the fourth day of search and rescue operations",
+   "link": "https://www.thehindu.com/news/national/meghalaya/expedite-search-in-blast-hit-coal-mine-meghalaya-cm-sangma-tells-officials/article71869043.ece",
+   "image": "https://th-i.thgim.com/public/incoming/sy8plh/article71796934.ece/alternates/LANDSCAPE_1200/20261209395L.jpg"
+  },
+  {
+   "time": "2026-12-29T14:29:20+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Calicut varsity research scholars’ union polls on January 12",
+   "summary": "",
+   "link": "https://www.thehindu.com/news/national/kerala/calicut-varsity-research-scholars-union-polls-on-january-12/article71869208.ece",
+   "image": ""
+  },
+  {
+   "time": "2026-12-29T14:27:41+00:00",
+   "source": "BBC",
+   "region": "UK",
+   "title": "One dead and five injured after California Sikh temple shooting",
+   "summary": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.",
+   "link": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79ba/live/c453a850-0384-11f2-9b86-01c10af872fa.jpg"
+  },
+  {
+   "time": "2026-12-29T14:26:47+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "SDPI accuses Keralam CM Satheesan of giving legitimacy to hate campaigners",
+   "summary": "C.P.A. Latheef alleges that Satheesan’s positions in Keralam are contrary to the Congress’s anti-Sangh Parivar stand at the national level",
+   "link": "https://www.thehindu.com/news/national/kerala/sdpi-accuses-keralam-cm-satheesan-of-giving-legitimacy-to-hate-campaigners/article71869109.ece",
+   "image": "https://th-i.thgim.com/public/incoming/rctu91/article71869386.ece/alternates/LANDSCAPE_1200/Keralam-CM-V.D.GK0H05I99.3.jpg.jpg"
+  },
+  {
+   "time": "2026-12-29T14:26:21+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Andhra Pradesh police busted ISIS terror links, espionage racket in 2026, says DGP",
+   "summary": "The crime rate registered a decline by 11.2 per cent this year, while cybercrimes increased by 20 per cent, says Harish Kumar Gupta, adding that police have made strides in crime prevention, modernisation of technology and citizen-centric service delivery",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-police-busted-isis-terror-links-espionage-racket-in-2026-says-dgp/article71868883.ece",
+   "image": "https://th-i.thgim.com/public/incoming/7vtk8l/article71869362.ece/alternates/LANDSCAPE_1200/DSC_2180.JPG"
+  },
+  {
+   "time": "2026-12-29T14:26:01+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Work on bitumen road atop Alleri hillock commences in Vellore",
+   "summary": "It will link Varadalampattu and Nelli Marakollai villages",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/work-on-bitumen-road-atop-alleri-hillock-commences-in-vellore/article71869040.ece",
+   "image": "https://th-i.thgim.com/public/news/national/tamil-nadu/4c9cx2/article71869408.ece/alternates/LANDSCAPE_1200/a83d1f9e-7e08-43b7-a9d7-f96d9b1e68c5.jpg"
+  },
+  {
+   "time": "2026-12-29T14:25:59+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Some voters listed 14 times on U.P. electoral rolls, says SP MP",
+   "summary": "Azamgarh MP Dharmendra Yadav questions accuracy of SIR, says Election Commission enrolling voters without proper physical verification",
+   "link": "https://www.thehindu.com/news/national/some-voters-listed-14-times-on-up-electoral-rolls-says-sp-mp/article71868830.ece",
+   "image": "https://th-i.thgim.com/public/incoming/e9813s/article71869371.ece/alternates/LANDSCAPE_1200/20261228768L.jpg"
+  },
+  {
+   "time": "2026-12-29T14:25:00+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Man gets 24 years in prison in POCSO case",
+   "summary": "",
+   "link": "https://www.thehindu.com/news/national/kerala/man-gets-24-years-in-prison-in-pocso-case/article71869133.ece",
+   "image": ""
+  },
+  {
+   "time": "2026-12-29T14:24:57+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Adilabad police arrest cyber fraudster involved in ₹41 crore fake airline job racket",
+   "summary": "",
+   "link": "https://www.thehindu.com/news/national/telangana/adilabad-police-arrest-cyber-fraudster-involved-in-41-crore-fake-airline-job-racket/article71868994.ece",
+   "image": ""
+  },
+  {
+   "time": "2026-12-29T14:24:30+00:00",
+   "source": "Al Jazeera",
+   "region": "Middle East",
+   "title": "Sudan’s army should choose dialogue over confrontation with Ethiopia",
+   "summary": "Ethiopia remains committed to de-escalation and a peaceful resolution of the Sudanese conflict.",
+   "link": "https://www.aljazeera.com/opinions/2026/12/29/sudans-army-should-choose-dialogue-over-confrontation-with-ethiopia?traffic_source=rss",
+   "image": ""
+  },
+  {
+   "time": "2026-12-29T14:23:25+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Rift in RJD-Congress alliance in Bihar deepens, State Congress chief says ‘a betrayal has been committed’",
+   "summary": "The INDIA bloc belongs to every political party that is a part of it, and not to ‘anyone’s father’, RJD MLA Bhai Virendra says",
+   "link": "https://www.thehindu.com/news/national/bihar/rift-in-rjd-congress-alliance-in-bihar-deepens-state-congress-chief-says-a-betrayal-has-been-committed/article71865241.ece",
+   "image": "https://th-i.thgim.com/public/incoming/cod2p4/article71865676.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-19%20at%2014.00.12.jpeg"
+  },
+  {
+   "time": "2026-12-29T14:22:22+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "CM vows to give new shape to Kuvempu Memorial in Kuppali",
+   "summary": "The Chief Minister announced that the annual grant to the Kuvempu Trust would be raised from ₹15 lakh, barely enough to pay salaries, to ₹1 crore",
+   "link": "https://www.thehindu.com/news/national/karnataka/karnatakas-cm-presents-kuvempu-rashtriya-puraskara-to-rajasthani-poet-in-kuppali-says-he-will-give-a-new-shape-to-kuvempu-memorial/article71868345.ece",
+   "image": "https://th-i.thgim.com/public/incoming/2texn6/article71868399.ece/alternates/LANDSCAPE_1200/9911_4_1_2024_10_19_1_4_KUVEMPU_MEMORIAL_2.JPG"
+  },
+  {
+   "time": "2026-12-29T14:19:53+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Speed up ₹5,000 drought relief to eligible farmers, Yathindra tells officials in Mysuru",
+   "summary": "₹84.64 crore paid to 1.69 lakh farmers; officials told to ensure no eligible beneficiary is left out",
+   "link": "https://www.thehindu.com/news/national/karnataka/speed-up-5000-drought-relief-to-eligible-farmers-yathindra-tells-officials-in-mysuru/article71868610.ece",
+   "image": "https://th-i.thgim.com/public/incoming/io977b/article71869368.ece/alternates/LANDSCAPE_1200/2303_29_12_2026_19_39_57_2_MINISTERYATHINDRAMEETING.JPG"
+  },
+  {
+   "time": "2026-12-29T14:19:16+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Sudheeran slams Keralam government for reinstating ADGP Ajith Kumar",
+   "summary": "Former KPCC president says the move has “shattered the public’s trust in the Cabinet”. Many Congress leaders demand that Chief Minister V.D. Satheesan explain the government’s “legal and political rationale” for restoring Mr. Ajith Kumar to public service",
+   "link": "https://www.thehindu.com/news/national/kerala/sudheeran-slams-keralam-government-for-reinstating-adgp-ajith-kumar/article71868816.ece",
+   "image": "https://th-i.thgim.com/public/incoming/qhpy2n/article71869364.ece/alternates/LANDSCAPE_1200/sudheeran_03.jpg"
+  },
+  {
+   "time": "2026-12-29T14:19:13+00:00",
+   "source": "Guardian",
+   "region": "UK",
+   "title": "Woman fatally shot by Oregon police officer was unarmed, authorities say",
+   "summary": "Katie Timmerman, 26, was traveling to see her family when she was killed in a store parking lot by a police officer A woman who was shot and killed by a police officer outside a rural Oregon grocery store earlier this month was unarmed, lending further questions to the…",
+   "link": "https://www.theguardian.com/us-news/2026/dec/29/woman-fatally-shot-oregon-police-unarmed",
+   "image": "https://i.guim.co.uk/img/media/36465f632ba721332e1836113a4e2d0f70e94a8c/532_0_5293_4237/master/5293.jpg?width=460&quality=85&auto=format&fit=max&s=6b489f33cf3b6b7d4988e4dbfff04605"
+  },
   {
    "time": "2026-12-29T14:18:02+00:00",
    "source": "The Hindu",
@@ -133,24 +376,6 @@
    "summary": "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack.",
    "link": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/29/c40882c3-1a63-4ead-adc8-de0dca5aaccf/thumbnail/60x60/2fa5be153368575b92a0ca0709a3efb4/ap26264624132137.jpg"
-  },
-  {
-   "time": "2026-12-29T14:15:10+00:00",
-   "source": "The Hindu",
-   "region": "India",
-   "title": "Speed up ₹5,000 drought relief to eligible farmers, Yathindra tells officials in Mysuru",
-   "summary": "₹84.64 crore paid to 1.69 lakh farmers; officials told to ensure no eligible beneficiary is left out",
-   "link": "https://www.thehindu.com/news/national/karnataka/speed-up-5000-drought-relief-to-eligible-farmers-yathindra-tells-officials-in-mysuru/article71868610.ece",
-   "image": ""
-  },
-  {
-   "time": "2026-12-29T14:14:36+00:00",
-   "source": "The Hindu",
-   "region": "India",
-   "title": "Keralam’s 7th State Finance Commission submits its fourth report, expands upon concepts of Board of Finance and Employees’ Emoluments Fund for local bodies",
-   "summary": "",
-   "link": "https://www.thehindu.com/news/national/kerala/7th-state-finance-commission-submits-its-fourth-report/article71868778.ece",
-   "image": ""
   },
   {
    "time": "2026-12-29T14:14:00+00:00",
@@ -414,15 +639,6 @@
    "image": "https://th-i.thgim.com/public/incoming/oqjfnx/article71869179.ece/alternates/LANDSCAPE_1200/03BG-DROUGHTPAGGK2GK72M9.3.jpg.jpg"
   },
   {
-   "time": "2026-12-29T13:50:58+00:00",
-   "source": "CBS News",
-   "region": "United States",
-   "title": "World leaders denounce U.S. airstrikes on Cuba",
-   "summary": "President Trump announced Monday that predawn military airstrikes had been launched in Cuba, destroying a military facility and a naval shipyard.",
-   "link": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/",
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/28/f5d03efa-2717-4bce-a626-e02f45404e3e/thumbnail/60x60/d54f1a47b73302c2ef684cab640d3928/ap26362544665398.jpg"
-  },
-  {
    "time": "2026-12-29T13:50:05+00:00",
    "source": "The Hindu",
    "region": "India",
@@ -430,15 +646,6 @@
    "summary": "Sheikh Hasina condemned what she described as \"barbaric killings\" and called for justice for the victims and their families",
    "link": "https://www.thehindu.com/news/international/sheikh-hasina-condemns-killings-of-awami-league-activists-blames-bangladesh-security-forces/article71868965.ece",
    "image": "https://th-i.thgim.com/public/incoming/4fqyy7/article71864660.ece/alternates/LANDSCAPE_1200/PTI12_28_2026_000396B.jpg"
-  },
-  {
-   "time": "2026-12-29T13:50:00+00:00",
-   "source": "Guardian",
-   "region": "UK",
-   "title": "US attack on Cuba draws global condemnation as Trump threatens further strikes – live",
-   "summary": "UK and China among nations to criticise US use of military force against Cuba Explainer: what next for Cuba’s government? Podcast: how far will Trump go? Are you Cuban? Tell us about the impact of the attacks Within hours of Monday’s attack on the naval shipyard in Havana…",
-   "link": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
-   "image": "https://i.guim.co.uk/img/media/bad6f28589244a189b660982e08d85a3ec905d1b/0_0_2876_2301/master/2876.jpg?width=460&quality=85&auto=format&fit=max&s=544bbe0cd8620bc1555b5b7e41ca8dde"
   },
   {
    "time": "2026-12-29T13:49:17+00:00",
@@ -615,8 +822,8 @@
    "time": "2026-12-29T13:28:39+00:00",
    "source": "Guardian",
    "region": "UK",
-   "title": "US allies’ response to Cuba attack is divided, and wary of causing diplomatic offence",
-   "summary": "Countries unwilling to condemn strikes as a breach of international law, while making general statements over need to uphold it US attack on Cuba – latest updates Faced with what has been widely described by international lawyers as a self-evident act of unlawful aggression by…",
+   "title": "Divided and evasive: US allies’ response to Cuba attack fails credibility test again",
+   "summary": "Many countries call for need to uphold international law but are unwilling to explicitly state strikes were illegal US attack on Cuba – latest updates Faced with what has been widely described by international lawyers as a self-evident act of unlawful aggression by the Trump…",
    "link": "https://www.theguardian.com/world/2026/dec/29/us-allies-response-cuba-attack-divided-wary-diplomatic-offence-analysis",
    "image": "https://i.guim.co.uk/img/media/04fe48d42fe6b5dde78c0d7b13158bd7569f3963/596_0_3750_3000/master/3750.jpg?width=460&quality=85&auto=format&fit=max&s=3b0012dbe2c0a752ae1042036b6ca341"
   },
@@ -738,15 +945,6 @@
    "image": ""
   },
   {
-   "time": "2026-12-29T13:11:04+00:00",
-   "source": "The Hindu",
-   "region": "India",
-   "title": "Karnataka CM presents Kuvempu Rashtriya Puraskara to Rajasthani poet in Kuppali",
-   "summary": "The Chief Minister announced that the annual grant to the Kuvempu Trust would be raised from ₹15 lakh, barely enough to pay salaries, to ₹1 crore",
-   "link": "https://www.thehindu.com/news/national/karnataka/karnatakas-cm-presents-kuvempu-rashtriya-puraskara-to-rajasthani-poet-in-kuppali-says-he-will-give-a-new-shape-to-kuvempu-memorial/article71868345.ece",
-   "image": "https://th-i.thgim.com/public/incoming/2texn6/article71868399.ece/alternates/LANDSCAPE_1200/9911_4_1_2024_10_19_1_4_KUVEMPU_MEMORIAL_2.JPG"
-  },
-  {
    "time": "2026-12-29T13:10:39+00:00",
    "source": "The Hindu",
    "region": "India",
@@ -798,7 +996,7 @@
    "title": "People aged 65 and over projected to outnumber children in UK next year for first time",
    "summary": "PwC predicts population to rise 47,000 in 2027, the lowest this century, adding to concerns about falling ratio of workers to pensioners Britain could have more pensioners than children next year, with people aged 65 and over set to outnumber the under-18s for the first time in…",
    "link": "https://www.theguardian.com/business/2026/dec/29/65s-and-over-projected-to-outnumber-children-uk-next-year-for-first-time",
-   "image": "https://i.guim.co.uk/img/media/541599e43e85dc03aa1e6b07391234d8d809f0c7/1362_0_6830_5464/master/6830.jpg?width=460&quality=85&auto=format&fit=max&s=f4bcbb866665e4b59a0ba7ec24146e36"
+   "image": "https://i.guim.co.uk/img/media/ed38d59160997f2cfe481fa568f6c11e3295e025/587_0_6411_5131/master/6411.jpg?width=460&quality=85&auto=format&fit=max&s=d7e3c9145c13c7193eff55b92e51a0e1"
   },
   {
    "time": "2026-12-29T13:01:13+00:00",
@@ -843,7 +1041,7 @@
    "title": "Experts and officials question what’s next after Trump’s strikes on Cuba",
    "summary": "Trump declared US airstrikes on Havana a success but it’s unclear what Washington plans to do and what the goal is Donald Trump has declared the US airstrikes on Cuba a success. But the administration’s comments after the military action have left experts and officials…",
    "link": "https://www.theguardian.com/world/2026/dec/29/whats-next-trump-airstrikes-cuba",
-   "image": "https://i.guim.co.uk/img/media/3c30d0ead2ec3e5b912bb305f84e647766bb6ff1/799_0_4285_3430/master/4285.jpg?width=460&quality=85&auto=format&fit=max&s=f5395830bf46355bd35eca657f65629c"
+   "image": "https://i.guim.co.uk/img/media/3925fb4fe450b022925f3c50bbfa65ed4c213d08/803_400_4180_3344/master/4180.jpg?width=460&quality=85&auto=format&fit=max&s=f990cc41ee9ada96be37cc4fdc2127ac"
   },
   {
    "time": "2026-12-29T13:00:27+00:00",
@@ -1412,22 +1610,6 @@
    "title": "Madurai Corporation council condemns TVK-led govt. over three-day Pongal event",
    "summary": "Organising a three-day festival was not in good taste amid drought, they argued, and said they would wave black flags at Karnataka CM D.K. Shivakumar",
    "link": "https://www.thehindu.com/news/cities/Madurai/madurai-corporation-council-condemns-tvk-led-govt-over-three-day-pongal-event/article71868053.ece"
-  },
-  {
-   "time": "2026-12-29T11:13:27+00:00",
-   "source": "The Hindu",
-   "region": "India",
-   "title": "Indian seafarer killed in drone strike on Antigua and Barbuda-flagged vessel",
-   "summary": "The vessel, MV OCEAN FREEDOM, was in the Strait of Hormuz when it was targeted; Ministry of External Affairs condemned the attack",
-   "link": "https://www.thehindu.com/news/national/indian-seafarer-killed-in-antiagua-and-barbuda-flagged-mv-ocean-freedom-ship-attack/article71867527.ece"
-  },
-  {
-   "time": "2026-12-29T11:10:47+00:00",
-   "source": "The Hindu",
-   "region": "India",
-   "title": "JNTU Anantapur secures 56th rank in IIRF Artificial Intelligence Rankings 2026",
-   "summary": "AI research, faculty, jobs and industry links are among the parameters, the Vice-Chancellor H. Sudarsana Rao says",
-   "link": "https://www.thehindu.com/news/national/andhra-pradesh/jntu-anantapur-secures-56th-rank-in-iirf-artificial-intelligence-rankings-2026/article71867604.ece"
   },
   {
    "time": "2026-12-29T11:09:31+00:00",
@@ -3604,42 +3786,6 @@
    "summary": "South African police have identified 87,951 unresolved cases involving violence against women and children, as the government reports progress on efforts to tackle gender-based violence, including addressing forensic backlogs and expanding support services.",
    "link": "https://newsaf.cgtn.com/news/2026-12-28/South-Africa-identifies-nearly-88-000-unresolved-gender-violence-cases-1TfwfIFbM9q/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
    "image": "https://newsaf.cgtn.com/news/2026-12-28/South-Africa-identifies-nearly-88-000-unresolved-gender-violence-cases-1TfwfIFbM9q/img/e0ae29bd299b428f909a7cf188672512/e0ae29bd299b428f909a7cf188672512-1920.png"
-  },
-  {
-   "time": "2026-12-28T14:39:12+00:00",
-   "source": "CGTN",
-   "region": "China",
-   "title": "Africa in 2026: Floods, drought and rising heat",
-   "summary": "From devastating floods in Southern Africa to drought and extreme heat in parts of the Horn of Africa, climate-related shocks continued to disrupt livelihoods, agriculture and essential services across the continent in 2026.",
-   "link": "https://newsaf.cgtn.com/news/2026-12-28/Africa-in-2026-Floods-drought-and-rising-heat-1Tfes60HNo4/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-   "image": "https://newsaf.cgtn.com/news/2026-12-28/Africa-in-2026-Floods-drought-and-rising-heat-1Tfes60HNo4/img/a759e5287ac047798e5afccf5cf47565/a759e5287ac047798e5afccf5cf47565-750.png"
-  },
-  {
-   "time": "2026-12-28T14:38:40+00:00",
-   "source": "CGTN",
-   "region": "China",
-   "title": "Wild cherry blossoms paint Yunnan mountains pink in winter",
-   "summary": "Wild cherry blossoms paint Yunnan mountains pink in winter",
-   "link": "https://news.cgtn.com/news/2026-12-28/Wild-cherry-blossoms-paint-Yunnan-mountains-pink-in-winter--1TfiEQ6LFVC/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
-   "image": "https://video.cgtn.com/news/2026-12-28/Wild-cherry-blossoms-paint-Yunnan-mountains-pink-in-winter--1TfiEQ6LFVC/video/wu_1kau404mrmvg1tn8alk1gtk789a/wu_1kau404mrmvg1tn8alk1gtk789a-1920.jpg"
-  },
-  {
-   "time": "2026-12-28T14:37:38+00:00",
-   "source": "CGTN",
-   "region": "China",
-   "title": "Meet the robots tackling ice on high-altitude power lines",
-   "summary": "Meet the robots tackling ice on high-altitude power lines",
-   "link": "https://news.cgtn.com/news/2026-12-28/Meet-the-robots-tackling-ice-on-high-altitude-power-lines-1TfeSQJ8mXe/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
-   "image": "https://news.cgtn.com/news/2026-12-28/Meet-the-robots-tackling-ice-on-high-altitude-power-lines-1TfeSQJ8mXe/img/4f5e2c07eebd4379a276afce6abbdb95/4f5e2c07eebd4379a276afce6abbdb95-750.png"
-  },
-  {
-   "time": "2026-12-28T14:33:55+00:00",
-   "source": "The Hindu",
-   "region": "India",
-   "title": "Syria says 'nowhere near' normalisation with Israel",
-   "summary": "The two countries have held several rounds of direct negotiations under U.S. auspices over the past two years",
-   "link": "https://www.thehindu.com/news/international/syria-says-nowhere-near-normalisation-with-israel/article71865682.ece",
-   "image": "https://th-i.thgim.com/public/incoming/mktqo/article71865724.ece/alternates/LANDSCAPE_1200/Syria_Egypt_33894.jpg"
   }
  ]
 }
