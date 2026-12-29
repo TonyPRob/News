@@ -16,6 +16,8 @@ from urllib.parse import urljoin
 
 HOURS_KEPT = 24
 SUMMARY_LENGTH = 280
+# Most stories shown for an outlet (newest first). Outlets not listed have no limit.
+LIMITS = {"The Hindu": 30}
 
 # (outlet, region, feed addresses). To remove an outlet, delete its line.
 SOURCES = [
@@ -186,6 +188,13 @@ def build(results, previous, now):
         })
     kept = [i for i in merged.values() if oldest <= i["time"] <= newest]
     kept.sort(key=lambda i: i["time"], reverse=True)
+    counts, limited = {}, []
+    for item in kept:
+        name = item["source"]
+        counts[name] = counts.get(name, 0) + 1
+        if name not in LIMITS or counts[name] <= LIMITS[name]:
+            limited.append(item)
+    kept = limited
     return {
         "updated": now.isoformat(),
         "stateMedia": sorted(STATE_MEDIA),
