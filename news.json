@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:23:10.541353+00:00",
+ "updated": "2026-12-31T08:56:48.877663+00:00",
  "stateMedia": [
   "CGTN",
   "China Daily"
@@ -7,16 +7,16 @@
  "status": [
   {
    "source": "BBC",
-   "read": 56,
-   "pictures": 56,
-   "newest": "2026-12-31T06:03:37+00:00",
+   "read": 55,
+   "pictures": 55,
+   "newest": "2026-12-31T08:54:54+00:00",
    "errors": []
   },
   {
    "source": "Guardian",
    "read": 90,
-   "pictures": 90,
-   "newest": "2026-12-31T06:18:30+00:00",
+   "pictures": 89,
+   "newest": "2026-12-31T08:11:47+00:00",
    "errors": []
   },
   {
@@ -28,23 +28,23 @@
   },
   {
    "source": "France 24",
-   "read": 24,
-   "pictures": 24,
-   "newest": "2026-12-30T21:57:56+00:00",
+   "read": 23,
+   "pictures": 23,
+   "newest": "2026-12-31T07:50:00+00:00",
    "errors": []
   },
   {
    "source": "Deutsche Welle",
    "read": 21,
    "pictures": 0,
-   "newest": "2026-12-31T06:20:00+00:00",
+   "newest": "2026-12-31T08:31:00+00:00",
    "errors": []
   },
   {
    "source": "Euronews",
    "read": 50,
    "pictures": 0,
-   "newest": "2026-12-31T06:16:29+00:00",
+   "newest": "2026-12-31T08:41:54+00:00",
    "errors": []
   },
   {
@@ -63,9 +63,9 @@
   },
   {
    "source": "Al Jazeera",
-   "read": 23,
+   "read": 22,
    "pictures": 0,
-   "newest": "2026-12-31T05:52:50+00:00",
+   "newest": "2026-12-31T08:39:21+00:00",
    "errors": []
   },
   {
@@ -78,15 +78,15 @@
   {
    "source": "The Hindu",
    "read": 119,
-   "pictures": 110,
-   "newest": "2026-12-31T06:15:35+00:00",
+   "pictures": 113,
+   "newest": "2026-12-31T08:50:44+00:00",
    "errors": []
   },
   {
    "source": "MercoPress",
    "read": 10,
    "pictures": 10,
-   "newest": "2026-12-31T04:28:00+00:00",
+   "newest": "2026-12-31T04:30:00+00:00",
    "errors": []
   },
   {
@@ -98,6 +98,699 @@
   }
  ],
  "items": [
+  {
+   "time": "2026-12-31T08:54:54+00:00",
+   "source": "BBC",
+   "region": "UK",
+   "title": "Reform says it would sell Channel 4 to help fund stripped back BBC",
+   "summary": "Nigel Farage's party wants to abolish the licence fee and stop government plans to charge every household an annual £150.",
+   "link": "https://www.bbc.co.uk/news/articles/cm788e8ppjjxo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea1e/live/304cac60-0451-11f2-b858-7d969661e661.jpg"
+  },
+  {
+   "time": "2026-12-31T08:50:44+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Russian governor says Ukrainian attacks killed five in border region",
+   "summary": "Russia and Ukraine are ⁠observing a New Year truce ‌and are set to exchange 700 prisoners of war each between December 30 and ‌31",
+   "link": "https://www.thehindu.com/news/international/russian-governor-says-ukrainian-attacks-killed-five-in-border-region/article71876010.ece",
+   "image": "https://th-i.thgim.com/public/incoming/i9x285/article71876029.ece/alternates/LANDSCAPE_1200/AP12_31_2026_000014B.jpg"
+  },
+  {
+   "time": "2026-12-31T08:50:17+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Jammu and Kashmir avalanche LIVE: 28 killed, 63 missing as massive avalanche strikes Gurez area",
+   "summary": "In his X post, Jammu and Kashmir Chief Minister Omar Abdullah said that 60 people were feared killed in the avalanche",
+   "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-avalanche-weather-today-live-updates-december-31-2026/article71875826.ece",
+   "image": ""
+  },
+  {
+   "time": "2026-12-31T08:48:16+00:00",
+   "source": "BBC",
+   "region": "UK",
+   "title": "Dozens feared dead after avalanche buries Kashmir village",
+   "summary": "Rescue operations are still under way and the death toll has not yet been confirmed.",
+   "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c89f/live/504ecea0-04f4-11f2-b114-f7f97bf34b2c.jpg"
+  },
+  {
+   "time": "2026-12-31T08:46:49+00:00",
+   "source": "BBC",
+   "region": "UK",
+   "title": "Edinburgh's Hogmanay fireworks set to blast Scotland into 2027",
+   "summary": "About 5,000 fireworks will be launched from Edinburgh Castle to celebrate the new year.",
+   "link": "https://www.bbc.co.uk/news/articles/cqkgg8exx9p4o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bd95/live/d368ff60-0399-11f2-961e-b970dd85c568.jpg"
+  },
+  {
+   "time": "2026-12-31T08:45:26+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Ahead of NY eve, Telangana-SAFE teams uncover violations at Hyderabad bakeries",
+   "summary": "",
+   "link": "https://www.thehindu.com/news/cities/Hyderabad/food-safety-teams-crack-down-on-hyderabad-bakeries/article71873612.ece",
+   "image": "https://th-i.thgim.com/public/news/cities/Hyderabad/ua64o8/article71875997.ece/alternates/LANDSCAPE_1200/Image%20-%202026-12-31T140856.792.jpeg"
+  },
+  {
+   "time": "2026-12-31T08:45:01+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Andhra Pradesh in 2026: A year in review",
+   "summary": "The State gets a railway zone, an airport and a capital in law, but no good monsoon",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-in-2026-a-year-in-review/article71872429.ece",
+   "image": "https://th-i.thgim.com/public/incoming/smvz1k/article71515237.ece/alternates/LANDSCAPE_1200/DSC_4824.jpg.jpeg"
+  },
+  {
+   "time": "2026-12-31T08:44:04+00:00",
+   "source": "BBC",
+   "region": "UK",
+   "title": "Household energy bills forecast to fall in spring - but by just 1%",
+   "summary": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
+   "link": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e568/live/f3333160-04ef-11f2-b114-f7f97bf34b2c.jpg"
+  },
+  {
+   "time": "2026-12-31T08:43:16+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Trump signs bill banning Chinese car sales in U.S. for 15 years",
+   "summary": "The legislation is Washington's latest move to restrict Chinese technology and products on national security grounds, following the scandal involving chipmaker Nvidia and the diversion of semiconductor chips to China",
+   "link": "https://www.thehindu.com/news/international/trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years/article71875976.ece",
+   "image": "https://th-i.thgim.com/public/incoming/cg5g1d/article71876000.ece/alternates/LANDSCAPE_1200/AFP_E3PN9G3.jpg"
+  },
+  {
+   "time": "2026-12-31T08:41:54+00:00",
+   "source": "Euronews",
+   "region": "Europe",
+   "title": "Oil prices jump more than 4% as crude heads for biggest annual gain in five years",
+   "summary": "Oil prices jumped amid renewed fears of an escalation in the Iran war, as Asian stocks mostly fell on Thursday and European markets opened little changed at the end of a volatile year marked by the AI boom and geopolitical tensions.",
+   "link": "https://www.euronews.com/2026/12/31/oil-prices-jump-more-than-4-as-crude-heads-for-biggest-annual-gain-in-five-years",
+   "image": ""
+  },
+  {
+   "time": "2026-12-31T08:40:33+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "What the Neutrino Observatory meant to the future of basic sciences; how constant opposition led to its shelving | Explained",
+   "summary": "The idea behind the proposed observatory was to study the properties of the neutrino using cosmic ray produced ‘atmospheric neutrinos’; develop skilled human resources for experimental programmes in particle and nuclear physics; enable development of state of the art particle…",
+   "link": "https://www.thehindu.com/sci-tech/science/the-idea-behind-the-proposed-observatory-was-to-study-the-properties-of-the-neutrino-using-cosmic-ray-produced-atmospheric-neutrinos-develop-skilled-human-resources-for-experimental-programmes-in-part/article71875680.ece",
+   "image": "https://th-i.thgim.com/public/incoming/gdfjno/article71875756.ece/alternates/LANDSCAPE_1200/9864_16-7-2018_17-11-24_1_NEUTRINO-4.JPG"
+  },
+  {
+   "time": "2026-12-31T08:39:21+00:00",
+   "source": "Al Jazeera",
+   "region": "Middle East",
+   "title": "Oil prices spike after reports Trump considering new strikes on Iran",
+   "summary": "Brent crude rises more than 4 percent following reports the Trump administration could resume major combat operations.",
+   "link": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss",
+   "image": ""
+  },
+  {
+   "time": "2026-12-31T08:37:27+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Three PU students drown in lake in Dharwad district",
+   "summary": "Two of them had got into the water to save a friend who was drowning",
+   "link": "https://www.thehindu.com/news/national/karnataka/three-pu-students-drown-in-lake-in-dharwad-district/article71875950.ece",
+   "image": "https://th-i.thgim.com/public/incoming/8qpdpi/article71875982.ece/alternates/LANDSCAPE_1200/BG08NEERAS.JPG"
+  },
+  {
+   "time": "2026-12-31T08:37:20+00:00",
+   "source": "Euronews",
+   "region": "Europe",
+   "title": "At least 60 feared killed by avalanche in Indian Kashmir, chief minister says",
+   "summary": "Nuclear-armed rivals India and Pakistan each administer part of the Himalayan region of Kashmir, but both claim the territory in its entirety.",
+   "link": "https://www.euronews.com/2026/12/31/at-least-60-feared-killed-by-avalanche-in-indian-kashmir-chief-minister-says",
+   "image": ""
+  },
+  {
+   "time": "2026-12-31T08:36:54+00:00",
+   "source": "Al Jazeera",
+   "region": "Middle East",
+   "title": "Hezbollah protesters block roads near Lebanon’s central bank",
+   "summary": "The Central Bank of Lebanon has been at the heart of the ongoing dispute between Hezbollah and government.",
+   "link": "https://www.aljazeera.com/news/2026/12/31/hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss",
+   "image": ""
+  },
+  {
+   "time": "2026-12-31T08:36:49+00:00",
+   "source": "Euronews",
+   "region": "Europe",
+   "title": "Cruise travel trends for 2027: Wellness, adventure, golf and cargo vessels",
+   "summary": "Planning a cruise holiday in 2027? From alternative ports to adventure voyages, here are some of the trends to watch.",
+   "link": "https://www.euronews.com/2026/12/31/cruise-travel-trends-for-2027-wellness-adventure-golf-and-cargo-vessels",
+   "image": ""
+  },
+  {
+   "time": "2026-12-31T08:36:12+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Delimitation Commission: Rahul Gandhi says ‘Modi, Shah already have report ready’; questions Justice Sharma’s appointment",
+   "summary": "CEC Gyanesh [Kumar] will implement a roadmap designed to ensure a BJP win, the LoP in Lok Sabha claimed",
+   "link": "https://www.thehindu.com/news/national/delimitation-commission-rahul-gandhi-slams-modi-shah-gyanesh-justice-sharma/article71875767.ece",
+   "image": "https://th-i.thgim.com/public/incoming/tw7hv3/article71875818.ece/alternates/LANDSCAPE_1200/20261221441L.jpg"
+  },
+  {
+   "time": "2026-12-31T08:35:33+00:00",
+   "source": "BBC",
+   "region": "UK",
+   "title": "Exhausted Cubans want lives to improve but question whether US strikes will help",
+   "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+   "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d5da/live/3dc6fd60-04f0-11f2-b114-f7f97bf34b2c.jpg"
+  },
+  {
+   "time": "2026-12-31T08:34:11+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Meem TV presenter Habib Umar arrested over Bhagyalakshmi Temple video",
+   "summary": "He had been ‘absconding’ since a case was registered on November 17, says Charminar Zone DCP Kiran Khare",
+   "link": "https://www.thehindu.com/news/cities/Hyderabad/meem-tv-presenter-habib-umar-arrested-over-bhagyalakshmi-temple-video/article71875858.ece",
+   "image": ""
+  },
+  {
+   "time": "2026-12-31T08:33:36+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Sabarimala pilgrim killed in wild elephant attack on forest route",
+   "summary": "Another pilgrim injured in the incident that occurred on Sathram-Sannidhanam traditional forest path",
+   "link": "https://www.thehindu.com/news/national/kerala/sabarimala-pilgrim-killed-in-wild-elephant-attack-on-forest-route/article71875839.ece",
+   "image": "https://th-i.thgim.com/public/news/national/kerala/d62rzr/article71875880.ece/alternates/LANDSCAPE_1200/elephant%20new.jpg"
+  },
+  {
+   "time": "2026-12-31T08:31:00+00:00",
+   "source": "Deutsche Welle",
+   "region": "Europe",
+   "title": "Turkey bus crash kills more than 20 on New Year's tour to Georgia",
+   "summary": "A tour bus plunged some 50 meters into a ravine on the Erzurum-Tortum highway in northeastern Turkey.",
+   "link": "https://www.dw.com/en/turkey-bus-crash-kills-more-than-20-on-new-year-s-tour-to-georgia/a-80324203?maca=en-rss-en-top-1022-rdf",
+   "image": ""
+  },
+  {
+   "time": "2026-12-31T08:30:17+00:00",
+   "source": "Al Jazeera",
+   "region": "Middle East",
+   "title": "Dozens killed after tour bus plunges down slope in Turkiye",
+   "summary": "23 people were killed and 25 more injured after a tour bus veered off an icy mountain road and plunged down a slope.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-tour-bus-plunges-down-slope-in-turkiye?traffic_source=rss",
+   "image": ""
+  },
+  {
+   "time": "2026-12-31T08:29:55+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Russia, Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+   "summary": "Russia and Ukraine accused each other of violating last week’s ceasefire, and the heavy fighting has continued despite compromises on prisoners and short-term holiday truces",
+   "link": "https://www.thehindu.com/news/international/russia-ukraine-new-year-ceasefire/article71875093.ece",
+   "image": "https://th-i.thgim.com/public/incoming/jfuloy/article71875119.ece/alternates/LANDSCAPE_1200/2026-12-30T131833Z_219396612_RC29IPAF9RMX_RTRMADP_3_UKRAINE-CRISIS-ATTACK-KYIV.JPG"
+  },
+  {
+   "time": "2026-12-31T08:27:19+00:00",
+   "source": "BBC",
+   "region": "UK",
+   "title": "Nigerian singer Seyi Vibez apologises to fans after concert no-show sparks deadly rampage",
+   "summary": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
+   "link": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7572/live/28a70310-0452-11f2-b858-7d969661e661.jpg"
+  },
+  {
+   "time": "2026-12-31T08:26:44+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Central University of Karnataka invites applications for 47 PG programmes through CUET-PG 2027",
+   "summary": "The last date for submitting online applications is January 11, 2027",
+   "link": "https://www.thehindu.com/news/national/karnataka/central-university-of-karnataka-invites-applications-for-47-pg-programmes-through-cuet-pg-2027/article71873092.ece",
+   "image": "https://th-i.thgim.com/public/incoming/4anwdo/article71873738.ece/alternates/LANDSCAPE_1200/10258_30_12_2026_19_4_49_2_KLB_CUK_VC_PROF_BATTU_SATYANARAYANA_1.JPG"
+  },
+  {
+   "time": "2026-12-31T08:25:43+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Massive avalanche strikes in Jammu and Kashmir’s Gurez",
+   "summary": "Omar Abdullah said he is closely monitoring the situation arising out of the massive avalanche at GG Sheikh village in Gurez",
+   "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/massive-avalanche-strikes-gurez-area-of-bandipora-district-in-jammu-and-kashmir/article71875809.ece",
+   "image": "https://th-i.thgim.com/public/incoming/upgczy/article71875816.ece/alternates/LANDSCAPE_1200/Screenshot%202026-12-31%20131742.png"
+  },
+  {
+   "time": "2026-12-31T08:22:00+00:00",
+   "source": "Deutsche Welle",
+   "region": "Europe",
+   "title": "US: Trump signs bill banning Chinese cars until 2042",
+   "summary": "The bill keeping Chinese cars out of the US market, supported by the US automotive industry, received large bipartisan support. China criticized the move and said it would defend its interests.",
+   "link": "https://www.dw.com/en/us-trump-signs-bill-banning-chinese-cars-until-2042/a-80324155?maca=en-rss-en-top-1022-rdf",
+   "image": ""
+  },
+  {
+   "time": "2026-12-31T08:18:07+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "6,000 women to get free training in tailoring in Ballari",
+   "summary": "The programme was jointly announced by Ballari city MLA Nara Bharath Reddy and Touch for Life Foundation Director Nara Vyjayanti Reddy",
+   "link": "https://www.thehindu.com/news/national/karnataka/6000-women-to-get-free-training-in-tailoring-in-ballari/article71873081.ece",
+   "image": "https://th-i.thgim.com/public/incoming/5ge5xd/article71875931.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-07-23%20at%2009.31.38.jpeg"
+  },
+  {
+   "time": "2026-12-31T08:16:24+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Maharashtra FDA suspends licences of 39 food establishments; Burger King, Zepto, Blinkit outlets among those facing action in Mumbai",
+   "summary": "The FDA conducted 115 inspections across Maharashtra, cancelled three licences or registrations, and seized food stock worth ₹16.59 lakh; 24 people were arrested in a crackdown on prohibited food products",
+   "link": "https://www.thehindu.com/news/national/maharashtra/maharashtra-fda-suspends-licences-of-39-food-establishments-burger-king-zepto-blinkit-outlets-among-those-facing-action-in-mumbai/article71875560.ece",
+   "image": "https://th-i.thgim.com/public/incoming/mla8mr/article71875776.ece/alternates/LANDSCAPE_1200/PTI08_17_2026_000364B.jpg"
+  },
+  {
+   "time": "2026-12-31T08:12:31+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Justice Satish Chandra Sharma: A short walk from the Supreme Court to the Delimitation Commission",
+   "summary": "Justice Sharma retired from the Supreme Court without addressing allegations about not disclosing that his son was an Election Commission of India (ECI) standing counsel",
+   "link": "https://www.thehindu.com/news/national/justice-satish-chandra-sharma-a-short-walk-from-the-supreme-court-to-the-delimitation-commission/article71875689.ece",
+   "image": "https://th-i.thgim.com/public/news/national/ij4q9c/article71875740.ece/alternates/LANDSCAPE_1200/Satish-SC1.jpg"
+  },
+  {
+   "time": "2026-12-31T08:11:47+00:00",
+   "source": "Guardian",
+   "region": "UK",
+   "title": "Cold health alert for all England as Storm Eric to bring snow and high winds to UK",
+   "summary": "Met Office issues yellow weather warnings for snow across large parts of England, Wales and Scotland A cold health alert has come into force covering all of England, as Storm Eric is set to bring snow and wind speeds of more than 80mph to parts of the UK on New Year’s Day. The…",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/31/storm-eric-yellow-weather-warning-snow-cold-health-alert-england-met-office",
+   "image": "https://i.guim.co.uk/img/media/bdc48326f3818dbbb9f206bae5cdb3eef870f155/149_0_3464_2772/master/3464.jpg?width=460&quality=85&auto=format&fit=max&s=5a384d4ba10d654959f63b9fa7e17530"
+  },
+  {
+   "time": "2026-12-31T08:11:04+00:00",
+   "source": "BBC",
+   "region": "UK",
+   "title": "Bet365 boss gets £276m payout but profits fall",
+   "summary": "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%.",
+   "link": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82f4/live/80bd9dd0-04ec-11f2-9514-49a7f04c362c.jpg"
+  },
+  {
+   "time": "2026-12-31T08:07:52+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Hyderabad NY Eve restrictions | Hussain Sagar roads shut from 11 p.m. to 2 a.m.; flyovers to close on need-basis, PVNR Expressway open",
+   "summary": "",
+   "link": "https://www.thehindu.com/news/cities/Hyderabad/traffic-restrictions-on-new-years-eve/article71873810.ece",
+   "image": "https://th-i.thgim.com/public/news/cities/Hyderabad/p1csuh/article71875898.ece/alternates/LANDSCAPE_1200/Hyderabad%20traffic.jpeg"
+  },
+  {
+   "time": "2026-12-31T08:06:57+00:00",
+   "source": "Al Jazeera",
+   "region": "Middle East",
+   "title": "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike",
+   "summary": "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/al-jazeera-mourns-cameraman-eltayib-hassan-killed-in-sudan-strike?traffic_source=rss",
+   "image": ""
+  },
+  {
+   "time": "2026-12-31T08:06:12+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says",
+   "summary": "On Tuesday, Alphabet unit Google said in a blog post that an attacker on December 24 and 25 stole software code from two of Google’s recently released AI models; Reuters could not establish whether the ​same actor was responsible for the intrusion at Google and the attempted…",
+   "link": "https://www.thehindu.com/sci-tech/technology/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-person-says/article71875665.ece",
+   "image": "https://th-i.thgim.com/public/incoming/c296cr/article71875713.ece/alternates/LANDSCAPE_1200/iStock-817486028%201.jpg"
+  },
+  {
+   "time": "2026-12-31T08:05:35+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "T.N. Minister Anand cautions applicants against fraudsters promising Panchayat Secretary posts for bribe",
+   "summary": "The government has received reports of fraudulent telephone calls from individuals claiming that they could secure Panchayat Secretary posts in return for money, said the Minister for Rural Development and Water Resources in a social media post.",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/tn-minister-anand-cautions-applicants-against-fraudsters-promising-panchayat-secretary-posts-for-bribe/article71875268.ece",
+   "image": "https://th-i.thgim.com/public/news/national/tamil-nadu/i5lr0r/article70121806.ece/alternates/LANDSCAPE_1200/Bussy%20Anand%20TVK%207.jpg"
+  },
+  {
+   "time": "2026-12-31T08:00:45+00:00",
+   "source": "Guardian",
+   "region": "UK",
+   "title": "Police issue warning as viral ‘mog battles’ descend on Britain’s high streets",
+   "summary": "Latest trend has seen hundreds of young men gather across Liverpool, Plymouth and Belfast to compete based on physical appearance Boys and young men with razor-sharp cheekbones are meeting up on high streets across Britain this week to stare intently at one another while flexing…",
+   "link": "https://www.theguardian.com/society/2026/dec/31/police-issue-warning-as-viral-mog-battles-descend-on-britains-high-streets",
+   "image": "https://i.guim.co.uk/img/media/5267e75471ddcdd5a4583a0fcec2eea238bd0c63/0_30_1080_864/master/1080.jpg?width=460&quality=85&auto=format&fit=max&s=5580a8870991c2e5295c7fcb9eba02fc"
+  },
+  {
+   "time": "2026-12-31T08:00:45+00:00",
+   "source": "Guardian",
+   "region": "UK",
+   "title": "Scientists taking ingenious steps in search for aliens",
+   "summary": "Search for extraterrestrial life has largely relied on scanning for radio signals but experts now look for unusual events Staring at a tree stump surrounded by litter, a small boy and his stuffed tiger contemplate the possibility of alien beings. “Sometimes I think the surest…",
+   "link": "https://www.theguardian.com/science/2026/dec/31/scientists-taking-ingenious-steps-in-search-for-aliens",
+   "image": "https://i.guim.co.uk/img/media/2701346511e8daf3727c4c8c083e77c56d8be152/0_1_5000_3998/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=d5486945cd8b2a80773d850c51924d1d"
+  },
+  {
+   "time": "2026-12-31T08:00:42+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "2026, a year of supersized Hyderabad and super-bureaucrats",
+   "summary": "The city lost its democratic voice in the process of spatial rezoning. It was also the year when civic enforcement appeared to become more vigorous with newly-created specialised enforcement agencies like TG SAFE, EAGLE, H-FAST modelled on HYDRAA",
+   "link": "https://www.thehindu.com/news/cities/Hyderabad/year-ender-2026-a-year-of-supersized-hyderabad-and-super-bureaucrats/article71875466.ece",
+   "image": "https://th-i.thgim.com/public/incoming/twcihh/article71875578.ece/alternates/LANDSCAPE_1200/DSC9753.jpg"
+  },
+  {
+   "time": "2026-12-31T07:55:36+00:00",
+   "source": "Al Jazeera",
+   "region": "Middle East",
+   "title": "Upheaval in literary world as online sleuths hunt for AI-generated works",
+   "summary": "AI-detection tools are flagging numerous short stories and poems, prompting divisions within literary circles.",
+   "link": "https://www.aljazeera.com/economy/2026/12/31/upheaval-in-literary-world-as-online-sleuths-hunt-for-ai-generated-works?traffic_source=rss",
+   "image": ""
+  },
+  {
+   "time": "2026-12-31T07:53:07+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Heat alert: Keralam disaster management authority cautions public as temperatures set to rise",
+   "summary": "Temperatures in isolated parts of Keralam expected to remain 2-3 degrees Celsius above normal from December 31 to January 2",
+   "link": "https://www.thehindu.com/news/national/kerala/heat-alert-keralam-disaster-management-authority-cautions-public-as-temperatures-set-to-rise/article71875807.ece",
+   "image": "https://th-i.thgim.com/public/news/national/kerala/i2gf6c/article71875825.ece/alternates/LANDSCAPE_1200/heat.jpg"
+  },
+  {
+   "time": "2026-12-31T07:51:00+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "New Year celebrations in Tamil Nadu: 70,000 police personnel deployed for security across State",
+   "summary": "A total of 2,733 vehicle check points will be established to prevent drunken driving, over speeding, rash driving and illegal racing.",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/new-year-2027-celebrations-in-tamil-nadu-70000-police-personnel-deployed-for-security-across-state/article71875356.ece",
+   "image": "https://th-i.thgim.com/public/incoming/5s0izx/article71875817.ece/alternates/LANDSCAPE_1200/New_Year_Celebrations_13.jpg"
+  },
+  {
+   "time": "2026-12-31T07:50:03+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Beware of roaming tiger, Arunachal town warned",
+   "summary": "The Lohit Forest Division has issued a public safety advisory, urging the residents of Tezu town and adjoining villages to remain vigilant",
+   "link": "https://www.thehindu.com/news/national/arunachal-pradesh/beware-of-roaming-tiger-arunachal-town-warned/article71865064.ece",
+   "image": "https://th-i.thgim.com/public/incoming/4krjp/article71866523.ece/alternates/LANDSCAPE_1200/9774_26_8_2022_18_33_11_1_IMG_20220826_WA0372.JPG"
+  },
+  {
+   "time": "2026-12-31T07:50:00+00:00",
+   "source": "France 24",
+   "region": "Europe",
+   "title": "Guterres hails UN peacekeepers in Lebanon before mandate's expiration",
+   "summary": "UN chief Antonio Guterres on Wednesday praised the UN Interim Force in Lebanon (UNIFIL), saying it had \"saved countless lives\" ahead of its mandate's end on Thursday. He paid tribute to the tens of thousands who have served, often in \"extremely dangerous conditions\", since the…",
+   "link": "https://www.france24.com/en/middle-east/20261231-guterres-hails-un-peacekeepers-in-lebanon-before-mandate-expires",
+   "image": "https://s.france24.com/media/display/c0584db0-04eb-11f2-bf3a-b345180e84f4/w:1024/p:16x9/AP26362553539534.jpg"
+  },
+  {
+   "time": "2026-12-31T07:48:43+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Reflective thermoplastic road markings installed on NH-45 to protect slender lorises in Dindigul",
+   "summary": "The department drew inspiration from a similar intervention in M.P.’s Veerangana Durgavati Tiger Reserve, where NHAI had adopted wildlife-sensitive road interventions to reduce vehicle speeds and prevent wildlife casualties",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/reflective-thermoplastic-road-markings-installed-on-nh-45-to-protect-slender-lorises-in-dindigul/article71868996.ece",
+   "image": "https://th-i.thgim.com/public/news/national/tamil-nadu/5pmoyf/article71869010.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-29%20at%206.49.24%20PM.jpeg"
+  },
+  {
+   "time": "2026-12-31T07:46:48+00:00",
+   "source": "Al Jazeera",
+   "region": "Middle East",
+   "title": "Dozens feared dead as avalanche hits India-administered Kashmir’s village",
+   "summary": "At ⁠least 60 ​people are buried under ‌avalanche, Omar Abdullah says as heaviest snowfall in decades hits the region.",
+   "link": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir?traffic_source=rss",
+   "image": ""
+  },
+  {
+   "time": "2026-12-31T07:44:40+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Smothered by crushing traffic, Lucknow residents call for adaptive traffic signals and AI sensors",
+   "summary": "Lucknow is no longer a slow, nawabi city; it is a fast-growing capital with metro, expressways, IT hubs, and lakhs of new vehicles every year; the traffic system though, still runs on a 20-year-old model",
+   "link": "https://www.thehindu.com/news/national/uttar-pradesh/lucknow-is-no-longer-a-slow-nawabi-city-it-is-a-fast-growing-capital-with-metro-expressways-it-hubs-and-lakhs-of-new-vehicles-every-year-the-traffic-system-though-still-runs-on-a-20-year-old-model/article71873734.ece",
+   "image": "https://th-i.thgim.com/public/incoming/9vfa0m/article71875606.ece/alternates/LANDSCAPE_1200/20261230675L.jpg"
+  },
+  {
+   "time": "2026-12-31T07:43:48+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Aadhaar update: step-by-step guide to update your details before December 31 deadline",
+   "summary": "Here is a step-up-step guide on how to update your details in Aadhaar",
+   "link": "https://www.thehindu.com/news/national/aadhaar-card-updation-december-31-deadline-how-to-update-email-id-proof-of-residence-name-etc/article71851906.ece",
+   "image": "https://th-i.thgim.com/public/incoming/he39a/article71739115.ece/alternates/LANDSCAPE_1200/IMG_Maski_Karnataka_Indi_4_1_O2BQN9UT.jpg"
+  },
+  {
+   "time": "2026-12-31T07:40:00+00:00",
+   "source": "Deutsche Welle",
+   "region": "Europe",
+   "title": "New Year's Eve live: World ushers in 2027",
+   "summary": "DW has all the updates as the world celebrates the end of 2026 and looks forward to 2027. Stay with us for more as we ring out the old and ring in the new.",
+   "link": "https://www.dw.com/en/new-year-s-eve-live-world-ushers-in-2027/live-80324032?maca=en-rss-en-top-1022-rdf",
+   "image": ""
+  },
+  {
+   "time": "2026-12-31T07:35:56+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Iran says seven tankers caught fire after hitting naval mines in Hormuz",
+   "summary": "The U.S. Military said ‌on Monday it ​had destroyed an Iranian sea drone",
+   "link": "https://www.thehindu.com/news/international/iran-says-seven-tankers-caught-fire-after-hitting-naval-mines-in-hormuz/article71875716.ece",
+   "image": "https://th-i.thgim.com/public/incoming/h40lr2/article71875727.ece/alternates/LANDSCAPE_1200/2026-12-09T100406Z_1404178326_RC2EINAQ9TKO_RTRMADP_3_YEAR-END-2026-PHOTOS-STORIES.JPG"
+  },
+  {
+   "time": "2026-12-31T07:35:52+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Iran says four tankers on fire after hitting mines in Hormuz",
+   "summary": "",
+   "link": "https://www.thehindu.com/news/international/iran-says-four-tankers-on-fire-after-hitting-mines-in-hormuz/article71789827.ece",
+   "image": ""
+  },
+  {
+   "time": "2026-12-31T07:35:12+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "When Fort Kochi’s viral Christmas tree glows blue with more than 200,000 lights",
+   "summary": "The rain tree on Veli Ground has become ubiquitous with Christmas in Fort Kochi",
+   "link": "https://www.thehindu.com/life-and-style/when-fort-kochis-viral-christmas-tree-glows-blue-with-more-than-200000-lights/article71868357.ece",
+   "image": "https://th-i.thgim.com/public/incoming/qcu6au/article71868352.ece/alternates/LANDSCAPE_1200/Tree02.JPG"
+  },
+  {
+   "time": "2026-12-31T07:32:25+00:00",
+   "source": "The Hindu",
+   "region": "India",
+   "title": "Villupuram police shoot murder accused in leg after attack on sub-inspector",
+   "summary": "The incident occurred when Bharath, the sixth accused in the murder of Kaviarasan, was taken by a special team to Vettappur to recover a machete allegedly used in the murder.",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/villupuram-police-shoot-murder-accused-in-leg-after-attack-on-sub-inspector/article71875495.ece",
+   "image": "https://th-i.thgim.com/public/news/national/tamil-nadu/kfc5v1/article71875745.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-31%20at%2012.48.14%20PM.jpeg"
+  },
+  {
+   "time": "2026-12-31T07:26:37+00:00",
+   "source": "France 24",
+   "region": "Europe",
+   "title": "Crans-Montana survivors, loved ones brace for first anniversary of fire tragedy",
+   "summary": "Survivors and bereaved loved ones of the deadly New Year fire in Switzerland's Crans-Montana, which left 41 people dead and 115 others injured, are bracing themselves for the first anniversary of the tragedy. The fire at Le Constellation bar broke out in the early hours of…",
+   "link": "https://www.france24.com/en/europe/20261231-crans-montana-survivors-loved-ones-brace-for-first-anniversary-of-fire-tragedy",
+   "image": "https://s.france24.com/media/display/55238e8c-04e7-11f2-8197-dda51d11c6f2/w:1024/p:16x9/AP26358562293173.jpg"
+  },
+  {
+   "time": "2026-12-31T07:24:23+00:00",
+   "source": "Al Jazeera",
+   "region": "Middle East",
+   "title": "Who can hold the US accountable for the Havana strike?",
+   "summary": "The UN must not allow a permanent member of the Security Council to use the veto as a licence for impunity.",
+   "link": "https://www.aljazeera.com/opinions/2026/12/31/who-can-hold-the-us-accountable-for-the-havana-strike?traffic_source=rss",
+   "image": ""
+  },
+  {
+   "time": "2026-12-31T07:20:23+00:00",
+   "source": "BBC",
+   "region": "UK",
+   "title": "Trump signs legislation to ban Chinese cars from US market",
+   "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+   "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg"
+  },
+  {
+   "time": "2026-12-31T07:17:31+00:00",
+   "source": "Al Jazeera",
+   "region": "Middle East",
+   "title": "Bus crash in eastern Turkiye kills at least 23 people, injures 25",
+   "summary": "Bus plunged off a highway in the Tortum district of Erzurum province and overturned.",
+   "link": "https://www.aljazeera.com/news/2026/12/31/bus-crash-in-eastern-turkiye-kills-at-least-23-people-injures-25?traffic_source=rss",
+   "image": ""
+  },
+  {
+   "time": "2026-12-31T07:16:37+00:00",
+   "source": "Euronews",
+   "region": "Europe",
+   "title": "Want to see the world through Renaissance eyes? Look inside the ancient Book of Miracles",
+   "summary": "Take a peek inside 'The Book of Miracles', a 500-year-old manuscript featuring 167 vividly coloured miniatures. From fantastical creatures and strange celestial events to extraordinary natural phenomena, its pages reveal how people in the 16th century saw and interpreted the…",
+   "link": "https://www.euronews.com/2026/12/31/want-to-see-the-world-through-renaissance-eyes-look-inside-the-ancient-book-of-miracles",
+   "image": ""
+  },
+  {
+   "time": "2026-12-31T07:16:00+00:00",
+   "source": "Deutsche Welle",
+   "region": "Europe",
+   "title": "Less sugar at an early age reduces risk of cancer",
+   "summary": "It's worth reducing sugar intake during pregnancy and feeding your infant only small amounts of sugar. It will lower the risk of obesity, diabetes and cancer even decades later.",
+   "link": "https://www.dw.com/en/less-sugar-at-an-early-age-reduces-risk-of-cancer/a-80263498?maca=en-rss-en-top-1022-rdf",
+   "image": ""
+  },
+  {
+   "time": "2026-12-31T07:14:10+00:00",
+   "source": "Al Jazeera",
+   "region": "Middle East",
+   "title": "On the streets of Sudan, hopes of unity fade as war barrels into 2027",
+   "summary": "Sudanese families want to return home, reopen businesses and get their children back to school.",
+   "link": "https://www.aljazeera.com/news/2026/12/31/on-the-streets-of-sudan-hopes-of-unity-fade-as-war-barrels-into-2027?traffic_source=rss",
+   "image": ""
+  },
+  {
+   "time": "2026-12-31T07:07:48+00:00",
+   "source": "Al Jazeera",
+   "region": "Middle East",
+   "title": "Shamans in Peru urge peace, warn of natural disasters in 2027",
+   "summary": "A group of Shamans in Peru called for peace particularly between the United States and Cuba.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/shamans-in-peru-urge-peace-warn-of-natural-disasters-in-2027?traffic_source=rss",
+   "image": ""
+  },
+  {
+   "time": "2026-12-31T07:02:15+00:00",
+   "source": "Euronews",
+   "region": "Europe",
+   "title": "At least 23 killed as tour bus en route to Tbilisi skids off icy road in eastern Turkey",
+   "summary": "Some 250 rescuers, including police, ambulance and disaster teams, were dispatched to help, with 20 people pronounced dead at the scene and three more dying in hospital.",
+   "link": "https://www.euronews.com/2026/12/31/at-least-23-killed-as-tour-bus-en-route-to-tbilisi-skids-off-icy-road-in-eastern-turkey",
+   "image": ""
+  },
+  {
+   "time": "2026-12-31T07:00:45+00:00",
+   "source": "Guardian",
+   "region": "UK",
+   "title": "Wildcats breed in English countryside for first time in more than a century",
+   "summary": "Kittens spotted in woods in Forest of Selwood in Somerset after landowners released 36 native animals into the wild Wildcats have bred freely in the English countryside for the first time since they were driven to extinction in England more than a century ago. The wildcats…",
+   "link": "https://www.theguardian.com/environment/2026/dec/31/wildcats-breed-in-english-countryside-for-first-time-in-more-than-a-century",
+   "image": "https://i.guim.co.uk/img/media/54bc10d359b2b498c2a77d95c224445bb1b62d14/0_227_1075_859/master/1075.jpg?width=460&quality=85&auto=format&fit=max&s=3fc9f9a4bf1b007f2aec6e7ede5e88fd"
+  },
+  {
+   "time": "2026-12-31T07:00:45+00:00",
+   "source": "Guardian",
+   "region": "UK",
+   "title": "‘Abusive patent games’ to delay cheaper drugs cost NHS millions, makers of generics say",
+   "summary": "Medicines UK argues more routine legal interventions by health service would stop profiting from IP system Pharmaceutical companies are routinely using patents and legal challenges to delay cheaper medicines reaching the market, potentially costing the NHS hundreds of millions…",
+   "link": "https://www.theguardian.com/society/2026/dec/31/patent-games-delay-cheaper-medicines-cost-nhs-millions",
+   "image": "https://i.guim.co.uk/img/media/47c5913a19041d4a74ca4606c3dd6c3c415b1746/250_0_2624_2100/master/2624.jpg?width=460&quality=85&auto=format&fit=max&s=fe9b9eee571260dc831d5abc4fde81f3"
+  },
+  {
+   "time": "2026-12-31T07:00:44+00:00",
+   "source": "Guardian",
+   "region": "UK",
+   "title": "‘I take it personally’: safeguarding minister on weight of tackling violence against women",
+   "summary": "Satvir Kaur says despite huge challenges ahead, her focus is on helping victims and survivors feel confident to speak out The minister responsible for tackling violence against women has spoken of the weight of responsibility she has felt since taking the job five months ago…",
+   "link": "https://www.theguardian.com/society/2026/dec/31/satvir-kaur-tackling-violence-against-women-responsibility",
+   "image": "https://i.guim.co.uk/img/media/32d3e65c908fe14398acdcc13b7cbaee5960a887/143_0_2749_2199/master/2749.jpg?width=460&quality=85&auto=format&fit=max&s=c11b677851dc958b0de5965bd3c6c7fd"
+  },
+  {
+   "time": "2026-12-31T06:57:46+00:00",
+   "source": "Guardian",
+   "region": "UK",
+   "title": "Tour bus cliff crash kills 23 tourists in eastern Turkey",
+   "summary": "Crash occurred as coach bound for Georgia to celebrate New Year lost control on icy road and fell about 50 metres, governor says A coach carrying tourists from eastern Turkey to Georgia to celebrate New Year skidded off an icy roadside early on Thursday, killing 23 people and…",
+   "link": "https://www.theguardian.com/food/2026/dec/31/turkey-bus-crash-tourists-killed",
+   "image": "https://i.guim.co.uk/img/media/328c34d94598172a4549cca2b756d2a59bf8f6f6/4_0_4317_3454/master/4317.jpg?width=460&quality=85&auto=format&fit=max&s=6e3e88b03bd40fc6a2d6c55b019d7039"
+  },
+  {
+   "time": "2026-12-31T06:53:03+00:00",
+   "source": "Al Jazeera",
+   "region": "Middle East",
+   "title": "Trump signs order banning money transfers to Somalia from or through US",
+   "summary": "Trump bans money transfers to Somalia, where remittances account for nearly a quarter of the country’s GDP.",
+   "link": "https://www.aljazeera.com/news/2026/12/31/trump-signs-order-banning-money-transfers-to-somalia-from-or-through-us?traffic_source=rss",
+   "image": ""
+  },
+  {
+   "time": "2026-12-31T06:49:42+00:00",
+   "source": "BBC",
+   "region": "UK",
+   "title": "New year ceasefire between Russia and Ukraine appears to be holding",
+   "summary": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+   "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg"
+  },
+  {
+   "time": "2026-12-31T06:48:30+00:00",
+   "source": "Al Jazeera",
+   "region": "Middle East",
+   "title": "Israel killed one Palestinian every six hours in 2026, B’Tselem says",
+   "summary": "Israeli rights group documents 1,535 Palestinian deaths as demolitions in the occupied West Bank hit a 20-year high.",
+   "link": "https://www.aljazeera.com/news/2026/12/31/israel-killed-one-palestinian-every-six-hours-in-2026-btselem-says?traffic_source=rss",
+   "image": ""
+  },
+  {
+   "time": "2026-12-31T06:44:59+00:00",
+   "source": "Euronews",
+   "region": "Europe",
+   "title": "Prado gift of rare Goya Disparates volumes reveals France's essential role in his modern image",
+   "summary": "Romantic hero and forerunner of modern art: what role did France play in the European influence of Francisco Goya?",
+   "link": "https://www.euronews.com/2026/12/31/prado-gift-of-rare-goya-disparates-volumes-reveals-frances-essential-role-in-his-modern-im",
+   "image": ""
+  },
+  {
+   "time": "2026-12-31T06:44:51+00:00",
+   "source": "Al Jazeera",
+   "region": "Middle East",
+   "title": "Why is Palestine uniting football’s fiercest rivals?",
+   "summary": "From Istanbul to Santiago, Palestine is uniting football’s fiercest rivals.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/why-is-palestine-uniting-footballs-fiercest-rivals?traffic_source=rss",
+   "image": ""
+  },
+  {
+   "time": "2026-12-31T06:44:17+00:00",
+   "source": "Euronews",
+   "region": "Europe",
+   "title": "Survivors and bereaved brace for first anniversary of Swiss bar fire that killed 41",
+   "summary": "The fire at Le Constellation in Crans-Montana bar broke out in the early hours of 1 January 2026 as partygoers, mostly teenagers and young adults, celebrated the New Year.",
+   "link": "https://www.euronews.com/2026/12/31/survivors-and-bereaved-brace-for-first-anniversary-of-swiss-bar-fire-that-killed-41",
+   "image": ""
+  },
+  {
+   "time": "2026-12-31T06:35:08+00:00",
+   "source": "Al Jazeera",
+   "region": "Middle East",
+   "title": "I study war for a living. Here’s why I’m hopeful about 2027",
+   "summary": "The world is at war. But that’s not the whole story.",
+   "link": "https://www.aljazeera.com/opinions/2026/12/31/i-study-war-for-a-living-heres-why-im-hopeful-about-2027?traffic_source=rss",
+   "image": ""
+  },
+  {
+   "time": "2026-12-31T06:32:41+00:00",
+   "source": "BBC",
+   "region": "UK",
+   "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+   "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+   "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa00/live/deace920-04cc-11f2-9537-e3c511590280.jpg"
+  },
+  {
+   "time": "2026-12-31T06:31:38+00:00",
+   "source": "France 24",
+   "region": "Europe",
+   "title": "Live: Ceasefire in effect between Ukraine and Russia as US monitors",
+   "summary": "The second two-day holiday ceasefire between Russia and Ukraine ​went into effect early on Thursday, a day after the two sides exchanged prisoners and Russia pounded Ukrainian targets, triggering widespread blackouts while Ukraine also launched strikes. The US European Command…",
+   "link": "https://www.france24.com/en/europe/20261231-live-new-year-s-ceasefire-between-ukraine-and-russia-begins-as-us-monitors",
+   "image": "https://s.france24.com/media/display/f4fcf9ba-04e3-11f2-a9e4-c96e65c7c051/w:1024/p:16x9/AP26364361708980.jpg"
+  },
+  {
+   "time": "2026-12-31T06:28:33+00:00",
+   "source": "Al Jazeera",
+   "region": "Middle East",
+   "title": "Cuba is no Venezuela",
+   "summary": "The Trump administration will find it hard to repeat the Venezuelan scenario in Havana.",
+   "link": "https://www.aljazeera.com/opinions/2026/12/31/cuba-is-no-venezuela?traffic_source=rss",
+   "image": ""
+  },
+  {
+   "time": "2026-12-31T06:24:18+00:00",
+   "source": "Al Jazeera",
+   "region": "Middle East",
+   "title": "Brazil’s president dismisses US claims about Cuba’s drone programme",
+   "summary": "Brazil’s president dismisses US claims about Cuba’s drone programme",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/brazils-president-dismisses-us-claims-about-cubas-drone-programme?traffic_source=rss",
+   "image": ""
+  },
   {
    "time": "2026-12-31T06:20:00+00:00",
    "source": "Deutsche Welle",
@@ -126,13 +819,13 @@
    "image": ""
   },
   {
-   "time": "2026-12-31T06:15:35+00:00",
-   "source": "The Hindu",
-   "region": "India",
-   "title": "U.S. authorities arrest 28-year-old Indian convicted of child cruelty, sexual battery",
-   "summary": "According to DHS, Fnu Ankit, from India, entered the United States in 2023 and violated the terms of his admission by failing to depart the country as required by December 29, 2025",
-   "link": "https://www.thehindu.com/news/international/us-authorities-arrest-28-year-old-indian-convicted-of-child-cruelty-sexual-battery/article71875515.ece",
-   "image": "https://th-i.thgim.com/public/news/national/skdscj/article71875548.ece/alternates/LANDSCAPE_1200/ankit.jpg"
+   "time": "2026-12-31T06:14:43+00:00",
+   "source": "BBC",
+   "region": "UK",
+   "title": "Astronaut wants to inspire more girls into space",
+   "summary": "Dr Rosemary Coogan, who was raised in Brighton, is set for a space mission by 2030.",
+   "link": "https://www.bbc.co.uk/news/articles/cmgllx2g7x9lo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d2f4/live/cc0233c0-045e-11f2-b858-7d969661e661.jpg"
   },
   {
    "time": "2026-12-31T06:07:12+00:00",
@@ -151,15 +844,6 @@
    "summary": "The Scottish singer's remarkable recovery from a stroke has given her a new lease of life and big ambitions.",
    "link": "https://www.bbc.co.uk/news/articles/c8933pzyr930o?at_medium=RSS&at_campaign=rss",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8375/live/de621a60-0451-11f2-b858-7d969661e661.jpg"
-  },
-  {
-   "time": "2026-12-31T06:03:26+00:00",
-   "source": "The Hindu",
-   "region": "India",
-   "title": "After 20 years, Rajashree Warrier returns to a waiting audience in Keralam’s Palakkad",
-   "summary": "At her recital at Swaralaya Samanwayam at Rapadi open air auditorium, the dancer explored the many shades of Bharatanatyam through three compositions",
-   "link": "https://www.thehindu.com/news/national/kerala/after-20-years-rajashree-warrier-returns-to-a-waiting-audience-in-keralams-palakkad/article71873256.ece",
-   "image": "https://th-i.thgim.com/public/news/national/kerala/6hl4bw/article71873239.ece/alternates/LANDSCAPE_1200/Rajashree1.jpeg"
   },
   {
    "time": "2026-12-31T06:02:49+00:00",
@@ -216,15 +900,6 @@
    "image": ""
   },
   {
-   "time": "2026-12-31T06:00:21+00:00",
-   "source": "The Hindu",
-   "region": "India",
-   "title": "Power shifts: A look back at the elections of 2026",
-   "summary": "Looking back at some of the major elections from around the world",
-   "link": "https://www.thehindu.com/news/international/power-shifts-a-look-back-at-the-elections-of-2026/article71845539.ece",
-   "image": "https://th-i.thgim.com/public/incoming/4osemm/article71851325.ece/alternates/LANDSCAPE_1200/2026-12-11T155149Z_391665185_RC2P8OAWHBW9_RTRMADP_3_DEMOCRACY-YOUTH-YEARENDER.JPG"
-  },
-  {
    "time": "2026-12-31T06:00:17+00:00",
    "source": "Euronews",
    "region": "Europe",
@@ -232,51 +907,6 @@
    "summary": "Ahead of the new year in travel, we’ve rounded up the biggest trends, predictions and destinations for 2027 so you don’t have to…",
    "link": "https://www.euronews.com/2026/12/31/27-travel-trends-and-predictions-for-2027-from-detourists-and-grand-odysseys-to-un-adultin",
    "image": ""
-  },
-  {
-   "time": "2026-12-31T05:57:36+00:00",
-   "source": "The Hindu",
-   "region": "India",
-   "title": "Meghalaya coal mine blast: Fifth accused arrested, 10,000 detonators seized",
-   "summary": "Police are investigating the source, intended use and possible links of the seized electric detonators with illegal mining activities in the district",
-   "link": "https://www.thehindu.com/news/national/meghalaya/meghalaya-coal-mine-blast-fifth-accused-arrested-10000-detonators-seized/article71875479.ece",
-   "image": "https://th-i.thgim.com/public/incoming/3nhpoy/article71875483.ece/alternates/LANDSCAPE_1200/20261228742L.jpg"
-  },
-  {
-   "time": "2026-12-31T05:57:21+00:00",
-   "source": "The Hindu",
-   "region": "India",
-   "title": "Kering CEO apologises for saying Gucci's biggest spenders were milked 'like cows'",
-   "summary": "Gucci and its French parent company, Kering, have been facing a backlash after a leaked video showed de Meo describing high-end luxury consumers who spend as much as 100,000 euros a year (more than $106,000) as “crazy people.”",
-   "link": "https://www.thehindu.com/news/international/kering-ceo-apologises-for-saying-guccis-biggest-spenders-were-milked-like-cows/article71875380.ece",
-   "image": "https://th-i.thgim.com/public/incoming/priowv/article71875460.ece/alternates/LANDSCAPE_1200/2025-09-29T173423Z_674694895_RC2T1HA19DRE_RTRMADP_3_FASHION-PARIS-YSL.JPG"
-  },
-  {
-   "time": "2026-12-31T05:56:33+00:00",
-   "source": "The Hindu",
-   "region": "India",
-   "title": "Investment scams and UPI frauds dominate Delhi cybercrime crackdown; arrests rise 72% in 2026",
-   "summary": "Delhi Police solved more than 3,000 cases across five major fraud categories, return ₹73.43 crore to victims; four editions of Operation CyHawk lead to 2,741 arrests",
-   "link": "https://www.thehindu.com/news/cities/Delhi/investment-scams-account-takeovers-upi-frauds-dominate-delhi-cybercrime-crackdown-arrests-rise-72-in-2026/article71872972.ece",
-   "image": "https://th-i.thgim.com/public/incoming/9ate7i/article71875372.ece/alternates/LANDSCAPE_1200/iStock-1045432350.jpg"
-  },
-  {
-   "time": "2026-12-31T05:53:54+00:00",
-   "source": "The Hindu",
-   "region": "India",
-   "title": "António Guterres wraps up his 10-year tenure as UN Secretary-General",
-   "summary": "",
-   "link": "https://www.thehindu.com/news/international/antonio-guterres-wraps-up-his-10-year-tenure-as-un-secretary-general/article71875457.ece",
-   "image": "https://th-i.thgim.com/public/incoming/bgrntj/article71875485.ece/alternates/LANDSCAPE_1200/Qatar_Doha_Forum_38827.jpg"
-  },
-  {
-   "time": "2026-12-31T05:53:36+00:00",
-   "source": "The Hindu",
-   "region": "India",
-   "title": "IAF choppers rescue 195 civilians in avalanche-hit Kashmir, Ladakh",
-   "summary": "The IAF task force at Kargil is coordinating search, rescue and relief operations with the local administration, National Disaster Response Force (NDRF) and other agencies to ensure a concerted response, the officials said",
-   "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/iaf-choppers-rescue-civilians-in-avalanche-hit-kashmir-ladakh/article71875435.ece",
-   "image": "https://th-i.thgim.com/public/incoming/2tn8nm/article71875450.ece/alternates/LANDSCAPE_1200/20261230667L.jpg"
   },
   {
    "time": "2026-12-31T05:52:50+00:00",
@@ -297,58 +927,13 @@
    "image": ""
   },
   {
-   "time": "2026-12-31T05:47:09+00:00",
-   "source": "The Hindu",
-   "region": "India",
-   "title": "A mixed bag for Malayalam cinema",
-   "summary": "Kerala Film Producers Association says only 10 of the 151 releases entered the list of ‘super hit’ and ‘hit’ movies and 22 were able to recover the production cost",
-   "link": "https://www.thehindu.com/news/national/kerala/a-mixed-bag-for-malayalam-cinema/article71872903.ece",
-   "image": "https://th-i.thgim.com/public/incoming/hp5oms/article71873541.ece/alternates/LANDSCAPE_1200/Bethelem.png"
-  },
-  {
-   "time": "2026-12-31T05:45:54+00:00",
-   "source": "The Hindu",
-   "region": "India",
-   "title": "Tanker at Saudi refinery hit by projectile: maritime agency",
-   "summary": "Saudi Civil Defense issued an alert for Jazan province earlier, and the Houthis claimed four attacks against the kingdom including on three energy facilities and one on Abha International Airport",
-   "link": "https://www.thehindu.com/news/international/tanker-at-saudi-refinery-hit-by-projectile-maritime-agency/article71871453.ece",
-   "image": "https://th-i.thgim.com/public/incoming/txjqkv/article71871470.ece/alternates/LANDSCAPE_1200/Djibouti_Tanker_Sinking_54642.jpg"
-  },
-  {
-   "time": "2026-12-31T05:45:53+00:00",
-   "source": "Al Jazeera",
-   "region": "Middle East",
-   "title": "Why is Palestine uniting football’s fiercest rivals?",
-   "summary": "From Istanbul to Santiago, Palestine is uniting football’s fiercest rivals.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/why-is-palestine-uniting-footballs-fiercest-rivals?traffic_source=rss",
-   "image": ""
-  },
-  {
-   "time": "2026-12-31T05:43:52+00:00",
-   "source": "The Hindu",
-   "region": "India",
-   "title": "Crime rate declined in Guntur district by 5.34% in 2026",
-   "summary": "Property offences dropped by 14.44%, crimes against women by 20.20% and cheating cases by 20.28%, says SP, attributing it to preventive policing, public awareness programmes and strict enforcement measures",
-   "link": "https://www.thehindu.com/news/national/andhra-pradesh/crime-rate-declined-in-guntur-district-by-534-in-2026/article71872314.ece",
-   "image": "https://th-i.thgim.com/public/incoming/hw4wd7/article71873339.ece/alternates/LANDSCAPE_1200/10215_30_12_2026_15_47_45_1_IMG_20261230_WA0015.JPG"
-  },
-  {
-   "time": "2026-12-31T05:42:15+00:00",
-   "source": "The Hindu",
-   "region": "India",
-   "title": "Srinagar airport: Night flight operations to resume from today",
-   "summary": "The flight operations at the airport were affected following heavy snowfall on Christmas Eve",
-   "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/srinagar-airport-night-flight-operations-to-resume-from-today/article71875404.ece",
-   "image": "https://th-i.thgim.com/public/incoming/6sh7l1/article71875438.ece/alternates/LANDSCAPE_1200/20261229149L.jpg"
-  },
-  {
-   "time": "2026-12-31T05:42:08+00:00",
-   "source": "The Hindu",
-   "region": "India",
-   "title": "TGT-PGT row: Rahul accuses Uttar Pradesh government of ruining students' future; Akhilesh says youth disillusioned",
-   "summary": "Candidates are protesting in Prayagraj alleging AI-generated and out-of-syllabus questions in the December tests, demanding their cancellation and fresh exams",
-   "link": "https://www.thehindu.com/news/national/uttar-pradesh/tgt-pgt-row-rahul-accuses-uttar-pradesh-government-of-ruining-students-future-akhilesh-says-youth-disillusioned/article71875375.ece",
-   "image": "https://th-i.thgim.com/public/incoming/pmmsct/article71875428.ece/alternates/LANDSCAPE_1200/20261230175L.jpg"
+   "time": "2026-12-31T05:50:53+00:00",
+   "source": "BBC",
+   "region": "UK",
+   "title": "WW1 soldier to get headstone a century after death",
+   "summary": "Pte Leopold Sheldrake has lain in an unmarked grave in south-east London since his death in 1920.",
+   "link": "https://www.bbc.co.uk/news/articles/c6177q810lnko?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cae5/live/d150c710-04f4-11f2-b114-f7f97bf34b2c.jpg"
   },
   {
    "time": "2026-12-31T05:38:00+00:00",
@@ -360,6 +945,15 @@
    "image": ""
   },
   {
+   "time": "2026-12-31T05:38:00+00:00",
+   "source": "Deutsche Welle",
+   "region": "Europe",
+   "title": "India news: Severe cold wave disrupts northern India's New Year plans",
+   "summary": "A severe cold front and dense fog grip northern India, with more snow and rain forecast. Weather-related incidents have caused several casualties, many in avalanches, landslides and icy-road accidents. DW has more.",
+   "link": "https://www.dw.com/en/india-news-severe-cold-wave-disrupts-northern-india-s-new-year-plans/live-80323748?maca=en-rss-en-top-1022-rdf",
+   "image": ""
+  },
+  {
    "time": "2026-12-31T05:37:00+00:00",
    "source": "Guardian",
    "region": "UK",
@@ -367,33 +961,6 @@
    "summary": "Customers of credit checking company, Equifax, also receive email about potentially fraudulent activity Get our breaking news email , free app or daily news podcast Woolworths says its two recent cyber-attacks have cost the company about $1bn in sales between 8 and 30 December…",
    "link": "https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks",
    "image": "https://i.guim.co.uk/img/media/7feb6a68604e7250d7959a890a9b280ad394cddd/429_0_6463_5173/master/6463.jpg?width=460&quality=85&auto=format&fit=max&s=4a3cd010d993647df0473042c27319f3"
-  },
-  {
-   "time": "2026-12-31T05:33:03+00:00",
-   "source": "The Hindu",
-   "region": "India",
-   "title": "At least two dead in military aircraft crash in Ecuador",
-   "summary": "Firefighters were able to control the blaze within the building struck by the aircraft. Operations at the Mariscal La Mar airport resumed in the evening",
-   "link": "https://www.thehindu.com/news/international/at-least-two-dead-in-military-aircraft-crash-in-ecuador/article71875392.ece",
-   "image": "https://th-i.thgim.com/public/incoming/p5hy97/article71875423.ece/alternates/LANDSCAPE_1200/AFP_E3PB6WE.jpg"
-  },
-  {
-   "time": "2026-12-31T05:28:48+00:00",
-   "source": "The Hindu",
-   "region": "India",
-   "title": "Indian Presidential election to Assembly polls: Major upcoming events in 2027",
-   "summary": "Major national and global events in 2027: While India will witness Presidential election and Assembly polls in seven States, United Nations will see a new Secretary-General at its helm next year",
-   "link": "https://www.thehindu.com/news/national/major-upcoming-events-in-2027-indian-presidential-election-state-assembly-census/article71803819.ece",
-   "image": "https://th-i.thgim.com/public/incoming/k3jny9/article71826521.ece/alternates/LANDSCAPE_1200/murmu-aap-punjab%20polls.jpeg"
-  },
-  {
-   "time": "2026-12-31T05:26:06+00:00",
-   "source": "BBC",
-   "region": "UK",
-   "title": "Trump signs legislation to ban Chinese cars from US market",
-   "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
-   "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg"
   },
   {
    "time": "2026-12-31T05:18:53+00:00",
@@ -423,20 +990,11 @@
    "image": ""
   },
   {
-   "time": "2026-12-31T05:16:11+00:00",
-   "source": "The Hindu",
-   "region": "India",
-   "title": "When lives slip through the cracks in Keralam’s health-care system",
-   "summary": "Recurring infant deaths in Attappady, Nipah case, expired drugs and questions over hospital safety in State after a patient was found dead in a toilet trouble Keralam’s health sector in 2026",
-   "link": "https://www.thehindu.com/news/national/kerala/when-lives-slip-through-the-cracks-in-keralams-health-care-system/article71872004.ece",
-   "image": "https://th-i.thgim.com/public/news/national/kerala/qzye5f/article71871989.ece/alternates/LANDSCAPE_1200/Attappady.jpeg"
-  },
-  {
    "time": "2026-12-31T05:15:51+00:00",
    "source": "Guardian",
    "region": "UK",
    "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
-   "summary": "Lawmakers and automotive giants had sounded ​the alarm over national security and job concerns President Donald Trump has signed legislation to ban Chinese ⁠cars sales in the US until at least 2042 after ⁠lawmakers sounded ​the alarm on national security and job concerns, a…",
+   "summary": "Lawmakers and automotive giants had sounded ​the alarm over national security and job concerns President Donald Trump has signed legislation to ban Chinese ⁠car sales in the US until at least 2042 after ⁠lawmakers sounded ​the alarm on national security and job concerns, a White…",
    "link": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
    "image": "https://i.guim.co.uk/img/media/649017674dde6c3c77f41a9ed93d31886236e3a3/657_0_6876_5504/master/6876.jpg?width=460&quality=85&auto=format&fit=max&s=c14f201b5159af1109711aab2fe501bf"
   },
@@ -448,24 +1006,6 @@
    "summary": "Hezbollah supporters block roads in Beirut, burning tyres as they protest government moves to disarm the group and prosecute alleged smugglers.",
    "link": "https://www.euronews.com/video/2026/12/31/hezbollah-supporters-block-beirut-roads-with-burning-tyres",
    "image": ""
-  },
-  {
-   "time": "2026-12-31T05:08:23+00:00",
-   "source": "The Hindu",
-   "region": "India",
-   "title": "Ahead of New Year celebrations, two arrested with 100 kg of ganja, 5 kg of hash oil in Keralam’s Kozhikode",
-   "summary": "According to preliminary police findings, narcotics transported into Kozhikode from Karnataka. Investigators suspect that contraband was intended for supply linked to New Year festivities",
-   "link": "https://www.thehindu.com/news/national/kerala/ahead-of-new-year-celebrations-two-arrested-with-100-kg-of-ganja-5-kg-of-hash-oil-in-keralams-kozhikode/article71875339.ece",
-   "image": "https://th-i.thgim.com/public/news/national/kerala/z672iq/article71875362.ece/alternates/LANDSCAPE_1200/arrest%20rep%20image.jpg"
-  },
-  {
-   "time": "2026-12-31T05:07:43+00:00",
-   "source": "The Hindu",
-   "region": "India",
-   "title": "Students of Yalagudige village school in Chikkamagaluru experience flight journey as part of study trip",
-   "summary": "The trip was supported by the Rotary and Round Table organisations of Chikkamagaluru, Ashakirana School for Blind Children, J.P. Krishnegowda, Sundara Bharatha Trust, Bengaluru, and Koushik, former vice-president of Aldur Gram Panchayat",
-   "link": "https://www.thehindu.com/news/national/karnataka/students-of-yalagudige-village-school-in-chikkamagaluru-experience-flight-journey-as-part-of-study-trip/article71875310.ece",
-   "image": "https://th-i.thgim.com/public/incoming/z22xyw/article71875345.ece/alternates/LANDSCAPE_1200/9911_31_12_2026_9_55_59_4_TRIP_PHOTOS_4_FLIGHT.JPEG"
   },
   {
    "time": "2026-12-31T05:07:34+00:00",
@@ -504,24 +1044,6 @@
    "image": "https://i.guim.co.uk/img/media/a8c6de618a3c84958f9963900f8189b9b50e365c/682_0_6442_5152/master/6442.jpg?width=460&quality=85&auto=format&fit=max&s=df62bb2ede140031d4b9982222c7a122"
   },
   {
-   "time": "2026-12-31T04:57:37+00:00",
-   "source": "The Hindu",
-   "region": "India",
-   "title": "Caution urged on spread of food- and water-borne diseases in Kochi",
-   "summary": "The Kochi Corporation has intensified its food inspection drives across the city, focusing particularly on areas where people gather in large numbers, such as Marine Drive, Fort Kochi, and Broadway",
-   "link": "https://www.thehindu.com/news/national/kerala/caution-urged-on-spread-of-food-and-water-borne-diseases-in-kochi/article71873442.ece",
-   "image": "https://th-i.thgim.com/public/incoming/n5a0x2/article71874139.ece/alternates/LANDSCAPE_1200/Thattukada_03.JPG"
-  },
-  {
-   "time": "2026-12-31T04:57:16+00:00",
-   "source": "The Hindu",
-   "region": "India",
-   "title": "All Nipah contacts in Jagtial released from quarantine",
-   "summary": "",
-   "link": "https://www.thehindu.com/news/national/telangana/all-nipah-contacts-in-jagtial-released-from-quarantine/article71873490.ece",
-   "image": ""
-  },
-  {
    "time": "2026-12-31T04:54:22+00:00",
    "source": "Al Jazeera",
    "region": "Middle East",
@@ -529,24 +1051,6 @@
    "summary": "Antonio Guterres bids farewell as the UN Secretary-General",
    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/antonio-guterres-bids-farewell-as-the-un-secretary-general?traffic_source=rss",
    "image": ""
-  },
-  {
-   "time": "2026-12-31T04:52:53+00:00",
-   "source": "The Hindu",
-   "region": "India",
-   "title": "Vizag’s Kailasagiri set for new 1.25-km ropeway by 2028",
-   "summary": "The upcoming facility will deploy a modern Mono Detachable Gondola (MDG) system spanning approximately 1.25 km across three terminals",
-   "link": "https://www.thehindu.com/news/cities/Visakhapatnam/vizags-kailasagiri-set-for-new-125-km-ropeway-by-2028/article71875133.ece",
-   "image": "https://th-i.thgim.com/public/incoming/ktghjy/article71875354.ece/alternates/LANDSCAPE_1200/IMG-20261227-WA0046.jpg"
-  },
-  {
-   "time": "2026-12-31T04:51:43+00:00",
-   "source": "The Hindu",
-   "region": "India",
-   "title": "Chinakuri blast: Rescuers struggle to progress on last day of 2026 amid headwinds",
-   "summary": "Personnel of Eastern Coalfields Limited (ECL), Coal India, the Army and the National Disaster Response Force (NDRF) are making coordinated efforts to strengthen the dewatering arrangements",
-   "link": "https://www.thehindu.com/news/national/west-bengal/chinakuri-blast-rescuers-struggle-to-progress-on-last-day-of-2026-amid-headwinds/article71875348.ece",
-   "image": "https://th-i.thgim.com/public/incoming/vv3ekh/article71875352.ece/alternates/LANDSCAPE_1200/2026-12-20T202851Z_486656226_RC2PBPAKTQ3M_RTRMADP_3_INDIA-BLAST-MINE.JPG"
   },
   {
    "time": "2026-12-31T04:49:39+00:00",
@@ -567,15 +1071,6 @@
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/30/d06c9efa-abee-4143-8ba7-058f3f7831f2/thumbnail/60x60/82ce0663a3c2b148b5c837585c4529a7/screenshot-2026-12-30-at-11-18-35-am.png"
   },
   {
-   "time": "2026-12-31T04:44:31+00:00",
-   "source": "The Hindu",
-   "region": "India",
-   "title": "China extends tariff suspensions on Canadian farm, seafood goods through 2028",
-   "summary": "The commerce ‌ministry said it would ​continue exempting certain Canadian imports from tariffs imposed under anti-discrimination ⁠measures over the same two-year period",
-   "link": "https://www.thehindu.com/news/international/china-extends-tariff-suspensions-on-canadian-farm-seafood-goods-through-2028/article71875330.ece",
-   "image": "https://th-i.thgim.com/public/incoming/vte7y3/article71875341.ece/alternates/LANDSCAPE_1200/iStock-1256626226.jpg"
-  },
-  {
    "time": "2026-12-31T04:41:00+00:00",
    "source": "Sky News",
    "region": "UK",
@@ -585,31 +1080,13 @@
    "image": "https://e3.365dm.com/26/12/1920x1080/skynews-president-donald-trump_7431809.jpg?20261213043851"
   },
   {
-   "time": "2026-12-31T04:40:12+00:00",
-   "source": "The Hindu",
-   "region": "India",
-   "title": "Prohibitory orders imposed in parts of Keralam’s Kozhikode after political clashes",
-   "summary": "The order, which came into effect at 4.30 p.m. on December 30, will remain in force for four days. Restrictions cover a 200-metre radius in Kallangottuthazham, Kuruvattoor, Kattukulam, Payambra, and Cheruvatta under the Kuruvattoor grama panchayat, and Kiralloor under the…",
-   "link": "https://www.thehindu.com/news/national/kerala/prohibitory-orders-imposed-in-parts-of-keralams-kozhikode-after-political-clashes/article71875284.ece",
-   "image": ""
-  },
-  {
-   "time": "2026-12-31T04:39:52+00:00",
-   "source": "The Hindu",
-   "region": "India",
-   "title": "Fifth Delimitation Commission set up by Goverment ‘pre-cooked exercise’, says Congress",
-   "summary": "The government constituted the Delimitation Commission to redraw Lok Sabha and Assembly constituencies, within a month of Parliament approving the historic legislation to implement a 33% women's quota in legislatures by 2029",
-   "link": "https://www.thehindu.com/news/national/fifth-delimitation-commission-set-up-by-goverment-pre-cooked-exercise-says-congress/article71875319.ece",
-   "image": "https://th-i.thgim.com/public/incoming/8bu78/article71875337.ece/alternates/LANDSCAPE_1200/TH16-Sobhana-InGNMGUKVTC.4.jpg.jpg"
-  },
-  {
-   "time": "2026-12-31T04:34:20+00:00",
-   "source": "The Hindu",
-   "region": "India",
-   "title": "Woman falls into gorge at Nandi Hills after crossing safety grill to take selfie",
-   "summary": "The woman reportedly crossed the barricade and grill installed along the edge of the cliff to click a photograph",
-   "link": "https://www.thehindu.com/news/national/karnataka/woman-falls-into-gorge-at-nandi-hills-after-crossing-safety-grill-to-take-selfie/article71872843.ece",
-   "image": "https://th-i.thgim.com/public/incoming/32zcec/article71873747.ece/alternates/LANDSCAPE_1200/7C3A34DD-4FC0-462B-B0C1-5E5A30FED392.jpeg"
+   "time": "2026-12-31T04:30:00+00:00",
+   "source": "MercoPress",
+   "region": "South America",
+   "title": "Happy New Year to all our readers!",
+   "summary": "As 2026 draws to a close, all of us at MercoPress extend our warmest wishes to our subscribers and readers around the globe. May this holiday season bring you peace, good health and time with the people who matter most.",
+   "link": "https://en.mercopress.com/2026/12/31/happy-new-year-to-all-our-readers?utm_medium=rss&utm_campaign=rss",
+   "image": "https://en.mercopress.com/data/cache/noticias/112585/100x80/mercopress-happy-new-year-2027-en.jpg"
   },
   {
    "time": "2026-12-31T04:28:35+00:00",
@@ -621,49 +1098,13 @@
    "image": ""
   },
   {
-   "time": "2026-12-31T04:28:19+00:00",
-   "source": "The Hindu",
-   "region": "India",
-   "title": "New Year 2027: Kiribati first to welcome January 1",
-   "summary": "Baker Island and Howland Island will be the last ones to celebrate entering the New Year at 17.30 hours (IST) on January 1, 2027",
-   "link": "https://www.thehindu.com/news/international/new-year-2027-celebrations-updates-photos-across-world-india/article71875249.ece",
-   "image": "https://th-i.thgim.com/public/incoming/gyt0ow/article71875252.ece/alternates/LANDSCAPE_1200/2026-12-30T235104Z_545824563_RC2JIPA64SDS_RTRMADP_3_NEW-YEAR-AUSTRALIA.JPG"
-  },
-  {
    "time": "2026-12-31T04:28:00+00:00",
    "source": "MercoPress",
    "region": "South America",
    "title": "Rio de Janeiro prepares to welcome 2027 with millions on Copacabana beach",
    "summary": "Rio de Janeiro expects some 2.5 million people to welcome 2027 on Copacabana beach, a celebration that Guinness World Records considers the world's largest New Year's Eve party. Across the city, the municipal government estimates more than five million attendees and an economic…",
    "link": "https://en.mercopress.com/2026/12/31/rio-de-janeiro-prepares-to-welcome-2027-with-millions-on-copacabana-beach?utm_medium=rss&utm_campaign=rss",
-   "image": "https://en.mercopress.com/data/cache/noticias/112600/100x80/rio.jpg"
-  },
-  {
-   "time": "2026-12-31T04:25:40+00:00",
-   "source": "The Hindu",
-   "region": "India",
-   "title": "Parents stage protest against school closure under KPS-MAGNET scheme in Hubballi",
-   "summary": "They see a conspiracy to hand over public schools to corporates",
-   "link": "https://www.thehindu.com/news/national/karnataka/parents-stage-protest-against-school-closure-under-kps-magnet-scheme-in-hubballi/article71872821.ece",
-   "image": "https://th-i.thgim.com/public/incoming/aayztm/article71873773.ece/alternates/LANDSCAPE_1200/9727_30_12_2026_18_16_24_1_31BGMKPSPROTEST1.JPG"
-  },
-  {
-   "time": "2026-12-31T04:25:33+00:00",
-   "source": "The Hindu",
-   "region": "India",
-   "title": "Thane police shift murdered Sena (UBT) leader’s niece to hospital on 10th day of her fast",
-   "summary": "Khushboo Purnekar has been on a hunger strike since December 22 to press for the arrest of the alleged mastermind behind her uncle’s killing and strict punishment for those involved",
-   "link": "https://www.thehindu.com/news/national/maharashtra/thane-police-shift-murdered-sena-ubt-leaders-niece-to-hospital-on-10th-day-of-her-fast/article71875300.ece",
-   "image": "https://th-i.thgim.com/public/incoming/7hvckz/article71875307.ece/alternates/LANDSCAPE_1200/PTI12_24_2026_000399B.jpg"
-  },
-  {
-   "time": "2026-12-31T04:23:03+00:00",
-   "source": "The Hindu",
-   "region": "India",
-   "title": "Two low-intensity earthquakes strike Sikkim's Namchi district",
-   "summary": "Local authorities said there were no immediate reports of casualties or damage to properties",
-   "link": "https://www.thehindu.com/news/national/sikkim/sikkim-namchi-low-intensity-earthquakes/article71875293.ece",
-   "image": ""
+   "image": "https://en.mercopress.com/data/cache/noticias/112600/100x80/rio-de-janeiro.gif"
   },
   {
    "time": "2026-12-31T04:15:32+00:00",
@@ -673,15 +1114,6 @@
    "summary": "Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.",
    "link": "https://www.bbc.co.uk/weather/articles/c5744kppl7l8o?at_medium=RSS&at_campaign=rss",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d979/live/91890100-044b-11f2-843a-090f7c71d401.jpg"
-  },
-  {
-   "time": "2026-12-31T04:03:45+00:00",
-   "source": "BBC",
-   "region": "UK",
-   "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-   "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
-   "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa00/live/deace920-04cc-11f2-9537-e3c511590280.jpg"
   },
   {
    "time": "2026-12-31T04:03:39+00:00",
@@ -858,7 +1290,7 @@
    "time": "2026-12-31T01:52:39+00:00",
    "source": "BBC",
    "region": "UK",
-   "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+   "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
    "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
    "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg"
@@ -1014,7 +1446,7 @@
    "title": "England's record-breaking coastal path facing rerouting in battle with sea",
    "summary": "The world's longest managed coastal path is having to be moved inland because of the forces of nature.",
    "link": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6d14/live/a1b81590-fd46-11f1-846a-eb263a05727a.jpg"
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c718/live/d20a88e0-04ee-11f2-857b-116d6e26972c.jpg"
   },
   {
    "time": "2026-12-31T00:07:05+00:00",
@@ -1078,6 +1510,15 @@
    "summary": "More tankers catch fire after hitting mines in the Strait of Hormuz as Trump prepares to meet his team on Iran combat.",
    "link": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
    "image": ""
+  },
+  {
+   "time": "2026-12-30T23:56:58+00:00",
+   "source": "BBC",
+   "region": "UK",
+   "title": "Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list",
+   "summary": "Also being recognised are Winter Olympians, comedian Sarah Millican, musician Goldie and footballer Fara Williams.",
+   "link": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6ba4/live/51cc2870-0447-11f2-83aa-1be806eb3ef7.png"
   },
   {
    "time": "2026-12-30T23:44:12+00:00",
@@ -1341,6 +1782,15 @@
    "image": ""
   },
   {
+   "time": "2026-12-30T22:32:39+00:00",
+   "source": "BBC",
+   "region": "UK",
+   "title": "'I started a petition as a worried mum' - honours for social media campaigners",
+   "summary": "Ruth Moss, Lorin LaFave Gordon and Kim Campbell have been awarded MBEs for their services to children's online safety.",
+   "link": "https://www.bbc.co.uk/news/articles/c6qxx0z7x84xo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c9ba/live/b96cfc90-047c-11f2-922a-7dfd0ce134df.jpg"
+  },
+  {
    "time": "2026-12-30T22:30:32+00:00",
    "source": "Guardian",
    "region": "UK",
@@ -1410,16 +1860,16 @@
    "title": "Argentine film-maker's 'The Victors' portrays Falkland Islanders as they are",
    "summary": "Argentine documentary-maker Pablo Aparo has spent eight years on Los Vencedores (The Victors), a 99-minute film that sets out to show his compatriots who actually lives in the Falkland Islands. The documentary has won an award in Buenos Aires and is being screened in Stanley…",
    "link": "https://en.mercopress.com/2026/12/30/argentine-film-maker-s-the-victors-portrays-falkland-islanders-as-they-are?utm_medium=rss&utm_campaign=rss",
-   "image": "https://en.mercopress.com/data/cache/noticias/112598/100x80/fotograma-los-vencedores.jpg"
+   "image": "https://en.mercopress.com/data/cache/noticias/112598/100x80/fotograma-los-vencedores.gif"
   },
   {
    "time": "2026-12-30T21:53:00+00:00",
    "source": "MercoPress",
    "region": "South America",
    "title": "Díaz-Canel rules out Cuba 'surrendering' to US after Havana strike",
-   "summary": "Cuban President Miguel Díaz-Canel said on Wednesday that his country would not surrender to the United States after Monday's air strike on a shipyard on Havana Bay, and called Donald Trump's justification \"ridiculous\". \"We are not willing to be branded cowards, much less to bow…",
+   "summary": "Cuban President Miguel Díaz-Canel said on Wednesday that his country would not surrender to the United States after Monday's air strike on a shipyard on Havana Bay, and called Donald Trump's justification “ridiculous”. “We are not willing to be branded cowards, much less to bow…",
    "link": "https://en.mercopress.com/2026/12/30/diaz-canel-rules-out-cuba-surrendering-to-us-after-havana-strike?utm_medium=rss&utm_campaign=rss",
-   "image": "https://en.mercopress.com/data/cache/noticias/112595/100x80/diaz-canel.jpg"
+   "image": "https://en.mercopress.com/data/cache/noticias/112595/100x80/diaz-canel.gif"
   },
   {
    "time": "2026-12-30T21:48:32+00:00",
@@ -1438,15 +1888,6 @@
    "summary": "The temporary truce will remain in place until 1 January and applies to all types of weapons across Ukrainian territory and the waters of the Black Sea, according to military officials.",
    "link": "https://www.euronews.com/2026/12/30/us-brokered-new-year-ceasefire-between-russia-and-ukraine-comes-into-effect",
    "image": ""
-  },
-  {
-   "time": "2026-12-30T21:03:27+00:00",
-   "source": "BBC",
-   "region": "UK",
-   "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-   "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-   "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg"
   },
   {
    "time": "2026-12-30T21:02:50+00:00",
@@ -2416,7 +2857,7 @@
    "source": "Deutsche Welle",
    "region": "Europe",
    "title": "Ukraine war: New Year ceasefire begins after POW swap",
-   "summary": "The US-brokered truce, the second of three holiday ceasefires, will last until January 1. Ukraine and Russia traded heavy strikes ahead of the break in fighting, but also exchanged prisoners. DW has more.",
+   "summary": "The US-brokered truce, the second of three holiday ceasefires, will last until January 1. Ukraine and Russia traded heavy strikes ahead of the break in fighting, but also exchanged prisoners.",
    "link": "https://www.dw.com/en/ukraine-war-new-year-ceasefire-begins-after-pow-swap/live-80321708?maca=en-rss-en-top-1022-rdf",
    "image": ""
   },
@@ -3067,15 +3508,6 @@
    "summary": "‘Mr Wigan Casino’ turned nightclub into venue that drew more than 4m visitors before becoming star in his own right • Share your memories of northern soul and Wigan Casino Tributes have been paid to the pioneering northern soul DJ Russ Winstanley, who has died aged 74…",
    "link": "https://www.theguardian.com/music/2026/dec/30/russ-winstanley-pioneering-northern-soul-dj-wigan-casino-dies",
    "image": "https://i.guim.co.uk/img/media/03ad97336c4720d4de027431119fcc55bea7f815/0_0_2039_1632/master/2039.jpg?width=460&quality=85&auto=format&fit=max&s=1ca00a7eaac60b8fefbdff0034899d74"
-  },
-  {
-   "time": "2026-12-30T11:56:25+00:00",
-   "source": "BBC",
-   "region": "UK",
-   "title": "Nigerian singer Seyi Vibez wanted by police after concert no-show sparks deadly rampage",
-   "summary": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
-   "link": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7572/live/28a70310-0452-11f2-b858-7d969661e661.jpg"
   },
   {
    "time": "2026-12-30T11:54:15+00:00",
@@ -3760,654 +4192,6 @@
    "summary": "Twenty years after Saddam’s execution, Washington still fails to anticipate the consequences of removing leaders.",
    "link": "https://www.aljazeera.com/opinions/2026/12/30/from-saddam-to-khamenei-the-us-has-learned-little-about-regime-change?traffic_source=rss",
    "image": ""
-  },
-  {
-   "time": "2026-12-30T08:56:02+00:00",
-   "source": "Al Jazeera",
-   "region": "Middle East",
-   "title": "Photos: Freezing rains, sewage worsen Gaza’s displacement camp crisis",
-   "summary": "Over 1.4 million displaced in Gaza endure freezing winter storms, as makeshift shelters fail and diseases threaten them.",
-   "link": "https://www.aljazeera.com/gallery/2026/12/30/photos-freezing-rains-and-sewage-worsen-gazas-displacement-camp-crisis?traffic_source=rss",
-   "image": ""
-  },
-  {
-   "time": "2026-12-30T08:50:31+00:00",
-   "source": "Guardian",
-   "region": "UK",
-   "title": "UK house price growth flatlined in 2026 as Iran war drove up borrowing costs",
-   "summary": "Average price of home was £270,693 in December, a drop of 0.4% from month earlier, according to Nationwide House price growth flatlined in 2026, in the weakest performance for the UK housing market since January 2024, as prospective buyers struggled with higher borrowing costs…",
-   "link": "https://www.theguardian.com/business/2026/dec/30/uk-house-price-growth-flatlined-iran-war-borrowing-costs",
-   "image": "https://i.guim.co.uk/img/media/9e07c6077ba013c9c40edb46a8015ce268d0d3e3/1850_13_5049_4042/master/5049.jpg?width=460&quality=85&auto=format&fit=max&s=0da0225ff60d062de2619dfbe411832a"
-  },
-  {
-   "time": "2026-12-30T08:50:19+00:00",
-   "source": "Euronews",
-   "region": "Europe",
-   "title": "North Korea stole a record €6.5 billion in cryptocurrency in 2026, Seoul claims",
-   "summary": "Seoul’s estimate is more than four times last year’s figure. Pyongyang denies responsibility for the biggest theft, an October attack on cryptocurrency exchange Binance.",
-   "link": "https://www.euronews.com/2026/12/30/north-korea-stole-a-record-65-billion-in-cryptocurrency-in-2026-seoul-claims",
-   "image": ""
-  },
-  {
-   "time": "2026-12-30T08:48:14+00:00",
-   "source": "CGTN",
-   "region": "China",
-   "title": "The journey: 25 years since China's WTO accession",
-   "summary": "The journey: 25 years since China's WTO accession",
-   "link": "https://news.cgtn.com/news/2026-12-30/The-journey-25-years-since-China-s-WTO-accession-1TeNvgQeGOI/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
-   "image": "https://news.cgtn.com/news/2026-12-30/The-journey-25-years-since-China-s-WTO-accession-1TeNvgQeGOI/img/ab7f7f831e12490ea0d22f5117b2c24b/ab7f7f831e12490ea0d22f5117b2c24b-1920.jpeg"
-  },
-  {
-   "time": "2026-12-30T08:48:14+00:00",
-   "source": "CGTN",
-   "region": "China",
-   "title": "The journey: 25 years since China's WTO accession",
-   "summary": "The journey: 25 years since China's WTO accession",
-   "link": "https://news.cgtn.com/news/2026-12-30/The-journey-25-years-since-China-s-WTO-accession-1TeNvgQeGOI/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-   "image": "https://news.cgtn.com/news/2026-12-30/The-journey-25-years-since-China-s-WTO-accession-1TeNvgQeGOI/img/ab7f7f831e12490ea0d22f5117b2c24b/ab7f7f831e12490ea0d22f5117b2c24b-1920.jpeg"
-  },
-  {
-   "time": "2026-12-30T08:46:36+00:00",
-   "source": "CGTN",
-   "region": "China",
-   "title": "Truth behind Manila' 'Cyanide' allegation against Chinese fishermen",
-   "summary": "Truth behind Manila' 'Cyanide' allegation against Chinese fishermen",
-   "link": "https://news.cgtn.com/news/2026-12-30/Truth-behind-Manila-Cyanide-allegation-against-Chinese-fishermen--1Tih9KXf1nO/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
-   "image": "https://news.cgtn.com/news/2026-12-30/Truth-behind-Manila-Cyanide-allegation-against-Chinese-fishermen--1Tih9KXf1nO/img/wu_1kb2n8qm9ef51oqsjf61qc81sbr1clf/wu_1kb2n8qm9ef51oqsjf61qc81sbr1clf-1280.jpg"
-  },
-  {
-   "time": "2026-12-30T08:45:54+00:00",
-   "source": "CGTN",
-   "region": "China",
-   "title": "Icelandic PM to visit China",
-   "summary": "At the invitation of Chinese Premier Li Qiang, Icelandic Prime Minister Kristrun Frostadottir will pay an official visit to China from January 5 to 11, 2027, a Chinese Foreign Ministry spokesperson announced on Wednesday.",
-   "link": "https://news.cgtn.com/news/2026-12-30/Icelandic-PM-to-visit-China-1TiriRjUGY0/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
-   "image": "https://news.cgtn.com/news/2026-12-30/Icelandic-PM-to-visit-China-1TiriRjUGY0/img/wu_1kb2vttgua18plt56s1qts1fj41/wu_1kb2vttgua18plt56s1qts1fj41-1920.jpg"
-  },
-  {
-   "time": "2026-12-30T08:45:54+00:00",
-   "source": "CGTN",
-   "region": "China",
-   "title": "Icelandic PM to visit China",
-   "summary": "At the invitation of Chinese Premier Li Qiang, Icelandic Prime Minister Kristrun Frostadottir will pay an official visit to China from January 5 to 11, 2027, a Chinese Foreign Ministry spokesperson announced on Wednesday.",
-   "link": "https://news.cgtn.com/news/2026-12-30/Icelandic-PM-to-visit-China-1TiriRjUGY0/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-   "image": "https://news.cgtn.com/news/2026-12-30/Icelandic-PM-to-visit-China-1TiriRjUGY0/img/wu_1kb2vttgua18plt56s1qts1fj41/wu_1kb2vttgua18plt56s1qts1fj41-1920.jpg"
-  },
-  {
-   "time": "2026-12-30T08:43:17+00:00",
-   "source": "CGTN",
-   "region": "China",
-   "title": "Mainland criticizes DPP bid to rename Taiwan-grown medicinal herbs",
-   "summary": "Mainland criticizes DPP bid to rename Taiwan-grown medicinal herbs",
-   "link": "https://news.cgtn.com/news/2026-12-30/Mainland-criticizes-DPP-bid-to-rename-Taiwan-grown-medicinal-herbs--1Ti9BZdONFK/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
-   "image": "https://news.cgtn.com/news/2026-12-30/Mainland-criticizes-DPP-bid-to-rename-Taiwan-grown-medicinal-herbs--1Ti9BZdONFK/img/wu_1kb2higvjrvifbh10ui10991nvbh/wu_1kb2higvjrvifbh10ui10991nvbh-1920.jpg"
-  },
-  {
-   "time": "2026-12-30T08:43:10+00:00",
-   "source": "Al Jazeera",
-   "region": "Middle East",
-   "title": "Fire breaks out as fighter jets collide on US airport runway",
-   "summary": "Two F-16 fighter jets belonging to Taiwan’s air force caught fire after colliding at Tucson Airport in Arizona.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/two-fighter-jets-collide-on-airport-runway?traffic_source=rss",
-   "image": ""
-  },
-  {
-   "time": "2026-12-30T08:42:17+00:00",
-   "source": "CGTN",
-   "region": "China",
-   "title": "Cambodia, Thailand thank China for helping ease border tensions",
-   "summary": "Cambodia, Thailand thank China for helping ease border tensions",
-   "link": "https://news.cgtn.com/news/2026-12-30/Cambodia-Thailand-thank-China-for-helping-ease-border-tensions-1Ti4X3N4zO8/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
-   "image": "https://news.cgtn.com/news/2026-12-30/Cambodia-Thailand-thank-China-for-helping-ease-border-tensions-1Ti4X3N4zO8/img/wu_1kb2e0suj1smu1upq12kq1lanvlp1ju/wu_1kb2e0suj1smu1upq12kq1lanvlp1ju-1920.jpg"
-  },
-  {
-   "time": "2026-12-30T08:40:57+00:00",
-   "source": "Euronews",
-   "region": "Europe",
-   "title": "Thousands carry flaming torches through Edinburgh to kick off Hogmanay",
-   "summary": "Around 15,000 torchbearers lit up Edinburgh’s Old Town as Hogmanay began, with Vikings, Celtic performers and pipe bands leading a fiery procession.",
-   "link": "https://www.euronews.com/video/2026/12/30/thousands-carry-flaming-torches-through-edinburgh-to-kick-off-hogmanay",
-   "image": ""
-  },
-  {
-   "time": "2026-12-30T08:40:03+00:00",
-   "source": "CGTN",
-   "region": "China",
-   "title": "Pakistani astronaut inspires young people with space journey",
-   "summary": "Pakistani astronaut inspires young people with space journey",
-   "link": "https://news.cgtn.com/news/2026-12-30/Pakistani-astronaut-inspires-young-people-with-space-journey-1Th7hGMc5jO/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
-   "image": "https://video.cgtn.com/news/2026-12-30/Pakistani-astronaut-inspires-young-people-with-space-journey-1Th7hGMc5jO/video/wu_1kb0onp9l1704t86127l1pdufu4a/wu_1kb0onp9l1704t86127l1pdufu4a-1280.png"
-  },
-  {
-   "time": "2026-12-30T08:32:42+00:00",
-   "source": "Euronews",
-   "region": "Europe",
-   "title": "The European airports and hotels offering pets a refuge from New Year’s Eve fireworks",
-   "summary": "From free airport parking to dedicated dog-friendly hotel packages, pet owners across Europe have a range of options to help their animals escape the noise of New Year’s Eve fireworks.",
-   "link": "https://www.euronews.com/2026/12/30/the-european-airports-and-hotels-offering-pets-a-refuge-from-new-years-eve-fireworks",
-   "image": ""
-  },
-  {
-   "time": "2026-12-30T08:28:00+00:00",
-   "source": "Deutsche Welle",
-   "region": "Europe",
-   "title": "How has 20 years in the EU changed Bulgaria and Romania?",
-   "summary": "January 1 marks 20 years since Bulgaria and Romania joined the European Union, only 17 years after abandoning communism. How have the neighbors fared over the past two decades, and what has EU membership brought?",
-   "link": "https://www.dw.com/en/how-has-20-years-in-the-eu-changed-bulgaria-and-romania/a-80264754?maca=en-rss-en-top-1022-rdf",
-   "image": ""
-  },
-  {
-   "time": "2026-12-30T08:27:38+00:00",
-   "source": "BBC",
-   "region": "UK",
-   "title": "New UK-funded French task force to target small boat crossings from remote spots",
-   "summary": "The unit has been created to stop boats in remote areas amid fears that gangs will move operations.",
-   "link": "https://www.bbc.co.uk/news/articles/cky887z36686o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c4b/live/d0079ef0-0428-11f2-9be4-255d8ae9759a.jpg"
-  },
-  {
-   "time": "2026-12-30T08:26:58+00:00",
-   "source": "Euronews",
-   "region": "Europe",
-   "title": "Unusually large flock of flamingos spotted on lakes in western Uzbekistan",
-   "summary": "Across Central Asia, the same irrigation practices that helped shrink the Aral Sea have also sustained wetlands vital to migratory birds.",
-   "link": "https://www.euronews.com/2026/12/30/unusually-large-flock-of-flamingos-spotted-on-lakes-in-western-uzbekistan",
-   "image": ""
-  },
-  {
-   "time": "2026-12-30T08:25:46+00:00",
-   "source": "Euronews",
-   "region": "Europe",
-   "title": "EasyJet Portugal cabin crew strike to 3 January; 280 flights cancelled",
-   "summary": "The airline expects to operate 61% of the roughly 710 flights initially scheduled to and from Portugal during the strike. The government has imposed minimum services – ten to fifteen round trips per day. Cabin crew demand stable rosters and seniority-based pay rises.",
-   "link": "https://www.euronews.com/2026/12/30/easyjet-portugal-cabin-crew-strike-to-3-january-280-flights-cancelled",
-   "image": ""
-  },
-  {
-   "time": "2026-12-30T08:25:46+00:00",
-   "source": "Euronews",
-   "region": "Europe",
-   "title": "EasyJet Portugal cabin crew strike until 3 January cancels 280 flights",
-   "summary": "The airline will operate 61% of about 710 flights to and from Portugal during the strike. The government set 10–15 services per day. Cabin crew want stable schedules and pay progression with seniority.",
-   "link": "https://www.euronews.com/2026/12/30/easyjet-portugal-cabin-crew-strike-until-3-january-cancels-280-flights",
-   "image": ""
-  },
-  {
-   "time": "2026-12-30T08:25:19+00:00",
-   "source": "BBC",
-   "region": "UK",
-   "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
-   "summary": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.",
-   "link": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6b04/live/9dfce2c0-041f-11f2-a84e-25f0ef83c790.jpg"
-  },
-  {
-   "time": "2026-12-30T08:24:24+00:00",
-   "source": "Euronews",
-   "region": "Europe",
-   "title": "Gdańsk Christmas tram plays Nazi marching song instead of carols, prompting city apology",
-   "summary": "\"Erika\", a Wehrmacht march from World War II, was played on Gdańsk's Christmas tram. The city apologised and said the staff responsible had been dismissed.",
-   "link": "https://www.euronews.com/2026/12/30/gdansk-christmas-tram-plays-nazi-marching-song-instead-of-carols-prompting-city-apology",
-   "image": ""
-  },
-  {
-   "time": "2026-12-30T08:17:31+00:00",
-   "source": "CGTN",
-   "region": "China",
-   "title": "My 2026: A tape measure that reaches the world",
-   "summary": "My 2026: A tape measure that reaches the world",
-   "link": "https://news.cgtn.com/news/2026-12-30/My-2026-A-tape-measure-that-reaches-the-world-1TfgYJViRBm/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
-   "image": "https://video.cgtn.com/news/2026-12-30/My-2026-A-tape-measure-that-reaches-the-world-1TfgYJViRBm/video/wu_1kau2an91139317t65vmgec2ndc/wu_1kau2an91139317t65vmgec2ndc-1920.jpg"
-  },
-  {
-   "time": "2026-12-30T08:16:15+00:00",
-   "source": "France 24",
-   "region": "Europe",
-   "title": "Hacker copied code for two Gemini AI models, Google says",
-   "summary": "Tech giant Google on Tuesday said that an unidentified hacker accessed and copied the code from two of Google's AI models – Gemini 4 Hydrogen and Carbon – in a cloud-based \"testing environment\". Concerns about AI cybersecurity risks have grown over the past several months in the…",
-   "link": "https://www.france24.com/en/technology/20261230-hacker-copied-code-for-two-gemini-ai-models-google-says",
-   "image": "https://s.france24.com/media/display/ee6a32d8-0426-11f2-b1be-59ec80bf33d0/w:1024/p:16x9/AP26350633032865.jpg"
-  },
-  {
-   "time": "2026-12-30T08:09:45+00:00",
-   "source": "Al Jazeera",
-   "region": "Middle East",
-   "title": "In 2026, everyone could block and no one could build",
-   "summary": "The year’s wars and vetoes did not produce a multipolar order. They produced paralysis and stagnation.",
-   "link": "https://www.aljazeera.com/opinions/2026/12/30/in-2026-everyone-could-block-and-no-one-could-build?traffic_source=rss",
-   "image": ""
-  },
-  {
-   "time": "2026-12-30T08:07:37+00:00",
-   "source": "Al Jazeera",
-   "region": "Middle East",
-   "title": "Dune to show in China after premiere cancelled over Dalai Lama row",
-   "summary": "The Chinese premiere of the film was cancelled after its costume designer said an outfit was inspired by the Dalai Lama.",
-   "link": "https://www.aljazeera.com/news/2026/12/30/dune-to-show-in-china-after-premiere-cancelled-over-dalai-lama-row?traffic_source=rss",
-   "image": ""
-  },
-  {
-   "time": "2026-12-30T08:06:36+00:00",
-   "source": "Al Jazeera",
-   "region": "Middle East",
-   "title": "Turkiye says Russian-made S-400 missile systems have left the country",
-   "summary": "Ankara is transferring ownership of Russian S-400 defence systems as it plans to buy F-35 fighter jets from the US.",
-   "link": "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country?traffic_source=rss",
-   "image": ""
-  },
-  {
-   "time": "2026-12-30T08:00:16+00:00",
-   "source": "Guardian",
-   "region": "UK",
-   "title": "AI agents could be tasked with running disinformation drives, experts warn",
-   "summary": "Bots already used in influence operations and researcher says automated disinformation is becoming feasible How ‘insidious’ nostalgia networks hook UK social media users into disinformation and conspiracy theories Networks of bots could be tasked with running tailored…",
-   "link": "https://www.theguardian.com/technology/2026/dec/30/ai-agents-artificial-intelligence-automated-disinformation",
-   "image": "https://i.guim.co.uk/img/media/4c1373189f950b6afdd722c2865cbc29fc9ba9bb/529_461_379_303/master/379.png?width=460&quality=85&auto=format&fit=max&s=532d0dc52ed16c4bb687719758a65188"
-  },
-  {
-   "time": "2026-12-30T08:00:16+00:00",
-   "source": "Guardian",
-   "region": "UK",
-   "title": "How ‘insidious’ nostalgia networks hook UK social media users into disinformation and conspiracy theories",
-   "summary": "Experts have tracked accounts that channel millions of users towards rightwing narratives, helping shape the political tone of the nation AI agents could be tasked with running disinformation drives, experts warn At first glance, Yesterday UK looks like a mundane Facebook…",
-   "link": "https://www.theguardian.com/media/2026/dec/30/nostalgia-networks-hook-uk-social-media-users-disinformation-conspiracy-theories",
-   "image": "https://i.guim.co.uk/img/media/4543fc83eaf9cfcb2507aa1bd861ddf7edad6656/1_0_4998_4000/master/4998.jpg?width=460&quality=85&auto=format&fit=max&s=97d507b6c33b44e375fb77b819491fc2"
-  },
-  {
-   "time": "2026-12-30T08:00:13+00:00",
-   "source": "Guardian",
-   "region": "UK",
-   "title": "Trump’s ‘fever dream’ of making Cuba a second Venezuela will fail, experts say",
-   "summary": "John Feeley and others say profoundly different politics and histories make prospect of a ‘Cuban Delcy’ unlikely Donald Trump’s “tropical fever dream” of turning Cuba into a second Venezuela will founder, one of the US state department’s top former Latin America experts has…",
-   "link": "https://www.theguardian.com/world/2026/dec/30/donald-trump-fever-dream-cuba-former-latin-america-expert",
-   "image": "https://i.guim.co.uk/img/media/d3125d0b75d6583c8f537e500612ea069004b2fe/11_250_4688_3750/master/4688.jpg?width=460&quality=85&auto=format&fit=max&s=00922e6067fb8680baf9fbbd2469bbe1"
-  },
-  {
-   "time": "2026-12-30T07:59:31+00:00",
-   "source": "Al Jazeera",
-   "region": "Middle East",
-   "title": "Israel considers 427 new settlement homes in occupied West Bank",
-   "summary": "Peace Now says plans would legalise an outpost near Beit Sahour and add nearly 400 homes in Bruchin settlement.",
-   "link": "https://www.aljazeera.com/news/2026/12/30/israel-considers-427-new-settlement-homes-in-occupied-west-bank?traffic_source=rss",
-   "image": ""
-  },
-  {
-   "time": "2026-12-30T07:56:17+00:00",
-   "source": "CGTN",
-   "region": "China",
-   "title": "End‑of‑year glimpse: China's living heritage",
-   "summary": "As the year draws to a close, let's discover the living wonders of China's intangible cultural heritage.",
-   "link": "https://news.cgtn.com/news/2026-12-30/End-of-year-glimpse-China-s-living-heritage-1TinFVa5wQg/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
-   "image": "https://news.cgtn.com/news/2026-12-30/End-of-year-glimpse-China-s-living-heritage-1TinFVa5wQg/img/wu_1kb2suba9l63vg310clb0p1ab912s/wu_1kb2suba9l63vg310clb0p1ab912s-750.jpg"
-  },
-  {
-   "time": "2026-12-30T07:55:19+00:00",
-   "source": "Euronews",
-   "region": "Europe",
-   "title": "Trump hails 'extremely good' Cuba talks, suggests Iran could have supplied some weaponry",
-   "summary": "Washington insisted its attack had been justified and that Cuba posed a military threat to the United States, a claim rejected by Havana and questioned by analysts.",
-   "link": "https://www.euronews.com/2026/12/30/trump-hails-extremely-good-cuba-talks-suggests-iran-could-have-supplied-some-weaponry",
-   "image": ""
-  },
-  {
-   "time": "2026-12-30T07:53:03+00:00",
-   "source": "CGTN",
-   "region": "China",
-   "title": "A New Year, a slower rhythm",
-   "summary": "What does the changing of the seasons sound like? Join CGTN reporter Ali at Beijing's historic Baoguo Temple for \"China Across Time and Space,\" a unique concert directed by Zhang Shiqian, featuring guqin player Zhang Lu, percussionist Zheng Yu, avant-garde cellist Song Zhao and…",
-   "link": "https://news.cgtn.com/news/2026-12-30/A-New-Year-a-slower-rhythm-1Tiogdv6L1C/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
-   "image": "https://news.cgtn.com/news/2026-12-30/A-New-Year-a-slower-rhythm-1Tiogdv6L1C/img/wu_1kb2t8rmb1i4q13oa1svq3fb15fl1ph/wu_1kb2t8rmb1i4q13oa1svq3fb15fl1ph-1280.jpg"
-  },
-  {
-   "time": "2026-12-30T07:45:55+00:00",
-   "source": "Euronews",
-   "region": "Europe",
-   "title": "France facing 'wave of cyberattacks of unprecdented scale', PM Lecornu says",
-   "summary": "Early on Wednesday morning, the websites of the National Assembly and the legislative elections displayed a message indicating that they were \"under maintenance\".",
-   "link": "https://www.euronews.com/2026/12/30/french-national-assembly-and-legislative-election-websites-hit-by-overnight-cyberattack",
-   "image": ""
-  },
-  {
-   "time": "2026-12-30T07:43:40+00:00",
-   "source": "France 24",
-   "region": "Europe",
-   "title": "Landmark EU anti-deforestation law takes effect",
-   "summary": "A landmark EU law banning the sale of several goods cultivated on deforested lands came into force Wednesday after several years of delay. Adopted in 2023, the legislation has been hailed by green groups as a breakthrough in the fight to protect nature and combat climate change.",
-   "link": "https://www.france24.com/en/europe/20261230-landmark-eu-anti-deforestation-law-takes-effect",
-   "image": "https://s.france24.com/media/display/c9bc647e-0421-11f2-a882-dda51d11c6f2/w:1024/p:16x9/AP26224710252412.jpg"
-  },
-  {
-   "time": "2026-12-30T07:42:31+00:00",
-   "source": "Euronews",
-   "region": "Europe",
-   "title": "Afro-Brazilian worshippers honour sea goddess Yemanjá on Copacabana beach",
-   "summary": "Afro-Brazilian worshippers honour sea goddess Yemanjá on Copacabana beach with music, dance and offerings as they pray for peace and unity.",
-   "link": "https://www.euronews.com/video/2026/12/30/afro-brazilian-worshippers-honour-sea-goddess-yemanja-on-copacabana-beach",
-   "image": ""
-  },
-  {
-   "time": "2026-12-30T07:42:00+00:00",
-   "source": "Deutsche Welle",
-   "region": "Europe",
-   "title": "India, Bangladesh spar over Hasina's bid to return",
-   "summary": "Exiled Bangladeshi Prime Minister Sheikh Hasina's attempt to return to Dhaka has further strained tensions between India and Bangladesh.",
-   "link": "https://www.dw.com/en/india-bangladesh-spar-over-hasina-s-bid-to-return/live-80318117?maca=en-rss-en-top-1022-rdf",
-   "image": ""
-  },
-  {
-   "time": "2026-12-30T07:41:27+00:00",
-   "source": "Guardian",
-   "region": "UK",
-   "title": "Sydney swelters ahead of cool change as BoM forecasts chilly ‘jacket’ weather for many on New Year’s Eve",
-   "summary": "Bureau of Meteorology records 36.4C at Sydney’s Observatory Hill weather station at about 11am on Wednesday Get our Change by Degrees email , free app or daily news podcast Residents along Australia’s east coast have been warned to brace for severe storms driven by hot, humid…",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/30/sydney-swelters-ahead-of-cool-change-as-bom-forecasts-chilly-jacket-weather-for-many-on-new-years-eve",
-   "image": "https://i.guim.co.uk/img/media/2e6e8ec43f680ea34f7c568f231db5c5cd8844e3/175_0_6880_5504/master/6880.jpg?width=460&quality=85&auto=format&fit=max&s=b365a94d80f44ffec8ae44a4b9e51e1e"
-  },
-  {
-   "time": "2026-12-30T07:40:23+00:00",
-   "source": "Al Jazeera",
-   "region": "Middle East",
-   "title": "US mother arrested for leaving baby alone in car while shopping",
-   "summary": "A mother was arrested in Florida after a passer-by alerted authorities to an infant left alone in a locked car.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/us-mother-arrested-for-leaving-baby-alone-in-car-while-shopping?traffic_source=rss",
-   "image": ""
-  },
-  {
-   "time": "2026-12-30T07:38:15+00:00",
-   "source": "Euronews",
-   "region": "Europe",
-   "title": "Google says hacker stole code behind two of its Gemini AI models",
-   "summary": "Google said on Tuesday that a hacker had stolen code from two of its AI models, marking the first time a major AI developer has confirmed the theft of its proprietary code by an outsider.",
-   "link": "https://www.euronews.com/2026/12/30/google-says-hacker-stole-code-behind-two-of-its-gemini-ai-models",
-   "image": ""
-  },
-  {
-   "time": "2026-12-30T07:38:00+00:00",
-   "source": "Deutsche Welle",
-   "region": "Europe",
-   "title": "How a new generation of birdwatchers is helping science",
-   "summary": "Birdwatching has shed its old-fashioned image and is booming among young people, fueled by social media. The sightings they log are giving scientists valuable data to help protect birds.",
-   "link": "https://www.dw.com/en/how-a-new-generation-of-birdwatchers-is-helping-science/a-79808781?maca=en-rss-en-top-1022-rdf",
-   "image": ""
-  },
-  {
-   "time": "2026-12-30T07:38:00+00:00",
-   "source": "Deutsche Welle",
-   "region": "Europe",
-   "title": "How a new generation of bird-watchers is helping science",
-   "summary": "Bird-watching has shed its old-fashioned image and is booming among young people, a trend fueled by social media. The sightings they log are giving scientists valuable data to help protect birds.",
-   "link": "https://www.dw.com/en/how-a-new-generation-of-bird-watchers-is-helping-science/a-79808781?maca=en-rss-en-top-1022-rdf",
-   "image": ""
-  },
-  {
-   "time": "2026-12-30T07:34:28+00:00",
-   "source": "BBC",
-   "region": "UK",
-   "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
-   "summary": "The attack has drawn international criticism, with UN chief Guterres saying it was in \"violation of international law\".",
-   "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4135/live/e883eea0-044d-11f2-857b-116d6e26972c.jpg"
-  },
-  {
-   "time": "2026-12-30T07:29:05+00:00",
-   "source": "Al Jazeera",
-   "region": "Middle East",
-   "title": "As a crypto millionaire eyes its coast, Nevis debates its future",
-   "summary": "Plans for a tax-free luxury enclave with its own civil code have prompted fierce opposition from some islanders.",
-   "link": "https://www.aljazeera.com/features/longform/2026/12/30/as-a-crypto-millionaire-eyes-its-coast-nevis-debates-its-future?traffic_source=rss",
-   "image": ""
-  },
-  {
-   "time": "2026-12-30T07:24:08+00:00",
-   "source": "Al Jazeera",
-   "region": "Middle East",
-   "title": "Between blueberries and a ‘ceasefire’: A year of fighting for life in Gaza",
-   "summary": "Gaza correspondent Maram Humaid writes on trying to return to normal in Gaza, even when the reality is anything but that",
-   "link": "https://www.aljazeera.com/features/2026/12/30/between-blueberries-and-a-ceasefire-in-gaza-a-year-of-fighting-for-life?traffic_source=rss",
-   "image": ""
-  },
-  {
-   "time": "2026-12-30T07:22:55+00:00",
-   "source": "Euronews",
-   "region": "Europe",
-   "title": "German building collapse death toll rises to eight, fire service in Leverkusen says",
-   "summary": "Search and rescue efforts were complicated by the discovery of asbestos amid the rubble, forcing rescuers to wear protective masks.",
-   "link": "https://www.euronews.com/2026/12/30/german-building-collapse-death-toll-rises-to-eight-police-in-leverkusen-say",
-   "image": ""
-  },
-  {
-   "time": "2026-12-30T07:22:26+00:00",
-   "source": "Euronews",
-   "region": "Europe",
-   "title": "Kings of the grill: Spain's Asador Etxebarri named world's best restaurant for 2026",
-   "summary": "El Asador Etxebarri, led by chef Bittor Arginzoniz and located northern Spain's Bizkaia province, has won the world's best restaurant 2026 title thanks to its culinary concept that makes mastery of the grill its hallmark.",
-   "link": "https://www.euronews.com/2026/12/30/kings-of-the-grill-spains-asador-etxebarri-named-worlds-best-restaurant-for-2026",
-   "image": ""
-  },
-  {
-   "time": "2026-12-30T07:20:31+00:00",
-   "source": "Al Jazeera",
-   "region": "Middle East",
-   "title": "Peru deploys helicopters to rescue people amid record El Nino rains",
-   "summary": "Peru has deployed helicopters to rescue people stranded by weeks of heavy rain and flooding linked to El Nino.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/peru-deploys-helicopters-to-rescue-people-amid-record-el-nino-rains?traffic_source=rss",
-   "image": ""
-  },
-  {
-   "time": "2026-12-30T07:19:56+00:00",
-   "source": "Al Jazeera",
-   "region": "Middle East",
-   "title": "Vikings lead traditional torchlight procession in Scotland",
-   "summary": "Thousands gathered in Edinburgh to watch some 15,000 torchbearers march through the city’s streets.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/vikings-lead-traditional-torchlight-procession-in-scotland?traffic_source=rss",
-   "image": ""
-  },
-  {
-   "time": "2026-12-30T07:18:00+00:00",
-   "source": "Deutsche Welle",
-   "region": "Europe",
-   "title": "Leverkusen collapse kills eight as police investigate blast",
-   "summary": "The death toll following the collapse of a house in Leverkusen has risen to eight. Police said a resident may have deliberately caused an explosion at the site.",
-   "link": "https://www.dw.com/en/leverkusen-collapse-kills-eight-as-police-investigate-blast/a-79708217?maca=en-rss-en-top-1022-rdf",
-   "image": ""
-  },
-  {
-   "time": "2026-12-30T07:18:00+00:00",
-   "source": "Deutsche Welle",
-   "region": "Europe",
-   "title": "Man charged with murder over Leverkusen building collapse",
-   "summary": "Eight people were killed when an apartment building in Leverkusen, north of Cologne, collapsed this week. One of the tenants now faces multiple charges of murder and attempted murder.",
-   "link": "https://www.dw.com/en/man-charged-with-murder-over-leverkusen-building-collapse/a-79708217?maca=en-rss-en-top-1022-rdf",
-   "image": ""
-  },
-  {
-   "time": "2026-12-30T07:13:17+00:00",
-   "source": "CGTN",
-   "region": "China",
-   "title": "Google says hacker stole code of two Gemini AI models in data breach",
-   "summary": "Google says hacker stole code of two Gemini AI models in data breach",
-   "link": "https://news.cgtn.com/news/2026-12-30/Google-says-hacker-stole-code-of-two-Gemini-AI-models-in-data-breach-1TigiE28eru/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-   "image": "https://news.cgtn.com/news/2026-12-30/Google-says-hacker-stole-code-of-two-Gemini-AI-models-in-data-breach-1TigiE28eru/img/wu_1kb2n8qnj1ltevg2vj31u002u01/wu_1kb2n8qnj1ltevg2vj31u002u01-750.jpg"
-  },
-  {
-   "time": "2026-12-30T07:13:00+00:00",
-   "source": "Sky News",
-   "region": "UK",
-   "title": "11-year-old boy becomes Buddhist leader in Mongolia - as China issues warning",
-   "summary": "An 11-year-old boy has become the highest-ranking Buddhist leader in Mongolia.",
-   "link": "https://news.sky.com/story/boy-11-becomes-mongolias-top-buddhist-leader-13628579",
-   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-mongolia-a-altannar_7444216.jpg?20261230071932"
-  },
-  {
-   "time": "2026-12-30T07:09:20+00:00",
-   "source": "BBC",
-   "region": "UK",
-   "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
-   "summary": "The journal says it pulled stories by Kailum Graves due to \"troubling\" claims they were AI-generated.",
-   "link": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6de/live/e8ffb220-03fc-11f2-925e-c78da7ff20aa.png"
-  },
-  {
-   "time": "2026-12-30T07:08:24+00:00",
-   "source": "CGTN",
-   "region": "China",
-   "title": "DPRK top leader strongly condemns US military attack on Cuba",
-   "summary": "Kim Jong Un, general secretary of the Workers' Party of Korea and president of the State Affairs of the Democratic People's Republic of Korea, strongly condemned the US military attack on Cuba as a grave violation of the country's sovereignty on Tuesday, according to the…",
-   "link": "https://news.cgtn.com/news/2026-12-30/DPRK-top-leader-strongly-condemns-US-military-attack-on-Cuba-1Ti70J9zqqQ/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-   "image": "https://news.cgtn.com/news/2026-12-30/DPRK-top-leader-strongly-condemns-US-military-attack-on-Cuba-1Ti70J9zqqQ/img/wu_1kb2fj6275987bq1vt01p2o19ok1/wu_1kb2fj6275987bq1vt01p2o19ok1-750.jpg"
-  },
-  {
-   "time": "2026-12-30T07:07:57+00:00",
-   "source": "CGTN",
-   "region": "China",
-   "title": "Report: Global warming and super El Niño heighten climate risks",
-   "summary": "Report: Global warming and super El Niño heighten climate risks",
-   "link": "https://news.cgtn.com/news/2026-12-30/Report-Global-warming-and-super-El-Ni-o-heighten-climate-risks-1Tih30p8wWA/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
-   "image": "https://news.cgtn.com/news/2026-12-30/Report-Global-warming-and-super-El-Ni-o-heighten-climate-risks-1Tih30p8wWA/img/wu_1kb2ogsvi1luh1p7ikdg1slp70o3/wu_1kb2ogsvi1luh1p7ikdg1slp70o3-250.jpg"
-  },
-  {
-   "time": "2026-12-30T07:07:57+00:00",
-   "source": "CGTN",
-   "region": "China",
-   "title": "Report: Global warming and super El Niño heighten climate risks",
-   "summary": "Report: Global warming and super El Niño heighten climate risks",
-   "link": "https://news.cgtn.com/news/2026-12-30/Report-Global-warming-and-super-El-Ni-o-heighten-climate-risks-1Tih30p8wWA/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-   "image": "https://news.cgtn.com/news/2026-12-30/Report-Global-warming-and-super-El-Ni-o-heighten-climate-risks-1Tih30p8wWA/img/wu_1kb2ogsvi1luh1p7ikdg1slp70o3/wu_1kb2ogsvi1luh1p7ikdg1slp70o3-250.jpg"
-  },
-  {
-   "time": "2026-12-30T07:07:40+00:00",
-   "source": "Euronews",
-   "region": "Europe",
-   "title": "Lithuania’s China reset risks coming at Taiwan’s expense",
-   "summary": "As Vilnius prepares to take over the EU Council presidency, its efforts to repair ties with Beijing are raising questions about how much it is willing to concede — and what it stands to lose.",
-   "link": "https://www.euronews.com/2026/12/30/lithuanias-china-reset-risks-coming-at-taiwans-expense",
-   "image": ""
-  },
-  {
-   "time": "2026-12-30T07:05:33+00:00",
-   "source": "CGTN",
-   "region": "China",
-   "title": "New year, new hopes: Sharing wishes from China's Suzhou",
-   "summary": "New year, new hopes: Sharing wishes from China's Suzhou",
-   "link": "https://news.cgtn.com/news/2026-12-30/New-year-new-hopes-Sharing-wishes-from-China-s-Suzhou-1Tij1BxGoco/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
-   "image": "https://news.cgtn.com/news/2026-12-30/New-year-new-hopes-Sharing-wishes-from-China-s-Suzhou-1Tij1BxGoco/img/wu_1kb2pa53i1bse1ict3f815nqh6d92s/wu_1kb2pa53i1bse1ict3f815nqh6d92s-1920.jpg"
-  },
-  {
-   "time": "2026-12-30T07:05:33+00:00",
-   "source": "CGTN",
-   "region": "China",
-   "title": "New year, new hopes: Sharing wishes from China's Suzhou",
-   "summary": "New year, new hopes: Sharing wishes from China's Suzhou",
-   "link": "https://news.cgtn.com/news/2026-12-30/New-year-new-hopes-Sharing-wishes-from-China-s-Suzhou-1Tij1BxGoco/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-   "image": "https://news.cgtn.com/news/2026-12-30/New-year-new-hopes-Sharing-wishes-from-China-s-Suzhou-1Tij1BxGoco/img/wu_1kb2pa53i1bse1ict3f815nqh6d92s/wu_1kb2pa53i1bse1ict3f815nqh6d92s-1920.jpg"
-  },
-  {
-   "time": "2026-12-30T07:04:00+00:00",
-   "source": "Sky News",
-   "region": "UK",
-   "title": "Resident suspected of causing deliberate blast in fatal building collapse",
-   "summary": "German police suspect a resident deliberately caused a blast that brought down an apartment building - killing at least eight people.",
-   "link": "https://news.sky.com/story/resident-suspected-of-causing-deliberate-blast-in-german-building-collapse-killing-at-least-eight-people-13628576",
-   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-germany-explosion_7444210.jpg?20261230070734"
-  },
-  {
-   "time": "2026-12-30T07:00:15+00:00",
-   "source": "Guardian",
-   "region": "UK",
-   "title": "Oxford museum to revamp exhibits to end racist portrayal of cultures",
-   "summary": "Pitt Rivers Museum will revise displays to reject colonial framing of specific groups as either ‘savage’ or ‘civilised’ The University of Oxford’s Pitt Rivers Museum is to overhaul its displays next year to end the racist presentation of world cultures as “savage” or…",
-   "link": "https://www.theguardian.com/education/2026/dec/30/oxford-pitt-rivers-museum-exhibits-colonialism-cultures",
-   "image": "https://i.guim.co.uk/img/media/3e22fc0e0f86c9d11880f7554098060d2b0cf0cd/852_0_4800_3840/master/4800.jpg?width=460&quality=85&auto=format&fit=max&s=36be3626351dc0ea810bb468a83d2116"
-  },
-  {
-   "time": "2026-12-30T07:00:14+00:00",
-   "source": "Guardian",
-   "region": "UK",
-   "title": "Landline users to be moved on to emergency backups as BT switches off copper network",
-   "summary": "Thousands of households using old lines at risk of losing phone connection when service ends on 31 January Thousands of landline customers are expected to be moved on to emergency alternatives to keep their phones working after failing to switch to a digital service, as BT…",
-   "link": "https://www.theguardian.com/business/2026/dec/30/digital-deadline-looms-uk-landline-customers-bt",
-   "image": "https://i.guim.co.uk/img/media/d3555c264355ddd0a1b7078b86e2203239bc0d1f/480_0_4800_3840/master/4800.jpg?width=460&quality=85&auto=format&fit=max&s=7dc10060718380695e3c4fe8f97f7a02"
-  },
-  {
-   "time": "2026-12-30T07:00:13+00:00",
-   "source": "Guardian",
-   "region": "UK",
-   "title": "Chinese MI6 informant jailed in UK for murder could be freed after 18 years",
-   "summary": "Wang Yam, who maintains he had nothing to do with 2006 murder of Allan Chappelow, will face parole hearing in January In a few weeks, a once valued informant for the UK’s foreign intelligence service may finally be released from a British jail. It could be another pivotal moment…",
-   "link": "https://www.theguardian.com/law/2026/dec/30/chinese-mi6-informant-wang-yam-jailed-uk-murder-could-be-freed",
-   "image": "https://i.guim.co.uk/img/media/8f1114898fa1983a8480ec186c2105887ea9dbd3/0_697_3510_2809/master/3510.jpg?width=460&quality=85&auto=format&fit=max&s=dcaf51a0994f1b9afd7b761329e33129"
-  },
-  {
-   "time": "2026-12-30T06:59:58+00:00",
-   "source": "Euronews",
-   "region": "Europe",
-   "title": "Behind the lights: Moscow's lavish New Year displays try to mask fifth year of war with Ukraine",
-   "summary": "Before New Year, Russian authorities try to create an illusion of normal peaceful life. In year five of the full-scale war on Ukraine, over 3 billion roubles (€34 million) go on festive decorations in Russian cities.",
-   "link": "https://www.euronews.com/2026/12/30/behind-the-lights-moscows-lavish-new-year-displays-try-to-mask-fifth-year-of-war-with-ukra",
-   "image": ""
-  },
-  {
-   "time": "2026-12-30T06:56:50+00:00",
-   "source": "CGTN",
-   "region": "China",
-   "title": "Over 100 intl. law experts say US attack on Cuba was 'unlawful'",
-   "summary": "More than 100 US-based international ​law scholars, including those from institutions such as Harvard, Stanford ‌and Yale, signed ⁠a letter on Tuesday saying Monday's US strikes on Cuba violated international law.",
-   "link": "https://news.cgtn.com/news/2026-12-30/Over-100-intl-law-experts-say-US-attack-on-Cuba-was-unlawful--1Tii8efmA92/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-   "image": "https://news.cgtn.com/news/2026-12-30/Over-100-intl-law-experts-say-US-attack-on-Cuba-was-unlawful--1Tii8efmA92/img/wu_1kb2ogan8s0jpfnu0tsbt1spo1/wu_1kb2ogan8s0jpfnu0tsbt1spo1-750.jpg"
-  },
-  {
-   "time": "2026-12-30T06:42:51+00:00",
-   "source": "BBC",
-   "region": "UK",
-   "title": "Blue Lights shift is over, now it's D-Notice for NI screenwriter",
-   "summary": "Blue Lights co-creator Declan Lawn spoke to BBC Talkback in a wide-ranging interview looking back, and forward, across his career in screenwriting.",
-   "link": "https://www.bbc.co.uk/news/articles/cw24430dvynqo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f18a/live/861c9680-fecc-11f1-839e-310ed0f73c2d.jpg"
-  },
-  {
-   "time": "2026-12-30T06:40:48+00:00",
-   "source": "Euronews",
-   "region": "Europe",
-   "title": "Nutritionist Uwe Knop backs spicy noodles and chilli chips as hangover breakfast",
-   "summary": "Nutritionist Uwe Knop relies on a spicy instant soup or chilli chips for his hangover breakfast, to supply plenty of fluid, salt and energy.",
-   "link": "https://www.euronews.com/2026/12/30/nutritionist-uwe-knop-backs-spicy-noodles-and-chilli-chips-as-hangover-breakfast",
-   "image": ""
-  },
-  {
-   "time": "2026-12-30T06:38:58+00:00",
-   "source": "CGTN",
-   "region": "China",
-   "title": "Eat well, move well, enjoy the year",
-   "summary": "Eat well, move well, enjoy the year",
-   "link": "https://news.cgtn.com/news/2026-12-30/Eat-well-move-well-enjoy-the-year-1TicxzYCpa0/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
-   "image": "https://news.cgtn.com/news/2026-12-30/Eat-well-move-well-enjoy-the-year-1TicxzYCpa0/img/wu_1kb2jl4vb1belc111esr6p4jv8h/wu_1kb2jl4vb1belc111esr6p4jv8h-1280.jpg"
-  },
-  {
-   "time": "2026-12-30T06:33:09+00:00",
-   "source": "CGTN",
-   "region": "China",
-   "title": "Extreme weather leaves 20 dead, 4 missing in Bolivia over past week",
-   "summary": "Extreme weather leaves 20 dead, 4 missing in Bolivia over past week",
-   "link": "https://news.cgtn.com/news/2026-12-30/Extreme-weather-leaves-20-dead-4-missing-in-Bolivia-over-past-week-1ThXqMpOp6E/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-   "image": "https://news.cgtn.com/news/2026-12-30/Extreme-weather-leaves-20-dead-4-missing-in-Bolivia-over-past-week-1ThXqMpOp6E/img/wu_1kb2mlnc119lj1p7f10tdkrebnsb/wu_1kb2mlnc119lj1p7f10tdkrebnsb-750.jpg"
-  },
-  {
-   "time": "2026-12-30T06:30:55+00:00",
-   "source": "Euronews",
-   "region": "Europe",
-   "title": "EU anti-deforestation rules kick in after years of resistance",
-   "summary": "After repeated delays and concessions, the EU’s landmark anti-deforestation law is set to begin applying today, testing Brussels’ ability to uphold its environmental ambitions in the face of mounting pressure from major trading partners.",
-   "link": "https://www.euronews.com/2026/12/30/eu-anti-deforestation-rules-kick-in-after-years-of-resistance",
-   "image": ""
-  },
-  {
-   "time": "2026-12-30T06:25:26+00:00",
-   "source": "CGTN",
-   "region": "China",
-   "title": "Don't Trust Your Eyes | Creators in the Making",
-   "summary": "One computer. 36 hours. What kind of story could you tell? At an AI filmmaking hackathon, young creators draw inspiration from Chinese history and traditional culture to bring their ideas to life.",
-   "link": "https://news.cgtn.com/news/2026-12-30/Don-t-Trust-Your-Eyes-Creators-in-the-Making-1Ti7pFoAvDi/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
-   "image": "https://news.cgtn.com/news/2026-12-30/Don-t-Trust-Your-Eyes-Creators-in-the-Making-1Ti7pFoAvDi/img/wu_1kb2frbj7e9q15kl1pppvemtpc44j/wu_1kb2frbj7e9q15kl1pppvemtpc44j-1280.jpg"
   }
  ]
 }
